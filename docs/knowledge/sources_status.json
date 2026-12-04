@@ -1,0 +1,3979 @@
+{
+ "alvarezcanizo2018": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "oa_status": "green",
+   "oa_url": "https://ria.asturias.es/RIA/handle/123456789/10467",
+   "pdf_candidates": []
+  },
+  "key": "alvarezcanizo2018",
+  "meta": {
+   "authors": [
+    "ÁLVAREZ-CAÑIZO, Marta",
+    "SUÁREZ-COALLA, Paz",
+    "CUETOS, Fernando"
+   ],
+   "container": "Journal of Child Language",
+   "doi": "10.1017/s0305000917000514",
+   "issue": "4",
+   "pages": "858-877",
+   "publisher": "Cambridge University Press (CUP)",
+   "title": "The role of sublexical variables in reading fluency development among Spanish children",
+   "type": "journal-article",
+   "volume": "45",
+   "year": 2018
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "alvarezcanizo2020": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "alvarezcanizo2020",
+  "meta": {
+   "authors": [
+    "Álvarez‐Cañizo, Marta",
+    "Martínez‐García, Cristina",
+    "Cuetos, Fernando",
+    "Suárez‐Coalla, Paz"
+   ],
+   "container": "Journal of Research in Reading",
+   "doi": "10.1111/1467-9817.12286",
+   "issue": "1",
+   "pages": "1-18",
+   "publisher": "Wiley",
+   "title": "Development of reading prosody in school‐age Spanish children: a longitudinal study",
+   "type": "journal-article",
+   "volume": "43",
+   "year": 2020
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.994
+ },
+ "ardoin2009": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "ardoin2009",
+  "meta": {
+   "authors": [
+    "Ardoin, Scott P.",
+    "Christ, Theodore J."
+   ],
+   "container": "School Psychology Review",
+   "doi": "10.1080/02796015.2009.12087808",
+   "issue": "4",
+   "pages": "266-283",
+   "publisher": "Informa UK Limited",
+   "title": "Curriculum-Based Measurement of Oral Reading: Standard Errors Associated With Progress Monitoring Outcomes From DIBELS, AIMSweb, and an Experimental Passage Set",
+   "type": "journal-article",
+   "volume": "38",
+   "year": 2009
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "asrerrpred2024": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2408.11258",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "asrerrpred2024",
+  "meta": {
+   "arxiv": "2408.11258",
+   "authors": [
+    "Prashant Serai",
+    "Peidong Wang",
+    "Eric Fosler-Lussier"
+   ],
+   "title": "Improving Speech Recognition Error Prediction for Modern and Off-the-shelf Speech Recognizers",
+   "year": 2024
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "attia2023": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2309.07927",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "attia2023",
+  "meta": {
+   "arxiv": "2309.07927",
+   "authors": [
+    "Ahmed Adel Attia",
+    "Jing Liu",
+    "Wei Ai",
+    "Dorottya Demszky",
+    "Carol Espy-Wilson"
+   ],
+   "title": "Kid-Whisper: Towards Bridging the Performance Gap in Automatic Speech Recognition for Children VS. Adults",
+   "year": 2023
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "bai2021": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "http://hdl.handle.net/2066/245151",
+   "pdf_candidates": []
+  },
+  "key": "bai2021",
+  "meta": {
+   "authors": [
+    "Bai, Yu",
+    "Hubers, Ferdy",
+    "Cucchiarini, Catia",
+    "Strik, Helmer"
+   ],
+   "container": "IberSPEECH 2021",
+   "doi": "10.21437/iberspeech.2021-3",
+   "issue": null,
+   "pages": "11-15",
+   "publisher": "ISCA",
+   "title": "An ASR-based Reading Tutor for Practicing Reading Skills in the First Grade: Improving Performance through Threshold Adjustment",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2021
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "bailly2022": {
+  "access": {
+   "best_pdf": "https://www.sciencedirect.com/science/article/pii/S0167639322000164/pdf",
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "oa_status": "hybrid",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0167639322000164/pdf",
+   "pdf_candidates": [
+    "https://www.sciencedirect.com/science/article/pii/S0167639322000164/pdf"
+   ]
+  },
+  "key": "bailly2022",
+  "meta": {
+   "authors": [
+    "Bailly, Gérard",
+    "Godde, Erika",
+    "Piat-Marchand, Anne-Laure",
+    "Bosse, Marie-Line"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2022.01.008",
+   "issue": null,
+   "pages": "67-79",
+   "publisher": "Elsevier BV",
+   "title": "Automatic assessment of oral readings of young pupils",
+   "type": "journal-article",
+   "volume": "138",
+   "year": 2022
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "balogh2012": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "balogh2012",
+  "meta": {
+   "authors": [
+    "Balogh, Jennifer",
+    "Bernstein, Jared",
+    "Cheng, Jian",
+    "Van Moere, Alistair",
+    "Townshend, Brent",
+    "Suzuki, Masanori"
+   ],
+   "container": "Educational and Psychological Measurement",
+   "doi": "10.1177/0013164411412590",
+   "issue": "3",
+   "pages": "435-452",
+   "publisher": "SAGE Publications",
+   "title": "Validation of Automated Scoring of Oral Reading",
+   "type": "journal-article",
+   "volume": "72",
+   "year": 2012
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "banerjee2003": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "banerjee2003",
+  "meta": {
+   "authors": [
+    "Banerjee, Satanjeev",
+    "Beck, Joseph E.",
+    "Mostow, Jack"
+   ],
+   "container": "8th European Conference on Speech Communication and Technology (Eurospeech 2003)",
+   "doi": "10.21437/eurospeech.2003-791",
+   "issue": null,
+   "pages": "3165-3168",
+   "publisher": "ISCA",
+   "title": "Evaluating the effect of predicting oral reading miscues",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2003
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "beigmanklebanov2024": {
+  "access": {
+   "input_url": "https://aclanthology.org/2024.bea-1.38"
+  },
+  "key": "beigmanklebanov2024",
+  "method": "url-title",
+  "notes": [],
+  "score": 1.0
+ },
+ "benjamin2010": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "benjamin2010",
+  "meta": {
+   "authors": [
+    "Benjamin, Rebekah George",
+    "Schwanenflugel, Paula J."
+   ],
+   "container": "Reading Research Quarterly",
+   "doi": "10.1598/rrq.45.4.2",
+   "issue": "4",
+   "pages": "388-404",
+   "publisher": "Wiley",
+   "title": "Text Complexity and Oral Reading Prosody in Young Readers",
+   "type": "journal-article",
+   "volume": "45",
+   "year": 2010
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "bhardwaj2022": {
+  "access": {
+   "best_pdf": "https://www.mdpi.com/2076-3417/12/9/4419/pdf?version=1651816271",
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2076-3417/12/9/4419/pdf?version=1651816271",
+   "pdf_candidates": [
+    "https://www.mdpi.com/2076-3417/12/9/4419/pdf?version=1651816271"
+   ]
+  },
+  "key": "bhardwaj2022",
+  "meta": {
+   "authors": [
+    "Bhardwaj, Vivek",
+    "Ben Othman, Mohamed Tahar",
+    "Kukreja, Vinay",
+    "Belkhier, Youcef",
+    "Bajaj, Mohit",
+    "Goud, B. Srikanth",
+    "Rehman, Ateeq Ur",
+    "Shafiq, Muhammad",
+    "Hamam, Habib"
+   ],
+   "container": "Applied Sciences",
+   "doi": "10.3390/app12094419",
+   "issue": "9",
+   "pages": "4419",
+   "publisher": "MDPI AG",
+   "title": "Automatic Speech Recognition (ASR) Systems for Children: A Systematic Literature Review",
+   "type": "journal-article",
+   "volume": "12",
+   "year": 2022
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "biemiller1970": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "biemiller1970",
+  "meta": {
+   "authors": [
+    "Biemiller, Andrew"
+   ],
+   "container": "Reading Research Quarterly",
+   "doi": "10.2307/747049",
+   "issue": "1",
+   "pages": "75",
+   "publisher": "JSTOR",
+   "title": "The Development of the Use of Graphic and Contextual Information as Children Learn to Read",
+   "type": "journal-article",
+   "volume": "6",
+   "year": 1970
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "biemiller1979": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "biemiller1979",
+  "meta": {
+   "authors": [
+    "Biemiller, Andrew"
+   ],
+   "container": "Journal of Reading Behavior",
+   "doi": "10.1080/10862967909547337",
+   "issue": "4",
+   "pages": "307-318",
+   "publisher": "SAGE Publications",
+   "title": "Changes in the Use of Graphic and Contextual Information as Functions of Passage Difficulty and Reading Achievement Level",
+   "type": "journal-article",
+   "volume": "11",
+   "year": 1979
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "black2007": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://www.isca-archive.org/interspeech_2007/black07_interspeech.pdf",
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "black2007",
+  "meta": {
+   "authors": [
+    "Black, Matthew",
+    "Tepperman, Joseph",
+    "Lee, Sungbok",
+    "Price, Patti",
+    "Narayanan, Shrikanth S."
+   ],
+   "container": "Interspeech 2007",
+   "doi": "10.21437/interspeech.2007-87",
+   "issue": null,
+   "pages": "206-209",
+   "publisher": "ISCA",
+   "title": "Automatic detection and classification of disfluent reading miscues in young children's speech for the purpose of assessment",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "black2009": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "black2009",
+  "meta": {
+   "authors": [
+    "Black, Matthew",
+    "Tepperman, Joseph",
+    "Lee, Sungbok",
+    "Narayanan, Shrikanth S."
+   ],
+   "container": "Interspeech 2009",
+   "doi": "10.21437/interspeech.2009-549",
+   "issue": null,
+   "pages": "1895-1898",
+   "publisher": "ISCA",
+   "title": "Predicting children's reading ability using evaluator-informed features",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2009
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "blockmedin2025": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2503.04710",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "blockmedin2025",
+  "meta": {
+   "arxiv": "2503.04710",
+   "authors": [
+    "Lucas Block Medin",
+    "Thomas Pellegrini",
+    "Lucile Gelin"
+   ],
+   "title": "Self-Supervised Models for Phoneme Recognition: Applications in Children's Speech for Reading Learning",
+   "year": 2025
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "bolanos2011": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "bolanos2011",
+  "meta": {
+   "authors": [
+    "Bolaños, Daniel",
+    "Cole, Ronald A.",
+    "Ward, Wayne",
+    "Borts, Eric",
+    "Svirsky, Edward"
+   ],
+   "container": "ACM Transactions on Speech and Language Processing",
+   "doi": "10.1145/1998384.1998390",
+   "issue": "4",
+   "pages": "1-19",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "title": "FLORA: Fluent oral reading assessment of children's speech",
+   "type": "journal-article",
+   "volume": "7",
+   "year": 2011
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "bolanos2013jep": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "bolanos2013jep",
+  "meta": {
+   "authors": [
+    "Bolaños, Daniel",
+    "Cole, Ron A.",
+    "Ward, Wayne H.",
+    "Tindal, Gerald A.",
+    "Hasbrouck, Jan",
+    "Schwanenflugel, Paula J."
+   ],
+   "container": "Journal of Educational Psychology",
+   "doi": "10.1037/a0031479",
+   "issue": "4",
+   "pages": "1142-1151",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Human and automated assessment of oral reading fluency.",
+   "type": "journal-article",
+   "volume": "105",
+   "year": 2013
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "bolanos2013specom": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "bolanos2013specom",
+  "meta": {
+   "authors": [
+    "Bolaños, Daniel",
+    "Cole, Ronald A.",
+    "Ward, Wayne H.",
+    "Tindal, Gerald A.",
+    "Schwanenflugel, Paula J.",
+    "Kuhn, Melanie R."
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2012.08.002",
+   "issue": "2",
+   "pages": "221-236",
+   "publisher": "Elsevier BV",
+   "title": "Automatic assessment of expressive oral reading",
+   "type": "journal-article",
+   "volume": "55",
+   "year": 2013
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "christ2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "christ2007",
+  "meta": {
+   "authors": [
+    "Christ, Theodore J.",
+    "Silberglitt, Benjamin"
+   ],
+   "container": "School Psychology Review",
+   "doi": "10.1080/02796015.2007.12087956",
+   "issue": "1",
+   "pages": "130-146",
+   "publisher": "Informa UK Limited",
+   "title": "Estimates of the Standard Error of Measurement for Curriculum-Based Measures of Oral Reading Fluency",
+   "type": "journal-article",
+   "volume": "36",
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "clay1969": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "clay1969",
+  "meta": {
+   "authors": [
+    "CLAY, MARIE M."
+   ],
+   "container": "British Journal of Educational Psychology",
+   "doi": "10.1111/j.2044-8279.1969.tb02040.x",
+   "issue": "1",
+   "pages": "47-56",
+   "publisher": "Wiley",
+   "title": "READING ERRORS AND SELF‐CORRECTION BEHAVIOUR",
+   "type": "journal-article",
+   "volume": "39",
+   "year": 1969
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.989
+ },
+ "cleuren2006": {
+  "access": {
+   "best_pdf": "https://lirias.kuleuven.be/retrieve/29d6ac3e-7bfd-4060-8cfe-3321a3710775",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://lirias.kuleuven.be/retrieve/29d6ac3e-7bfd-4060-8cfe-3321a3710775",
+   "pdf_candidates": [
+    "https://lirias.kuleuven.be/retrieve/29d6ac3e-7bfd-4060-8cfe-3321a3710775"
+   ]
+  },
+  "key": "cleuren2006",
+  "meta": {
+   "authors": [
+    "Cleuren, Leen",
+    "Duchateau, Jacques",
+    "Sips, Alain",
+    "Ghesquière, Pol",
+    "Van hamme, Hugo"
+   ],
+   "container": "Interspeech 2006",
+   "doi": "10.21437/interspeech.2006-279",
+   "issue": null,
+   "pages": "paper 1113-Tue1WeS.1-0",
+   "publisher": "ISCA",
+   "title": "Developing an automatic assessment tool for children²s oral reading",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2006
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.985
+ },
+ "cleuren2008": {
+  "access": {
+   "best_pdf": "http://www.lrec-conf.org/proceedings/lrec2008/pdf/254_paper.pdf",
+   "input_url": "https://aclanthology.org/L08-1205/",
+   "is_oa": true,
+   "license": "cc-by-nc",
+   "oa_status": "hybrid",
+   "oa_url": "http://www.lrec-conf.org/proceedings/lrec2008/pdf/254_paper.pdf",
+   "pdf_candidates": [
+    "http://www.lrec-conf.org/proceedings/lrec2008/pdf/254_paper.pdf",
+    "https://lirias.kuleuven.be/bitstream/123456789/205725/2/2751.pdf"
+   ]
+  },
+  "key": "cleuren2008",
+  "meta": {
+   "authors": [
+    "Cleuren, Leen",
+    "Duchateau, Jacques",
+    "Ghesquière, Pol",
+    "Van hamme, Hugo"
+   ],
+   "container": "Proceedings of the Language Resources and Evaluation Conference",
+   "doi": "10.63317/2vdev54a2ye9",
+   "issue": null,
+   "pages": null,
+   "publisher": "European Language Resources Association (ELRA)",
+   "title": "Children’s Oral Reading Corpus (CHOREC): Description and Assessment of Annotator Agreement",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2008
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.994
+ },
+ "coltheart2001": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "coltheart2001",
+  "meta": {
+   "authors": [
+    "Coltheart, Max",
+    "Rastle, Kathleen",
+    "Perry, Conrad",
+    "Langdon, Robyn",
+    "Ziegler, Johannes"
+   ],
+   "container": "Psychological Review",
+   "doi": "10.1037/0033-295x.108.1.204",
+   "issue": "1",
+   "pages": "204-256",
+   "publisher": "American Psychological Association (APA)",
+   "title": "DRC: A dual route cascaded model of visual word recognition and reading aloud.",
+   "type": "journal-article",
+   "volume": "108",
+   "year": 2001
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "csen2021": {
+  "access": {
+   "input_url": "https://www.csen.education.gouv.fr/wp-content/uploads/2021/05/a5dcdc13-e585-4764-bc46-bbc7bbb1afb0-V2Note2maquette.pdf"
+  },
+  "key": "csen2021",
+  "method": "url-only",
+  "notes": [],
+  "score": 0.0
+ },
+ "cummings2014": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "cummings2014",
+  "meta": {
+   "authors": [
+    "Cummings, Kelli D.",
+    "Biancarosa, Gina",
+    "Schaper, Andrew",
+    "Reed, Deborah K."
+   ],
+   "container": "Journal of School Psychology",
+   "doi": "10.1016/j.jsp.2014.05.007",
+   "issue": "4",
+   "pages": "361-375",
+   "publisher": "Elsevier BV",
+   "title": "Examiner error in curriculum-based measurement of oral reading",
+   "type": "journal-article",
+   "volume": "52",
+   "year": 2014
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "davies2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "davies2007",
+  "meta": {
+   "authors": [
+    "Davies, Robert",
+    "Cuetos, Fernando",
+    "Glez-Seijas, Rosa Mary"
+   ],
+   "container": "Annals of Dyslexia",
+   "doi": "10.1007/s11881-007-0010-1",
+   "issue": "2",
+   "pages": "179-198",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "Reading development and dyslexia in a transparent orthography: a survey of Spanish children",
+   "type": "journal-article",
+   "volume": "57",
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "dawid1979": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "dawid1979",
+  "meta": {
+   "authors": [
+    "Dawid, A. P.",
+    "Skene, A. M."
+   ],
+   "container": "Applied Statistics",
+   "doi": "10.2307/2346806",
+   "issue": "1",
+   "pages": "20",
+   "publisher": "JSTOR",
+   "title": "Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm",
+   "type": "journal-article",
+   "volume": "28",
+   "year": 1979
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "decarlo2005": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "decarlo2005",
+  "meta": {
+   "authors": [
+    "DeCarlo, Lawrence T."
+   ],
+   "container": "Journal of Educational Measurement",
+   "doi": "10.1111/j.0022-0655.2005.00004.x",
+   "issue": "1",
+   "pages": "53-76",
+   "publisher": "Wiley",
+   "title": "A Model of Rater Behavior in Essay Grading Based on Signal Detection Theory",
+   "type": "journal-article",
+   "volume": "42",
+   "year": 2005
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "decarlo2011": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "decarlo2011",
+  "meta": {
+   "authors": [
+    "DeCarlo, Lawrence T.",
+    "Kim, YoungKoung",
+    "Johnson, Matthew S."
+   ],
+   "container": "Journal of Educational Measurement",
+   "doi": "10.1111/j.1745-3984.2011.00143.x",
+   "issue": "3",
+   "pages": "333-356",
+   "publisher": "Wiley",
+   "title": "A Hierarchical Rater Model for Constructed Responses, with a Signal Detection Rater Model: Hierarchical Signal Detection Rater Model",
+   "type": "journal-article",
+   "volume": "48",
+   "year": 2011
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 0.95
+ },
+ "depp2026": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://www.education.gouv.fr/sites/default/files/document/deppni-2026-31fluence-de-lecturepdf-518870.pdf",
+   "is_oa": true,
+   "license": "cc-by-nc",
+   "oa_status": "green",
+   "oa_url": "https://hal.science/halshs-05686957v1",
+   "pdf_candidates": []
+  },
+  "key": "depp2026",
+  "meta": {
+   "authors": [
+    "Aïcha M’Bafoumou",
+    "Marina Hick"
+   ],
+   "container": "HAL",
+   "doi": "10.48464/ni-26-31",
+   "issue": null,
+   "openalex": "https://openalex.org/W7171374069",
+   "pages": "1-4",
+   "title": "Fluence de lecture : une dynamique d’apprentissage plus forte à l’école qu’au collège",
+   "type": "other",
+   "volume": null,
+   "year": 2026
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 0.982
+ },
+ "dibels8": {
+  "access": {
+   "input_url": "https://dibels.uoregon.edu/"
+  },
+  "key": "dibels8",
+  "method": "url-only",
+  "notes": [],
+  "score": 0.0
+ },
+ "downey2011": {
+  "access": {
+   "input_url": "https://aclanthology.org/W11-1406/"
+  },
+  "key": "downey2011",
+  "meta": {
+   "authors": [
+    "Ryan A. Downey",
+    "David P. Rubin",
+    "Jian Cheng",
+    "Jared Bernstein"
+   ],
+   "container": "Workshop on Innovative Use of NLP for Building Educational Applications",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W2110652451",
+   "pages": "46-55",
+   "title": "Performance of Automated Scoring for Children’s Oral Reading",
+   "type": "conference-paper",
+   "volume": null,
+   "year": 2011
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 0.992
+ },
+ "eckes2015": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "eckes2015",
+  "meta": {
+   "authors": [
+    "Eckes, Thomas"
+   ],
+   "container": "",
+   "doi": "10.3726/978-3-653-04844-5",
+   "issue": null,
+   "pages": null,
+   "publisher": "Peter Lang D",
+   "title": "Introduction to Many-Facet Rasch Measurement",
+   "type": "monograph",
+   "volume": null,
+   "year": 2011
+  },
+  "method": "crossref-doi",
+  "notes": [
+   "Year differs: input 2015, registry 2011"
+  ],
+  "score": 0.95
+ },
+ "ehri2005": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "ehri2005",
+  "meta": {
+   "authors": [
+    "Ehri, Linnea C."
+   ],
+   "container": "Scientific Studies of Reading",
+   "doi": "10.1207/s1532799xssr0902_4",
+   "issue": "2",
+   "pages": "167-188",
+   "publisher": "Informa UK Limited",
+   "title": "Learning to Read Words: Theory, Findings, and Issues",
+   "type": "journal-article",
+   "volume": "9",
+   "year": 2005
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "eskenazi1997": {
+  "access": {
+   "input_url": "https://catalog.ldc.upenn.edu/LDC97S63"
+  },
+  "key": "eskenazi1997",
+  "method": "url-title",
+  "notes": [],
+  "score": 1.0
+ },
+ "fan2024": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2406.10507",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "fan2024",
+  "meta": {
+   "arxiv": "2406.10507",
+   "authors": [
+    "Ruchao Fan",
+    "Natarajan Balaji Shankar",
+    "Abeer Alwan"
+   ],
+   "title": "Benchmarking Children's ASR with Supervised and Self-supervised Speech Foundation Models",
+   "year": 2024
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "fogarty2001": {
+  "key": "fogarty2001",
+  "meta": {
+   "authors": [
+    "James A. Fogarty",
+    "Laura Dabbish",
+    "David Steck",
+    "Jack Mostow"
+   ],
+   "container": null,
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W271973958",
+   "pages": null,
+   "title": "Mining a Database of Reading Mistakes: For What Should an Automated Reading Tutor Listen?",
+   "type": "article",
+   "volume": null,
+   "year": 2001
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "francis2008": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2396583",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "http://europepmc.org/articles/PMC2396583",
+   "pdf_candidates": []
+  },
+  "key": "francis2008",
+  "meta": {
+   "authors": [
+    "Francis, David J.",
+    "Santi, Kristi L.",
+    "Barr, Christopher",
+    "Fletcher, Jack M.",
+    "Varisco, Al",
+    "Foorman, Barbara R."
+   ],
+   "container": "Journal of School Psychology",
+   "doi": "10.1016/j.jsp.2007.06.003",
+   "issue": "3",
+   "pages": "315-342",
+   "publisher": "Elsevier BV",
+   "title": "Form effects on the estimation of students' oral reading fluency using DIBELS",
+   "type": "journal-article",
+   "volume": "46",
+   "year": 2008
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "fuchs2001": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "fuchs2001",
+  "meta": {
+   "authors": [
+    "Fuchs, Lynn S.",
+    "Fuchs, Douglas",
+    "Hosp, Michelle K.",
+    "Jenkins, Joseph R."
+   ],
+   "container": "Scientific Studies of Reading",
+   "doi": "10.1207/s1532799xssr0503_3",
+   "issue": "3",
+   "pages": "239-256",
+   "publisher": "Informa UK Limited",
+   "title": "Oral Reading Fluency as an Indicator of Reading Competence: A Theoretical, Empirical, and Historical Analysis",
+   "type": "journal-article",
+   "volume": "5",
+   "year": 2001
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "gala2020": {
+  "access": {
+   "input_url": "https://hal.archives-ouvertes.fr/hal-02503986"
+  },
+  "key": "gala2020",
+  "meta": {
+   "authors": [
+    "Núria Gala",
+    "Anaïs Tack",
+    "Ludivine Javourey‐Drevet",
+    "Thomas François",
+    "Johannes Christoph Ziegler",
+    "LREC 2020"
+   ],
+   "container": "HAL",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W3011218596",
+   "pages": "1353‑1361",
+   "title": "Alector: A Parallel Corpus of Simplified French Texts with Alignments of Misreadings by Poor and Dyslexic Readers",
+   "type": "conference-paper",
+   "volume": null,
+   "year": 2020
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "ganong1980": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "ganong1980",
+  "meta": {
+   "authors": [
+    "Ganong, William F."
+   ],
+   "container": "Journal of Experimental Psychology: Human Perception and Performance",
+   "doi": "10.1037/0096-1523.6.1.110",
+   "issue": "1",
+   "pages": "110-125",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Phonetic categorization in auditory word perception.",
+   "type": "journal-article",
+   "volume": "6",
+   "year": 1980
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "gao2024": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2406.07060",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "gao2024",
+  "meta": {
+   "arxiv": "2406.07060",
+   "authors": [
+    "Lingyun Gao",
+    "Cristian Tejedor-Garcia",
+    "Helmer Strik",
+    "Catia Cucchiarini"
+   ],
+   "title": "Reading Miscue Detection in Primary School through Automatic Speech Recognition",
+   "year": 2024
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "gao2025prompts": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2506.11079",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "gao2025prompts",
+  "meta": {
+   "arxiv": "2506.11079",
+   "authors": [
+    "Lingyun Gao",
+    "Cristian Tejedor-Garcia",
+    "Catia Cucchiarini",
+    "Helmer Strik"
+   ],
+   "title": "Improving Child Speech Recognition and Reading Mistake Detection by Using Prompts",
+   "year": 2025
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "gao2025slate": {
+  "access": {
+   "input_url": "https://www.isca-archive.org/slate_2025/gao25_slate.html"
+  },
+  "key": "gao2025slate",
+  "method": "url-only",
+  "notes": [
+   "Title and authors confirmed manually in the ISCA SLaTE 2025 index on 2026-12-03"
+  ],
+  "score": 0.0
+ },
+ "gelin2021e2e": {
+  "access": {
+   "best_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0167639321000959",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "bronze",
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0167639321000959",
+   "pdf_candidates": [
+    "https://www.sciencedirect.com/science/article/am/pii/S0167639321000959",
+    "https://arxiv.org/pdf/2103.02899"
+   ]
+  },
+  "key": "gelin2021e2e",
+  "meta": {
+   "authors": [
+    "Gelin, Lucile",
+    "Daniel, Morgane",
+    "Pinquier, Julien",
+    "Pellegrini, Thomas"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2021.08.003",
+   "issue": null,
+   "pages": "71-84",
+   "publisher": "Elsevier BV",
+   "title": "End-to-end acoustic modelling for phone recognition of young readers",
+   "type": "journal-article",
+   "volume": "134",
+   "year": 2021
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "gelin2021sim": {
+  "access": {
+   "best_pdf": "https://hal.science/hal-03257870/document",
+   "input_url": "https://www.isca-archive.org/interspeech_2021/gelin21_interspeech.html",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://hal.science/hal-03257870/document",
+   "pdf_candidates": [
+    "https://hal.science/hal-03257870/document"
+   ]
+  },
+  "key": "gelin2021sim",
+  "meta": {
+   "authors": [
+    "Gelin, Lucile",
+    "Pellegrini, Thomas",
+    "Pinquier, Julien",
+    "Daniel, Morgane"
+   ],
+   "container": "Interspeech 2021",
+   "doi": "10.21437/interspeech.2021-2202",
+   "issue": null,
+   "pages": "3860-3864",
+   "publisher": "ISCA",
+   "title": "Simulating Reading Mistakes for Child Speech Transformer-Based Phone Recognition",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2021
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "gelin2025": {
+  "access": {
+   "best_pdf": "https://hal.science/hal-05306212/document",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://hal.science/hal-05306212/document",
+   "pdf_candidates": [
+    "https://hal.science/hal-05306212/document"
+   ]
+  },
+  "key": "gelin2025",
+  "meta": {
+   "authors": [
+    "Gelin, Lucile",
+    "Medin, Lucas Block",
+    "Cruel, Alexandre",
+    "Liu, Alice"
+   ],
+   "container": "10th Workshop on Speech and Language Technology in Education (SLaTE)",
+   "doi": "10.21437/slate.2025-4",
+   "issue": null,
+   "pages": "16-20",
+   "publisher": "ISCA",
+   "title": "Combining word and phoneme speech recognition for fluency assessment of young children's oral reading",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2025
+  },
+  "method": "crossref-search",
+  "notes": [
+   "Input review cites Interspeech; registry shows SLaTE 2025"
+  ],
+  "score": 1.0
+ },
+ "gerosa2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://hal.science/hal-00499166",
+   "pdf_candidates": []
+  },
+  "key": "gerosa2007",
+  "meta": {
+   "authors": [
+    "Gerosa, Matteo",
+    "Giuliani, Diego",
+    "Brugnara, Fabio"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2007.01.002",
+   "issue": "10-11",
+   "pages": "847-860",
+   "publisher": "Elsevier BV",
+   "title": "Acoustic variability and automatic recognition of children’s speech",
+   "type": "journal-article",
+   "volume": "49",
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.992
+ },
+ "godde2020": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "godde2020",
+  "meta": {
+   "authors": [
+    "Godde, Erika",
+    "Bosse, Marie-Line",
+    "Bailly, Gérard"
+   ],
+   "container": "Reading and Writing",
+   "doi": "10.1007/s11145-019-09968-1",
+   "issue": "2",
+   "pages": "399-426",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "A review of reading prosody acquisition and development",
+   "type": "journal-article",
+   "volume": "33",
+   "year": 2020
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "godde2021": {
+  "access": {
+   "best_pdf": "https://shs.cairn.info/article/ANPSY1_212_0019/pdf?lang=fr",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "bronze",
+   "oa_url": "https://shs.cairn.info/article/ANPSY1_212_0019/pdf?lang=fr",
+   "pdf_candidates": [
+    "https://shs.cairn.info/article/ANPSY1_212_0019/pdf?lang=fr"
+   ]
+  },
+  "key": "godde2021",
+  "meta": {
+   "authors": [
+    "Godde, Erika",
+    "Bosse, Marie-Line",
+    "Bailly, Gérard"
+   ],
+   "container": "L’Année psychologique",
+   "doi": "10.3917/anpsy1.212.0019",
+   "issue": "2",
+   "pages": "19-43",
+   "publisher": "CAIRN",
+   "title": "Échelle multi-dimensionnelle de fluence : nouvel outil d’évaluation de la fluence en lecture prenant en compte la prosodie, étalonné du CE1 à la 5 e: ",
+   "type": "journal-article",
+   "volume": "Vol. 121",
+   "year": 2021
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 0.993
+ },
+ "godde2022": {
+  "access": {
+   "best_pdf": "https://hal.archives-ouvertes.fr/hal-02954071/file/A_review_of_reading_prosody_acquisition_and_development_7jan2019.pdf",
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "green",
+   "oa_url": "https://hal.archives-ouvertes.fr/hal-02954071/file/A_review_of_reading_prosody_acquisition_and_development_7jan2019.pdf",
+   "pdf_candidates": [
+    "https://hal.archives-ouvertes.fr/hal-02954071/file/A_review_of_reading_prosody_acquisition_and_development_7jan2019.pdf"
+   ]
+  },
+  "key": "godde2022",
+  "meta": {
+   "authors": [
+    "Godde, Erika",
+    "Bailly, Gérard",
+    "Bosse, Marie-Line"
+   ],
+   "container": "Reading and Writing",
+   "doi": "10.1007/s11145-021-10168-z",
+   "issue": "1",
+   "pages": "1-27",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "Pausing and breathing while reading aloud: development from 2nd to 7th grade in French speaking children",
+   "type": "journal-article",
+   "volume": "35",
+   "year": 2022
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "godde2024": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://lead.ube.fr/wp-content/uploads/2024/07/Godde_2024.pdf",
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.4000/1204w",
+   "pdf_candidates": [
+    "https://hal.science/hal-04664467v1/file/valuation%20de%20la%20fluence%20en%20lecture%20_%20au-del%C3%A0%20du%20nombre%20de%20mots%20correctement%20lus%20par%20minute.pdf"
+   ]
+  },
+  "key": "godde2024",
+  "meta": {
+   "authors": [
+    "Godde, Erika"
+   ],
+   "container": "Repères",
+   "doi": "10.4000/1204w",
+   "issue": null,
+   "pages": "103-125",
+   "publisher": "OpenEdition",
+   "title": "Évaluation de la fluence en lecture : au-delà du nombre de mots correctement lus par minute",
+   "type": "journal-article",
+   "volume": "69",
+   "year": 2024
+  },
+  "method": "crossref-search",
+  "notes": [
+   "Title taken from the first page of the downloaded PDF on 2026-12-03"
+  ],
+  "score": 1.0
+ },
+ "goikoetxea2006": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "goikoetxea2006",
+  "meta": {
+   "authors": [
+    "Goikoetxea, Edurne"
+   ],
+   "container": "British Journal of Educational Psychology",
+   "doi": "10.1348/000709905x52490",
+   "issue": "2",
+   "pages": "333-350",
+   "publisher": "Wiley",
+   "title": "Reading errors in first‐ and second‐grade readers of a shallow orthography: Evidence from Spanish",
+   "type": "journal-article",
+   "volume": "76",
+   "year": 2006
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.995
+ },
+ "goodman1969": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "goodman1969",
+  "meta": {
+   "authors": [
+    "Goodman, Kenneth S."
+   ],
+   "container": "Reading Research Quarterly",
+   "doi": "10.2307/747158",
+   "issue": "1",
+   "pages": "9",
+   "publisher": "JSTOR",
+   "title": "Analysis of Oral Reading Miscues: Applied Psycholinguistics",
+   "type": "journal-article",
+   "volume": "5",
+   "year": 1969
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "gothi2024": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "gothi2024",
+  "meta": {
+   "authors": [
+    "Gothi, Raj",
+    "Kumar, Rahul",
+    "Pereira, Mildred",
+    "Nayak, Nagesh",
+    "Rao, Preeti"
+   ],
+   "container": "Interspeech 2024",
+   "doi": "10.21437/interspeech.2024-1639",
+   "issue": null,
+   "pages": "4014-4018",
+   "publisher": "ISCA",
+   "title": "A Dataset and Two-pass System for Reading Miscue Detection",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2024
+  },
+  "method": "crossref-doi",
+  "notes": [
+   "Children read L2 English (abstract checked); within the European-language rule"
+  ],
+  "score": 1.0
+ },
+ "groenhof2025": {
+  "key": "groenhof2025",
+  "meta": {
+   "authors": [
+    "Groenhof, Bram",
+    "Wieke Harmsen",
+    "Helmer Strik"
+   ],
+   "container": "Computational Linguistics in the Netherlands Journal",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W7111560922",
+   "pages": null,
+   "title": "Exploring the use of pre-trained ASR models for automatic assessment of children’s oral reading",
+   "type": "article",
+   "volume": "14",
+   "year": 2025
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 0.995
+ },
+ "hagen2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "hagen2007",
+  "meta": {
+   "authors": [
+    "Hagen, Andreas",
+    "Pellom, Bryan",
+    "Cole, Ronald"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2007.05.004",
+   "issue": "12",
+   "pages": "861-873",
+   "publisher": "Elsevier BV",
+   "title": "Highly accurate children’s speech recognition for interactive reading tutors using subword units",
+   "type": "journal-article",
+   "volume": "49",
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.995
+ },
+ "harm1999": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "harm1999",
+  "meta": {
+   "authors": [
+    "Harm, Michael W.",
+    "Seidenberg, Mark S."
+   ],
+   "container": "Psychological Review",
+   "doi": "10.1037/0033-295x.106.3.491",
+   "issue": "3",
+   "pages": "491-528",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Phonology, reading acquisition, and dyslexia: Insights from connectionist models.",
+   "type": "journal-article",
+   "volume": "106",
+   "year": 1999
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "harmsen2025": {
+  "access": {
+   "best_pdf": "https://repository.ubn.ru.nl/bitstream/handle/2066/322633/1/322633.pdf",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://repository.ubn.ru.nl/bitstream/handle/2066/322633/1/322633.pdf",
+   "pdf_candidates": [
+    "https://repository.ubn.ru.nl/bitstream/handle/2066/322633/1/322633.pdf"
+   ]
+  },
+  "key": "harmsen2025",
+  "meta": {
+   "authors": [
+    "Harmsen, Wieke",
+    "van Hout, Roeland",
+    "Cucchiarini, Catia",
+    "Strik, Helmer"
+   ],
+   "container": "Interspeech 2025",
+   "doi": "10.21437/interspeech.2025-306",
+   "issue": null,
+   "pages": "2395-2399",
+   "publisher": "ISCA",
+   "title": "Can ASR generate valid measures of child reading fluency?",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2025
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "hasbrouck2017": {
+  "access": {
+   "input_url": "https://www.brtprojects.org/wp-content/uploads/2019/05/TechRpt_1702ORFNorms.pdf"
+  },
+  "key": "hasbrouck2017",
+  "meta": {
+   "authors": [
+    "Jan Hasbrouck",
+    "Gerald A. Tindal"
+   ],
+   "container": "Behavioral Research and Teaching",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W2974135865",
+   "pages": null,
+   "title": "An Update to Compiled ORF Norms. Technical Report No. 1702.",
+   "type": "report",
+   "volume": null,
+   "year": 2017
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 0.95
+ },
+ "jansen1986": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "jansen1986",
+  "meta": {
+   "authors": [
+    "Jansen, Margo G. H."
+   ],
+   "container": "Journal of Educational Statistics",
+   "doi": "10.2307/1164974",
+   "issue": "2",
+   "pages": "147",
+   "publisher": "JSTOR",
+   "title": "A Bayesian Version of Rasch's Multiplicative Poisson Model for the Number of Errors of an Achievement Test",
+   "type": "journal-article",
+   "volume": "11",
+   "year": 1986
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "jansen1997": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "jansen1997",
+  "meta": {
+   "authors": [
+    "Jansen, Margo G. H."
+   ],
+   "container": "Psychometrika",
+   "doi": "10.1007/bf02294558",
+   "issue": "3",
+   "pages": "393-409",
+   "publisher": "Cambridge University Press (CUP)",
+   "title": "Rasch's Model for Reading Speed with Manifest Explanatory Variables",
+   "type": "journal-article",
+   "volume": "62",
+   "year": 1997
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "jyothi2010": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "jyothi2010",
+  "meta": {
+   "authors": [
+    "Jyothi, Preethi",
+    "Fosler-Lussier, Eric"
+   ],
+   "container": "Interspeech 2010",
+   "doi": "10.21437/interspeech.2010-344",
+   "issue": null,
+   "pages": "1049-1052",
+   "publisher": "ISCA",
+   "title": "Discriminative language modeling using simulated ASR errors",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2010
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "kara2020": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://europepmc.org/articles/PMC7425326",
+   "pdf_candidates": []
+  },
+  "key": "kara2020",
+  "meta": {
+   "authors": [
+    "Kara, Yusuf",
+    "Kamata, Akihito",
+    "Potgieter, Cornelis",
+    "Nese, Joseph F. T."
+   ],
+   "container": "Educational and Psychological Measurement",
+   "doi": "10.1177/0013164419900208",
+   "issue": "5",
+   "pages": "847-869",
+   "publisher": "SAGE Publications",
+   "title": "Estimating Model-Based Oral Reading Fluency: A Bayesian Approach",
+   "type": "journal-article",
+   "volume": "80",
+   "year": 2020
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "kara2023equating": {
+  "access": {
+   "best_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795571/pdf/10.1177_00131644221148122.pdf",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795571/pdf/10.1177_00131644221148122.pdf",
+   "pdf_candidates": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795571/pdf/10.1177_00131644221148122.pdf"
+   ]
+  },
+  "key": "kara2023equating",
+  "meta": {
+   "authors": [
+    "Kara, Yusuf",
+    "Kamata, Akihito",
+    "Qiao, Xin",
+    "Potgieter, Cornelis J.",
+    "Nese, Joseph F. T."
+   ],
+   "container": "Educational and Psychological Measurement",
+   "doi": "10.1177/00131644221148122",
+   "issue": "1",
+   "pages": "190-209",
+   "publisher": "SAGE Publications",
+   "title": "Equating Oral Reading Fluency Scores: A Model-Based Approach",
+   "type": "journal-article",
+   "volume": "84",
+   "year": 2024
+  },
+  "method": "crossref-doi",
+  "notes": [
+   "Year differs: input 2023, registry 2024"
+  ],
+  "score": 1.0
+ },
+ "kara2023silence": {
+  "key": "kara2023silence",
+  "method": "unverified",
+  "notes": [],
+  "score": 0.0
+ },
+ "kim2010": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "kim2010",
+  "meta": {
+   "authors": [
+    "Kim, Young-Suk",
+    "Petscher, Yaacov",
+    "Schatschneider, Christopher",
+    "Foorman, Barbara"
+   ],
+   "container": "Journal of Educational Psychology",
+   "doi": "10.1037/a0019643",
+   "issue": "3",
+   "pages": "652-667",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Does growth rate in oral reading fluency matter in predicting reading comprehension achievement?",
+   "type": "journal-article",
+   "volume": "102",
+   "year": 2010
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "koenecke2020": {
+  "access": {
+   "best_pdf": "https://www.pnas.org/content/pnas/117/14/7684.full.pdf",
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "oa_status": "hybrid",
+   "oa_url": "https://www.pnas.org/content/pnas/117/14/7684.full.pdf",
+   "pdf_candidates": [
+    "https://www.pnas.org/content/pnas/117/14/7684.full.pdf"
+   ]
+  },
+  "key": "koenecke2020",
+  "meta": {
+   "authors": [
+    "Koenecke, Allison",
+    "Nam, Andrew",
+    "Lake, Emily",
+    "Nudell, Joe",
+    "Quartey, Minnie",
+    "Mengesha, Zion",
+    "Toups, Connor",
+    "Rickford, John R.",
+    "Jurafsky, Dan",
+    "Goel, Sharad"
+   ],
+   "container": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1915768117",
+   "issue": "14",
+   "pages": "7684-7689",
+   "publisher": "National Academy of Sciences",
+   "title": "Racial disparities in automated speech recognition",
+   "type": "journal-article",
+   "volume": "117",
+   "year": 2020
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "koenecke2024": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2402.08021",
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "oa_status": "green",
+   "oa_url": "https://arxiv.org/pdf/2402.08021",
+   "pdf_candidates": [
+    "https://arxiv.org/pdf/2402.08021"
+   ]
+  },
+  "key": "koenecke2024",
+  "meta": {
+   "authors": [
+    "Koenecke, Allison",
+    "Choi, Anna Seo Gyeong",
+    "Mei, Katelyn X.",
+    "Schellmann, Hilke",
+    "Sloane, Mona"
+   ],
+   "container": "The 2024 ACM Conference on Fairness, Accountability, and Transparency",
+   "doi": "10.1145/3630106.3658996",
+   "issue": null,
+   "pages": "1672-1681",
+   "publisher": "ACM",
+   "title": "Careless Whisper: Speech-to-Text Hallucination Harms",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2024
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "kuhn2010": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "kuhn2010",
+  "meta": {
+   "authors": [
+    "Kuhn, Melanie R.",
+    "Schwanenflugel, Paula J.",
+    "Meisinger, Elizabeth B."
+   ],
+   "container": "Reading Research Quarterly",
+   "doi": "10.1598/rrq.45.2.4",
+   "issue": "2",
+   "pages": "230-251",
+   "publisher": "Wiley",
+   "title": "Aligning Theory and Assessment of Reading Fluency: Automaticity, Prosody, and Definitions of Fluency",
+   "type": "journal-article",
+   "volume": "45",
+   "year": 2010
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "laberge1974": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "laberge1974",
+  "meta": {
+   "authors": [
+    "LaBerge, David",
+    "Samuels, S.Jay"
+   ],
+   "container": "Cognitive Psychology",
+   "doi": "10.1016/0010-0285(74)90015-2",
+   "issue": "2",
+   "pages": "293-323",
+   "publisher": "Elsevier BV",
+   "title": "Toward a theory of automatic information processing in reading",
+   "type": "journal-article",
+   "volume": "6",
+   "year": 1974
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "labov2010": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "labov2010",
+  "meta": {
+   "authors": [
+    "LABOV, WILLIAM",
+    "BAKER, BETTINA"
+   ],
+   "container": "Applied Psycholinguistics",
+   "doi": "10.1017/s0142716410000226",
+   "issue": "4",
+   "pages": "735-757",
+   "publisher": "Cambridge University Press (CUP)",
+   "title": "What is a reading error?",
+   "type": "journal-article",
+   "volume": "31",
+   "year": 2010
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "lee1999": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "lee1999",
+  "meta": {
+   "authors": [
+    "Lee, Sungbok",
+    "Potamianos, Alexandros",
+    "Narayanan, Shrikanth"
+   ],
+   "container": "The Journal of the Acoustical Society of America",
+   "doi": "10.1121/1.426686",
+   "issue": "3",
+   "pages": "1455-1468",
+   "publisher": "Acoustical Society of America (ASA)",
+   "title": "Acoustics of children’s speech: Developmental changes of temporal and spectral parameters",
+   "type": "journal-article",
+   "volume": "105",
+   "year": 1999
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 0.994
+ },
+ "leite2026": {
+  "access": {
+   "input_url": "https://aclanthology.org/2026.aimecon-main.53/"
+  },
+  "key": "leite2026",
+  "method": "url-title",
+  "notes": [],
+  "score": 1.0
+ },
+ "lequette2008": {
+  "key": "lequette2008",
+  "method": "unverified",
+  "notes": [],
+  "score": 0.0
+ },
+ "lete2004": {
+  "access": {
+   "best_pdf": "https://link.springer.com/content/pdf/10.3758/BF03195560.pdf",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "bronze",
+   "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03195560.pdf",
+   "pdf_candidates": [
+    "https://link.springer.com/content/pdf/10.3758/BF03195560.pdf",
+    "https://hal.science/hal-00733549v2/document"
+   ]
+  },
+  "key": "lete2004",
+  "meta": {
+   "authors": [
+    "Lété, Bernard",
+    "Sprenger-Charolles, Liliane",
+    "Colé, Pascale"
+   ],
+   "container": "Behavior Research Methods, Instruments, &amp; Computers",
+   "doi": "10.3758/bf03195560",
+   "issue": "1",
+   "pages": "156-166",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "MANULEX: A grade-level lexical database from French elementary school readers",
+   "type": "journal-article",
+   "volume": "36",
+   "year": 2004
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "linacre1989": {
+  "key": "linacre1989",
+  "method": "unverified",
+  "notes": [],
+  "score": 0.0
+ },
+ "macmillan2005": {
+  "key": "macmillan2005",
+  "meta": {
+   "authors": [
+    "Neil A. Macmillan",
+    "C. Douglas Creelman"
+   ],
+   "container": null,
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W2276504555",
+   "pages": null,
+   "title": "Detection theory: A user's guide, 2nd ed.",
+   "type": "article",
+   "volume": null,
+   "year": 2005
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 0.95
+ },
+ "miller2008": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/2805245",
+   "pdf_candidates": []
+  },
+  "key": "miller2008",
+  "meta": {
+   "authors": [
+    "Miller, Justin",
+    "Schwanenflugel, Paula J."
+   ],
+   "container": "Reading Research Quarterly",
+   "doi": "10.1598/rrq.43.4.2",
+   "issue": "4",
+   "pages": "336-354",
+   "publisher": "Wiley",
+   "title": "A Longitudinal Study of the Development of Reading Prosody as a Dimension of Oral Reading Fluency in Early Elementary School Children",
+   "type": "journal-article",
+   "volume": "43",
+   "year": 2008
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "molenaar2023": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2306.03444",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "molenaar2023",
+  "meta": {
+   "arxiv": "2306.03444",
+   "authors": [
+    "Bo Molenaar",
+    "Cristian Tejedor-Garcia",
+    "Helmer Strik",
+    "Catia Cucchiarini"
+   ],
+   "title": "Automatic Assessment of Oral Reading Accuracy for Reading Diagnostics",
+   "year": 2023
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "morris2004": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "morris2004",
+  "meta": {
+   "authors": [
+    "Morris, Andrew Cameron",
+    "Maier, Viktoria",
+    "Green, Phil"
+   ],
+   "container": "Interspeech 2004",
+   "doi": "10.21437/interspeech.2004-668",
+   "issue": null,
+   "pages": "2765-2768",
+   "publisher": "ISCA",
+   "title": "From WER and RIL to MER and WIL: improved evaluation measures for connected speech recognition",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2004
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "mostow1993": {
+  "key": "mostow1993",
+  "meta": {
+   "authors": [
+    "Jack Mostow",
+    "Alexander G. Hauptmann",
+    "Lin Chase",
+    "Steven F. Roth"
+   ],
+   "container": "National Conference on Artificial Intelligence",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W1488151731",
+   "pages": "392-397",
+   "title": "Towards a reading coach that listens: automated detection of oral reading errors",
+   "type": "conference-paper",
+   "volume": null,
+   "year": 1993
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "mostow2002": {
+  "access": {
+   "best_pdf": "https://corescholar.libraries.wright.edu/cgi/viewcontent.cgi?article=1277&context=knoesis",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://corescholar.libraries.wright.edu/cgi/viewcontent.cgi?article=1277&context=knoesis",
+   "pdf_candidates": [
+    "https://corescholar.libraries.wright.edu/cgi/viewcontent.cgi?article=1277&context=knoesis"
+   ]
+  },
+  "key": "mostow2002",
+  "meta": {
+   "authors": [
+    "Mostow, Jack",
+    "Beck, Joseph",
+    "Winter, S. Vanessa",
+    "Wang, Shaojun",
+    "Tobin, Brian"
+   ],
+   "container": "7th International Conference on Spoken Language Processing (ICSLP 2002)",
+   "doi": "10.21437/icslp.2002-249",
+   "issue": null,
+   "pages": "1221-1224",
+   "publisher": "ISCA",
+   "title": "Predicting oral reading miscues",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2002
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "mostow2009": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://www.scs.cmu.edu/afs/cs.cmu.edu/Web/People/listen2/pdfs/AIED2009-expressiveness-final.pdf",
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "mostow2009",
+  "meta": {
+   "authors": [
+    "Mostow Jack",
+    "Duong Minh"
+   ],
+   "container": "Frontiers in Artificial Intelligence and Applications",
+   "doi": "10.3233/978-1-60750-028-5-189",
+   "issue": null,
+   "pages": null,
+   "publisher": "IOS Press",
+   "title": "Automated Assessment of Oral Reading Prosody",
+   "type": "book-chapter",
+   "volume": null,
+   "year": 2009
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "nese2021": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "hybrid",
+   "oa_url": "https://doi.org/10.1037/spq0000415",
+   "pdf_candidates": []
+  },
+  "key": "nese2021",
+  "meta": {
+   "authors": [
+    "Nese, Joseph F. T.",
+    "Kamata, Akihito"
+   ],
+   "container": "School Psychology",
+   "doi": "10.1037/spq0000415",
+   "issue": "1",
+   "pages": "47-59",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Evidence for automated scoring and shorter passages of CBM-R in early elementary school.",
+   "type": "journal-article",
+   "volume": "36",
+   "year": 2021
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "oralreading2026": {
+  "access": {
+   "best_pdf": "https://aclanthology.org/2026.conll-main.35.pdf",
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "hybrid",
+   "oa_url": "https://aclanthology.org/2026.conll-main.35.pdf",
+   "pdf_candidates": [
+    "https://aclanthology.org/2026.conll-main.35.pdf"
+   ]
+  },
+  "key": "oralreading2026",
+  "meta": {
+   "authors": [
+    "Rose, Madison",
+    "Bennie, Michael",
+    "Pagliai, Valeria",
+    "Karakis, Hatice Kubra",
+    "Shen, Qian",
+    "Tai, Xinyi",
+    "Leite, Walter L.",
+    "Liu, Zoey"
+   ],
+   "container": "Proceedings of the 30th Conference on Computational Natural Language Learning",
+   "doi": "10.18653/v1/2026.conll-main.35",
+   "issue": null,
+   "pages": "588-600",
+   "publisher": "Association for Computational Linguistics",
+   "title": "A Dataset for Oral Reading in Young English Readers",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2026
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "passonneau2014": {
+  "access": {
+   "best_pdf": "http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00185",
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "diamond",
+   "oa_url": "http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00185",
+   "pdf_candidates": [
+    "http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00185"
+   ]
+  },
+  "key": "passonneau2014",
+  "meta": {
+   "authors": [
+    "Passonneau, Rebecca J.",
+    "Carpenter, Bob"
+   ],
+   "container": "Transactions of the Association for Computational Linguistics",
+   "doi": "10.1162/tacl_a_00185",
+   "issue": null,
+   "pages": "311-326",
+   "publisher": "MIT Press",
+   "title": "The Benefits of a Model of Annotation",
+   "type": "journal-article",
+   "volume": "2",
+   "year": 2014
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "patz2002": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://www.stat.cmu.edu/~brian/trs/patz-et-al-hrm-jebs-2002.pdf",
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "patz2002",
+  "meta": {
+   "authors": [
+    "Patz, Richard J.",
+    "Junker, Brian W.",
+    "Johnson, Matthew S.",
+    "Mariano, Louis T."
+   ],
+   "container": "Journal of Educational and Behavioral Statistics",
+   "doi": "10.3102/10769986027004341",
+   "issue": "4",
+   "pages": "341-384",
+   "publisher": "American Educational Research Association (AERA)",
+   "title": "The Hierarchical Rater Model for Rated Test Items and its Application to Large-Scale Educational Assessment Data",
+   "type": "journal-article",
+   "volume": "27",
+   "year": 2002
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "paun2018": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.1162/tacl_a_00040",
+   "pdf_candidates": [
+    "https://epub.uni-regensburg.de/40304/1/tacl_a_00040.pdf",
+    "https://repository.essex.ac.uk/23420/1/tacl_a_00040.pdf",
+    "https://iris.unibocconi.it/bitstream/11565/4023239/1/tacl_a_00040.pdf"
+   ]
+  },
+  "key": "paun2018",
+  "meta": {
+   "authors": [
+    "Paun, Silviu",
+    "Carpenter, Bob",
+    "Chamberlain, Jon",
+    "Hovy, Dirk",
+    "Kruschwitz, Udo",
+    "Poesio, Massimo"
+   ],
+   "container": "Transactions of the Association for Computational Linguistics",
+   "doi": "10.1162/tacl_a_00040",
+   "issue": null,
+   "pages": "571-585",
+   "publisher": "MIT Press - Journals",
+   "title": "Comparing Bayesian Models of Annotation",
+   "type": "journal-article",
+   "volume": "6",
+   "year": 2018
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "perfetti2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "perfetti2007",
+  "meta": {
+   "authors": [
+    "Perfetti, Charles"
+   ],
+   "container": "Scientific Studies of Reading",
+   "doi": "10.1080/10888430701530730",
+   "issue": "4",
+   "pages": "357-383",
+   "publisher": "Informa UK Limited",
+   "title": "Reading Ability: Lexical Quality to Comprehension",
+   "type": "journal-article",
+   "volume": "11",
+   "year": 2007
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "perry2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "perry2007",
+  "meta": {
+   "authors": [
+    "Perry, Conrad",
+    "Ziegler, Johannes C.",
+    "Zorzi, Marco"
+   ],
+   "container": "Psychological Review",
+   "doi": "10.1037/0033-295x.114.2.273",
+   "issue": "2",
+   "pages": "273-315",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Nested incremental modeling in the development of computational theories: The CDP+ model of reading aloud.",
+   "type": "journal-article",
+   "volume": "114",
+   "year": 2007
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "perry2019": {
+  "access": {
+   "best_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0956797618823540",
+   "is_oa": true,
+   "license": "cc-by-nc",
+   "oa_status": "hybrid",
+   "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0956797618823540",
+   "pdf_candidates": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/0956797618823540"
+   ]
+  },
+  "key": "perry2019",
+  "meta": {
+   "authors": [
+    "Perry, Conrad",
+    "Zorzi, Marco",
+    "Ziegler, Johannes C."
+   ],
+   "container": "Psychological Science",
+   "doi": "10.1177/0956797618823540",
+   "issue": "3",
+   "pages": "386-395",
+   "publisher": "SAGE Publications",
+   "title": "Understanding Dyslexia Through Personalized Large-Scale Computational Models",
+   "type": "journal-article",
+   "volume": "30",
+   "year": 2019
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "petscher2013": {
+  "access": {
+   "best_pdf": null,
+   "input_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4557774",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4557774",
+   "pdf_candidates": []
+  },
+  "key": "petscher2013",
+  "meta": {
+   "authors": [
+    "Petscher, Yaacov",
+    "Cummings, Kelli Dawn",
+    "Biancarosa, Gina",
+    "Fien, Hank"
+   ],
+   "container": "Assessment for Effective Intervention",
+   "doi": "10.1177/1534508412461434",
+   "issue": "2",
+   "pages": "71-75",
+   "publisher": "SAGE Publications",
+   "title": "Advanced (Measurement) Applications of Curriculum-Based Measurement in Reading",
+   "type": "journal-article",
+   "volume": "38",
+   "year": 2013
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "potamianos2003": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "potamianos2003",
+  "meta": {
+   "authors": [
+    "Potamianos, A.",
+    "Narayanan, S."
+   ],
+   "container": "IEEE Transactions on Speech and Audio Processing",
+   "doi": "10.1109/tsa.2003.818026",
+   "issue": "6",
+   "pages": "603-616",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Robust recognition of children's speech",
+   "type": "journal-article",
+   "volume": "11",
+   "year": 2003
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "potgieter2017": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/1705.10446",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "potgieter2017",
+  "meta": {
+   "arxiv": "1705.10446",
+   "authors": [
+    "Cornelis J. Potgieter",
+    "Akihito Kamata",
+    "Yusuf Kara"
+   ],
+   "title": "An EM Algorithm for Estimating an Oral Reading Speed and Accuracy Model",
+   "year": 2017
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "potgieter2024": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "potgieter2024",
+  "meta": {
+   "authors": [
+    "Potgieter, Cornelis",
+    "Qiao, Xin",
+    "Kamata, Akihito",
+    "Kara, Yusuf"
+   ],
+   "container": "Journal of Educational Measurement",
+   "doi": "10.1111/jedm.12404",
+   "issue": "3",
+   "pages": "542-559",
+   "publisher": "Wiley",
+   "title": "Likelihood‐Based Estimation of Model‐Derived Oral Reading Fluency",
+   "type": "journal-article",
+   "volume": "61",
+   "year": 2024
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 0.984
+ },
+ "pradhan2024": {
+  "access": {
+   "best_pdf": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1052.pdf",
+   "input_url": "https://aclanthology.org/2024.lrec-main.1052/",
+   "is_oa": true,
+   "license": "cc-by-nc-sa",
+   "oa_status": "hybrid",
+   "oa_url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1052.pdf",
+   "pdf_candidates": [
+    "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1052.pdf",
+    "https://arxiv.org/pdf/2309.13347"
+   ]
+  },
+  "key": "pradhan2024",
+  "meta": {
+   "authors": [
+    "Pradhan, Sameer",
+    "Cole, Ronald A.",
+    "Ward, Wayne H."
+   ],
+   "container": "Proceedings of the Language Resources and Evaluation Conference",
+   "doi": "10.63317/3oyyfeeq9pwo",
+   "issue": null,
+   "pages": "12040-12045",
+   "publisher": "European Language Resources Association (ELRA) and ICCL",
+   "title": "My Science Tutor (MyST)–a Large Corpus of Children’s Conversational Speech",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2024
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.993
+ },
+ "price2009": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "price2009",
+  "meta": {
+   "authors": [
+    "Price, Patti",
+    "Tepperman, Joseph",
+    "Iseli, Markus",
+    "Duong, Thao",
+    "Black, Matthew",
+    "Wang, Shizhen",
+    "Boscardin, Christy Kim",
+    "Heritage, Margaret",
+    "David Pearson, P.",
+    "Narayanan, Shrikanth",
+    "Alwan, Abeer"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2009.05.001",
+   "issue": "10",
+   "pages": "968-984",
+   "publisher": "Elsevier BV",
+   "title": "Assessment of emerging reading skills in young native speakers and language learners",
+   "type": "journal-article",
+   "volume": "51",
+   "year": 2009
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "pritchard2018": {
+  "access": {
+   "best_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12571",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "bronze",
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12571",
+   "pdf_candidates": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12571"
+   ]
+  },
+  "key": "pritchard2018",
+  "meta": {
+   "authors": [
+    "Pritchard, Stephen C.",
+    "Coltheart, Max",
+    "Marinus, Eva",
+    "Castles, Anne"
+   ],
+   "container": "Cognitive Science",
+   "doi": "10.1111/cogs.12571",
+   "issue": "3",
+   "pages": "722-770",
+   "publisher": "Wiley",
+   "title": "A Computational Model of the Self‐Teaching Hypothesis Based on the Dual‐Route Cascaded Model of Reading",
+   "type": "journal-article",
+   "volume": "42",
+   "year": 2018
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.99
+ },
+ "proenca2016": {
+  "access": {
+   "best_pdf": "https://repositorio.iscte-iul.pt/bitstream/10071/28517/1/conferenceObject_30630.pdf",
+   "input_url": "https://microsoft.com/en-us/research/wp-content/uploads/2016/07/PROPOR2016_Proenca_etal_LetsRead_v1.0_notblind.pdf",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://repositorio.iscte-iul.pt/bitstream/10071/28517/1/conferenceObject_30630.pdf",
+   "pdf_candidates": [
+    "https://repositorio.iscte-iul.pt/bitstream/10071/28517/1/conferenceObject_30630.pdf"
+   ]
+  },
+  "key": "proenca2016",
+  "meta": {
+   "authors": [
+    "Proença, Jorge",
+    "Celorico, Dirce",
+    "Lopes, Carla",
+    "Dias, Miguel Sales",
+    "Tjalve, Michael",
+    "Stolcke, Andreas",
+    "Candeias, Sara",
+    "Perdigão, Fernando"
+   ],
+   "container": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-319-41552-9_39",
+   "issue": null,
+   "pages": "385-395",
+   "publisher": "Springer International Publishing",
+   "title": "Design and Analysis of a Database to Evaluate Children’s Reading Aloud Performance",
+   "type": "book-chapter",
+   "volume": null,
+   "year": 2016
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.994
+ },
+ "proenca2017": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "proenca2017",
+  "meta": {
+   "authors": [
+    "Proença, Jorge",
+    "Lopes, Carla",
+    "Tjalve, Michael",
+    "Stolcke, Andreas",
+    "Candeias, Sara",
+    "Perdigão, Fernando"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/j.specom.2017.08.006",
+   "issue": null,
+   "pages": "1-14",
+   "publisher": "Elsevier BV",
+   "title": "Automatic evaluation of reading aloud performance in children",
+   "type": "journal-article",
+   "volume": "94",
+   "year": 2017
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "proenca2018": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "http://hdl.handle.net/10400.8/3353",
+   "pdf_candidates": []
+  },
+  "key": "proenca2018",
+  "meta": {
+   "authors": [
+    "Proenca, Jorge",
+    "Lopes, Carla",
+    "Tjalve, Michael",
+    "Stolcke, Andreas",
+    "Candeias, Sara",
+    "Perdigao, Fernando"
+   ],
+   "container": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+   "doi": "10.1109/taslp.2018.2820429",
+   "issue": "7",
+   "pages": "1207-1219",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Mispronunciation Detection in Children's Reading of Sentences",
+   "type": "journal-article",
+   "volume": "26",
+   "year": 2018
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "qiao2025": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12125017/",
+   "pdf_candidates": []
+  },
+  "key": "qiao2025",
+  "meta": {
+   "authors": [
+    "Qiao, Xin",
+    "Kamata, Akihito",
+    "Kara, Yusuf",
+    "Potgieter, Cornelis",
+    "Nese, Joseph F. T."
+   ],
+   "container": "Educational and Psychological Measurement",
+   "doi": "10.1177/00131644251335914",
+   "issue": "6",
+   "pages": "1200-1224",
+   "publisher": "SAGE Publications",
+   "title": "Beta-Binomial Model for Count Data: An Application in Estimating Model-Based Oral Reading Fluency",
+   "type": "journal-article",
+   "volume": "85",
+   "year": 2025
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "rasch1960": {
+  "key": "rasch1960",
+  "method": "unverified",
+  "notes": [
+   "Classic book; automatic search matched an unrelated authorless item, so not machine-verified"
+  ],
+  "score": 0.0
+ },
+ "rasch1961": {
+  "access": {
+   "input_url": "https://digicoll.lib.berkeley.edu/record/112993/files/math_s4_v4_article-22.pdf"
+  },
+  "key": "rasch1961",
+  "meta": {
+   "authors": [
+    "George Rasch"
+   ],
+   "container": "Project Euclid (Cornell University)",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W1561581337",
+   "pages": "321-334",
+   "title": "On General Laws and the Meaning of Measurement in Psychology",
+   "type": "article",
+   "volume": null,
+   "year": 1961
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "raykar2010": {
+  "key": "raykar2010",
+  "meta": {
+   "authors": [
+    "Vikas Chandrakant Raykar",
+    "Shipeng Yu",
+    "Linda H. Zhao",
+    "Gerardo Hermosillo Valadez",
+    "Charles Florin",
+    "Luca Bogoni",
+    "Linda P. Moy"
+   ],
+   "container": "Journal of Machine Learning Research",
+   "doi": null,
+   "issue": "43",
+   "openalex": "https://openalex.org/W2134305421",
+   "pages": "1297-1322",
+   "title": "Learning From Crowds",
+   "type": "article",
+   "volume": "11",
+   "year": 2010
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "reed2014": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "reed2014",
+  "meta": {
+   "authors": [
+    "Reed, Deborah K.",
+    "Cummings, Kelli D.",
+    "Schaper, Andrew",
+    "Biancarosa, Gina"
+   ],
+   "container": "Review of Educational Research",
+   "doi": "10.3102/0034654314522131",
+   "issue": "2",
+   "pages": "275-321",
+   "publisher": "American Educational Research Association (AERA)",
+   "title": "Assessment Fidelity in Reading Intervention Research: A Synthesis of the Literature",
+   "type": "journal-article",
+   "volume": "84",
+   "year": 2014
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "reed2019": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "reed2019",
+  "meta": {
+   "authors": [
+    "Reed, Deborah K.",
+    "Cummings, Kelli D.",
+    "Schaper, Andrew",
+    "Lynn, Devon",
+    "Biancarosa, Gina"
+   ],
+   "container": "Reading and Writing",
+   "doi": "10.1007/s11145-018-9899-5",
+   "issue": "4",
+   "pages": "1009-1035",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "Accuracy in identifying students’ miscues during oral reading: a taxonomy of scorers’ mismarkings",
+   "type": "journal-article",
+   "volume": "32",
+   "year": 2019
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "ristad1998": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "ristad1998",
+  "meta": {
+   "authors": [
+    "Ristad, E.S.",
+    "Yianilos, P.N."
+   ],
+   "container": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/34.682181",
+   "issue": "5",
+   "pages": "522-532",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Learning string-edit distance",
+   "type": "journal-article",
+   "volume": "20",
+   "year": 1998
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "sabu2021": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "sabu2021",
+  "meta": {
+   "authors": [
+    "Sabu, Kamini",
+    "Rao, Preeti"
+   ],
+   "container": "Computer Speech &amp; Language",
+   "doi": "10.1016/j.csl.2021.101200",
+   "issue": null,
+   "pages": "101200",
+   "publisher": "Elsevier BV",
+   "title": "Prosodic event detection in children’s read speech",
+   "type": "journal-article",
+   "volume": "68",
+   "year": 2021
+  },
+  "method": "crossref-search",
+  "notes": [
+   "Speaker population and language not yet checked (abstract unavailable); confirm it meets the European-language rule"
+  ],
+  "score": 0.99
+ },
+ "samuel1981": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "samuel1981",
+  "meta": {
+   "authors": [
+    "Samuel, Arthur G."
+   ],
+   "container": "Journal of Experimental Psychology: General",
+   "doi": "10.1037/0096-3445.110.4.474",
+   "issue": "4",
+   "pages": "474-494",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Phonemic restoration: Insights from a new methodology.",
+   "type": "journal-article",
+   "volume": "110",
+   "year": 1981
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "schatzmann2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "schatzmann2007",
+  "meta": {
+   "authors": [
+    "Schatzmann, Jost",
+    "Thomson, Blaise",
+    "Young, Steve"
+   ],
+   "container": "2007 IEEE Workshop on Automatic Speech Recognition &amp; Understanding (ASRU)",
+   "doi": "10.1109/asru.2007.4430167",
+   "issue": null,
+   "pages": "526-531",
+   "publisher": "IEEE",
+   "title": "Error simulation for training statistical dialogue systems",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "schwanenflugel2004": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2748352/",
+   "pdf_candidates": []
+  },
+  "key": "schwanenflugel2004",
+  "meta": {
+   "authors": [
+    "Schwanenflugel, Paula J.",
+    "Hamilton, Anne Marie",
+    "Kuhn, Melanie R.",
+    "Wisenbaker, Joseph M.",
+    "Stahl, Steven A."
+   ],
+   "container": "Journal of Educational Psychology",
+   "doi": "10.1037/0022-0663.96.1.119",
+   "issue": "1",
+   "pages": "119-129",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Becoming a Fluent Reader: Reading Skill and Prosodic Features in the Oral Reading of Young Readers.",
+   "type": "journal-article",
+   "volume": "96",
+   "year": 2004
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "sctk": {
+  "access": {
+   "input_url": "https://github.com/usnistgov/SCTK"
+  },
+  "key": "sctk",
+  "method": "url-only",
+  "notes": [],
+  "score": 0.0
+ },
+ "serai2022": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2103.12258",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://arxiv.org/pdf/2103.12258",
+   "pdf_candidates": [
+    "https://arxiv.org/pdf/2103.12258"
+   ]
+  },
+  "key": "serai2022",
+  "meta": {
+   "authors": [
+    "Serai, Prashant",
+    "Sunder, Vishal",
+    "Fosler-Lussier, Eric"
+   ],
+   "container": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+   "doi": "10.1109/taslp.2022.3145313",
+   "issue": null,
+   "pages": "890-900",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Hallucination of Speech Recognition Errors With Sequence to Sequence Learning",
+   "type": "journal-article",
+   "volume": "30",
+   "year": 2022
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "seymour2003": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "seymour2003",
+  "meta": {
+   "authors": [
+    "Seymour, Philip H. K.",
+    "Aro, Mikko",
+    "Erskine, Jane M.",
+    "collaboration with COST Action A8 network"
+   ],
+   "container": "British Journal of Psychology",
+   "doi": "10.1348/000712603321661859",
+   "issue": "2",
+   "pages": "143-174",
+   "publisher": "Wiley",
+   "title": "Foundation literacy acquisition in European orthographies",
+   "type": "journal-article",
+   "volume": "94",
+   "year": 2003
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "share1995": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "share1995",
+  "meta": {
+   "authors": [
+    "Share, David L."
+   ],
+   "container": "Cognition",
+   "doi": "10.1016/0010-0277(94)00645-2",
+   "issue": "2",
+   "pages": "151-218",
+   "publisher": "Elsevier BV",
+   "title": "Phonological recoding and self-teaching: sine qua non of reading acquisition",
+   "type": "journal-article",
+   "volume": "55",
+   "year": 1995
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "shivakumar2020": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": null,
+   "oa_status": "green",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199459/",
+   "pdf_candidates": [
+    "https://arxiv.org/pdf/1805.03322"
+   ]
+  },
+  "key": "shivakumar2020",
+  "meta": {
+   "authors": [
+    "Gurunath Shivakumar, Prashanth",
+    "Georgiou, Panayiotis"
+   ],
+   "container": "Computer Speech &amp; Language",
+   "doi": "10.1016/j.csl.2020.101077",
+   "issue": null,
+   "pages": "101077",
+   "publisher": "Elsevier BV",
+   "title": "Transfer learning from adult to children for speech recognition: Evaluation, analysis and recommendations",
+   "type": "journal-article",
+   "volume": "63",
+   "year": 2020
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "shobaki2000": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "shobaki2000",
+  "meta": {
+   "authors": [
+    "Shobaki, Khaldoun",
+    "Hosom, John-Paul",
+    "Cole, Ronald A."
+   ],
+   "container": "6th International Conference on Spoken Language Processing (ICSLP 2000)",
+   "doi": "10.21437/icslp.2000-800",
+   "issue": null,
+   "pages": "vol. 4, 258-261-0",
+   "publisher": "ISCA",
+   "title": "The OGI kids² speech corpus and recognizers",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2000
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 0.988
+ },
+ "shriberg1994": {
+  "key": "shriberg1994",
+  "method": "unverified",
+  "notes": [],
+  "score": 0.0
+ },
+ "simonnet2018": {
+  "access": {
+   "best_pdf": "http://www.lrec-conf.org/proceedings/lrec2018/pdf/827.pdf",
+   "is_oa": true,
+   "license": "cc-by-nc",
+   "oa_status": "hybrid",
+   "oa_url": "http://www.lrec-conf.org/proceedings/lrec2018/pdf/827.pdf",
+   "pdf_candidates": [
+    "http://www.lrec-conf.org/proceedings/lrec2018/pdf/827.pdf",
+    "https://hal-univ-lemans.archives-ouvertes.fr/hal-01715923/file/simonnet-lrec.pdf"
+   ]
+  },
+  "key": "simonnet2018",
+  "meta": {
+   "authors": [
+    "Simonnet, Edwin",
+    "Ghannay, Sahar",
+    "Camelin, Nathalie",
+    "Estève, Yannick"
+   ],
+   "container": "Proceedings of the Language Resources and Evaluation Conference",
+   "doi": "10.63317/2varfyg7dorv",
+   "issue": null,
+   "pages": null,
+   "publisher": "European Language Resources Association (ELRA)",
+   "title": "Simulating ASR errors for training SLU systems",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2018
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "smith2025": {
+  "access": {
+   "best_pdf": "https://arxiv.org/pdf/2505.23627",
+   "is_oa": true,
+   "oa_status": "green"
+  },
+  "key": "smith2025",
+  "meta": {
+   "arxiv": "2505.23627",
+   "authors": [
+    "Griffin Dietz Smith",
+    "Dianna Yee",
+    "Jennifer King Chen",
+    "Leah Findlater"
+   ],
+   "title": "Prompting Whisper for Improved Verbatim Transcription and End-to-end Miscue Detection",
+   "year": 2025
+  },
+  "method": "arxiv",
+  "notes": [],
+  "score": 1.0
+ },
+ "sprengercharolles2003": {
+  "access": {
+   "best_pdf": "https://hal.science/hal-00733551/document",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://hal.science/hal-00733551/document",
+   "pdf_candidates": [
+    "https://hal.science/hal-00733551/document"
+   ]
+  },
+  "key": "sprengercharolles2003",
+  "meta": {
+   "authors": [
+    "Sprenger-Charolles, Liliane",
+    "Siegel, Linda S",
+    "Béchennec, Danielle",
+    "Serniclaes, Willy"
+   ],
+   "container": "Journal of Experimental Child Psychology",
+   "doi": "10.1016/s0022-0965(03)00024-9",
+   "issue": "3",
+   "pages": "194-217",
+   "publisher": "Elsevier BV",
+   "title": "Development of phonological and orthographic processing in reading aloud, in silent reading, and in spelling: A four-year longitudinal study",
+   "type": "journal-article",
+   "volume": "84",
+   "year": 2003
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "suarezcoalla2016": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "suarezcoalla2016",
+  "meta": {
+   "authors": [
+    "Suárez‐Coalla, Paz",
+    "Álvarez‐Cañizo, Marta",
+    "Cuetos, Fernando"
+   ],
+   "container": "Journal of Research in Reading",
+   "doi": "10.1111/1467-9817.12043",
+   "issue": "3",
+   "pages": "292-311",
+   "publisher": "Wiley",
+   "title": "Orthographic learning in Spanish children",
+   "type": "journal-article",
+   "volume": "39",
+   "year": 2016
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "tepperman2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "tepperman2007",
+  "meta": {
+   "authors": [
+    "Tepperman, Joseph",
+    "Black, Matthew",
+    "Price, Patti",
+    "Lee, Sungbok",
+    "Kazemzadeh, Abe",
+    "Gerosa, Matteo",
+    "Heritage, Margaret",
+    "Alwan, Abeer",
+    "Narayanan, Shrikanth S."
+   ],
+   "container": "Interspeech 2007",
+   "doi": "10.21437/interspeech.2007-595",
+   "issue": null,
+   "pages": "2185-2188",
+   "publisher": "ISCA",
+   "title": "A Bayesian network classifier for word-level reading assessment",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "tepperman2011": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "tepperman2011",
+  "meta": {
+   "authors": [
+    "Tepperman, Joseph",
+    "Sungbok Lee",
+    "Narayanan, Shrikanth",
+    "Alwan, Abeer"
+   ],
+   "container": "IEEE Transactions on Audio, Speech, and Language Processing",
+   "doi": "10.1109/tasl.2010.2047812",
+   "issue": "2",
+   "pages": "348-360",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "A Generative Student Model for Scoring Word Reading Skills",
+   "type": "journal-article",
+   "volume": "19",
+   "year": 2011
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "tsvetkov2014": {
+  "access": {
+   "best_pdf": "https://aclanthology.org/E14-1065.pdf",
+   "is_oa": true,
+   "license": "cc-by-nc-sa",
+   "oa_status": "hybrid",
+   "oa_url": "https://aclanthology.org/E14-1065.pdf",
+   "pdf_candidates": [
+    "https://aclanthology.org/E14-1065.pdf"
+   ]
+  },
+  "key": "tsvetkov2014",
+  "meta": {
+   "authors": [
+    "Tsvetkov, Yulia",
+    "Metze, Florian",
+    "Dyer, Chris"
+   ],
+   "container": "Proceedings of the 14th Conference of the European Chapter of the Association for Computational Linguistics",
+   "doi": "10.3115/v1/e14-1065",
+   "issue": null,
+   "pages": "616-625",
+   "publisher": "Association for Computational Linguistics",
+   "title": "Augmenting Translation Models with Simulated Acoustic Confusions for Improved Spoken Language Translation",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2014
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "vanderlinden2007": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://research.utwente.nl/en/publications/442e2f74-c2ab-4c1b-9aeb-b65d94c08841",
+   "pdf_candidates": []
+  },
+  "key": "vanderlinden2007",
+  "meta": {
+   "authors": [
+    "van der Linden, Wim J."
+   ],
+   "container": "Psychometrika",
+   "doi": "10.1007/s11336-006-1478-z",
+   "issue": "3",
+   "pages": "287-308",
+   "publisher": "Cambridge University Press (CUP)",
+   "title": "A Hierarchical Framework for Modeling Speed and Accuracy on Test Items",
+   "type": "journal-article",
+   "volume": "72",
+   "year": 2007
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "verhelst2009": {
+  "access": {
+   "input_url": "https://cito.nl/media/1mpbfukl/a-poisson-gamma-model-for-speed-tests-2009-2.pdf"
+  },
+  "key": "verhelst2009",
+  "meta": {
+   "authors": [
+    "Norman D. Verhelst",
+    "F. H. Kamphuis"
+   ],
+   "container": null,
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W2554405176",
+   "pages": null,
+   "title": "A Poisson-Gamma model for speed tests",
+   "type": "article",
+   "volume": null,
+   "year": 2009
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "vidal2025": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "vidal2025",
+  "meta": {
+   "authors": [
+    "Vidal, Jazmín",
+    "Ferrer, Luciana",
+    "Kamienkowski, Juan Esteban",
+    "Riera, Pablo"
+   ],
+   "container": "Interspeech 2025",
+   "doi": "10.21437/interspeech.2025-936",
+   "issue": null,
+   "pages": "2855-2859",
+   "publisher": "ISCA",
+   "title": "Improving Automatic Speech Recognition for Children's Reading Assessment with Disfluency-aware Language Models",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2025
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "wang2020": {
+  "access": {
+   "best_pdf": "https://www.aclweb.org/anthology/2020.nlp4convai-1.8.pdf",
+   "is_oa": true,
+   "license": null,
+   "oa_status": "bronze",
+   "oa_url": "https://www.aclweb.org/anthology/2020.nlp4convai-1.8.pdf",
+   "pdf_candidates": [
+    "https://www.aclweb.org/anthology/2020.nlp4convai-1.8.pdf",
+    "https://arxiv.org/pdf/2006.05635"
+   ]
+  },
+  "key": "wang2020",
+  "meta": {
+   "authors": [
+    "Wang, Longshaokan",
+    "Fazel-Zarandi, Maryam",
+    "Tiwari, Aditya",
+    "Matsoukas, Spyros",
+    "Polymenakos, Lazaros"
+   ],
+   "container": "Proceedings of the 2nd Workshop on Natural Language Processing for Conversational AI",
+   "doi": "10.18653/v1/2020.nlp4convai-1.8",
+   "issue": null,
+   "pages": "63-70",
+   "publisher": "Association for Computational Linguistics",
+   "title": "Data Augmentation for Training Dialog Models Robust to Speech Recognition Errors",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2020
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "warren1970": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "warren1970",
+  "meta": {
+   "authors": [
+    "Warren, Richard M."
+   ],
+   "container": "Science",
+   "doi": "10.1126/science.167.3917.392",
+   "issue": "3917",
+   "pages": "392-393",
+   "publisher": "American Association for the Advancement of Science (AAAS)",
+   "title": "Perceptual Restoration of Missing Speech Sounds",
+   "type": "journal-article",
+   "volume": "167",
+   "year": 1970
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "whitehill2009": {
+  "key": "whitehill2009",
+  "meta": {
+   "authors": [
+    "Jacob Whitehill",
+    "Tingfan Wu",
+    "Jacob Bergsma",
+    "Javier R. Movellan",
+    "Paul Ruvolo"
+   ],
+   "container": "neural information processing systems",
+   "doi": null,
+   "issue": null,
+   "openalex": "https://openalex.org/W2142518823",
+   "pages": "2035-2043",
+   "title": "Whose Vote Should Count More: Optimal Integration of Labels from Labelers of Unknown Expertise",
+   "type": "conference-paper",
+   "volume": "22",
+   "year": 2009
+  },
+  "method": "openalex-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "witt2000": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "witt2000",
+  "meta": {
+   "authors": [
+    "Witt, S.M",
+    "Young, S.J"
+   ],
+   "container": "Speech Communication",
+   "doi": "10.1016/s0167-6393(99)00044-8",
+   "issue": "2-3",
+   "pages": "95-108",
+   "publisher": "Elsevier BV",
+   "title": "Phone-level pronunciation scoring and assessment for interactive language learning",
+   "type": "journal-article",
+   "volume": "30",
+   "year": 2000
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "yilmaz2014": {
+  "access": {
+   "best_pdf": "https://lirias.kuleuven.be/bitstream/123456789/456685/1/3740_postprint.pdf",
+   "is_oa": true,
+   "license": "other-oa",
+   "oa_status": "green",
+   "oa_url": "https://lirias.kuleuven.be/bitstream/123456789/456685/1/3740_postprint.pdf",
+   "pdf_candidates": [
+    "https://lirias.kuleuven.be/bitstream/123456789/456685/1/3740_postprint.pdf"
+   ]
+  },
+  "key": "yilmaz2014",
+  "meta": {
+   "authors": [
+    "Yılmaz, Emre",
+    "Pelemans, Joris",
+    "Van hamme, Hugo"
+   ],
+   "container": "Interspeech 2014",
+   "doi": "10.21437/interspeech.2014-256",
+   "issue": null,
+   "pages": "969-972",
+   "publisher": "ISCA",
+   "title": "Automatic assessment of children's reading with the FLaVoR decoding using a phone confusion model",
+   "type": "proceedings-article",
+   "volume": null,
+   "year": 2014
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "ziegler2005": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "ziegler2005",
+  "meta": {
+   "authors": [
+    "Ziegler, Johannes C.",
+    "Goswami, Usha"
+   ],
+   "container": "Psychological Bulletin",
+   "doi": "10.1037/0033-2909.131.1.3",
+   "issue": "1",
+   "pages": "3-29",
+   "publisher": "American Psychological Association (APA)",
+   "title": "Reading Acquisition, Developmental Dyslexia, and Skilled Reading Across Languages: A Psycholinguistic Grain Size Theory.",
+   "type": "journal-article",
+   "volume": "131",
+   "year": 2005
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "ziegler2014": {
+  "access": {
+   "best_pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2012.0397",
+   "is_oa": true,
+   "license": "cc-by",
+   "oa_status": "hybrid",
+   "oa_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2012.0397",
+   "pdf_candidates": [
+    "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2012.0397"
+   ]
+  },
+  "key": "ziegler2014",
+  "meta": {
+   "authors": [
+    "Ziegler, Johannes C.",
+    "Perry, Conrad",
+    "Zorzi, Marco"
+   ],
+   "container": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+   "doi": "10.1098/rstb.2012.0397",
+   "issue": "1634",
+   "pages": "20120397",
+   "publisher": "The Royal Society",
+   "title": "Modelling reading development through phonological decoding and self-teaching: implications for dyslexia",
+   "type": "journal-article",
+   "volume": "369",
+   "year": 2014
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ },
+ "ziegler2020": {
+  "access": {
+   "best_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0963721420915873",
+   "is_oa": true,
+   "license": "cc-by-nc",
+   "oa_status": "hybrid",
+   "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0963721420915873",
+   "pdf_candidates": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/0963721420915873",
+    "https://www.research.unipd.it/bitstream/11577/3469770/2/ziegler-et-al-2020-learning-to-read-and-dyslexia-from-theory-to-intervention-through-personalized-computational-models.pdf"
+   ]
+  },
+  "key": "ziegler2020",
+  "meta": {
+   "authors": [
+    "Ziegler, Johannes C.",
+    "Perry, Conrad",
+    "Zorzi, Marco"
+   ],
+   "container": "Current Directions in Psychological Science",
+   "doi": "10.1177/0963721420915873",
+   "issue": "3",
+   "pages": "293-300",
+   "publisher": "SAGE Publications",
+   "title": "Learning to Read and Dyslexia: From Theory to Intervention Through Personalized Computational Models",
+   "type": "journal-article",
+   "volume": "29",
+   "year": 2020
+  },
+  "method": "crossref-search",
+  "notes": [],
+  "score": 1.0
+ },
+ "zoccolotti2005": {
+  "access": {
+   "best_pdf": null,
+   "is_oa": false,
+   "license": null,
+   "oa_status": "closed",
+   "oa_url": null,
+   "pdf_candidates": []
+  },
+  "key": "zoccolotti2005",
+  "meta": {
+   "authors": [
+    "Zoccolotti, Pierluigi",
+    "De Luca, Maria",
+    "Di Pace, Enrico",
+    "Gasperini, Filippo",
+    "Judica, Anna",
+    "Spinelli, Donatella"
+   ],
+   "container": "Brain and Language",
+   "doi": "10.1016/j.bandl.2004.10.010",
+   "issue": "3",
+   "pages": "369-373",
+   "publisher": "Elsevier BV",
+   "title": "Word length effect in early reading and in developmental dyslexia",
+   "type": "journal-article",
+   "volume": "93",
+   "year": 2005
+  },
+  "method": "crossref-doi",
+  "notes": [],
+  "score": 1.0
+ }
+}

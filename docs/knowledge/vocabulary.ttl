@@ -1,0 +1,1534 @@
+# Canonical SKOS vocabulary. Edit this file directly; bump owl:versionInfo on semantic changes and
+# regenerate the glossary with: python scripts/validate.py --write-glossary
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rfm: <urn:reading-fluency-model:concept:> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+rfm:ablation a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Controlled removal or alteration of a component."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "ablation" ;
+    skos:prefLabel "Ablation"@en .
+
+rfm:acceptance-test a skos:Concept ;
+    skos:broader rfm:validation ;
+    skos:definition "Check tied to an explicit requirement or gate."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "acceptance-test" ;
+    skos:prefLabel "Acceptance test"@en .
+
+rfm:asr-deletion a skos:Concept ;
+    skos:broader rfm:asr-edit-error ;
+    skos:definition "Recogniser omits a unit that was spoken."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-deletion" ;
+    skos:prefLabel "ASR deletion"@en .
+
+rfm:asr-hallucination a skos:Concept ;
+    skos:broader rfm:asr-insertion ;
+    skos:definition "Insertion of whole words or phrases with no acoustic basis."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-hallucination" ;
+    skos:prefLabel "ASR hallucination"@en .
+
+rfm:asr-substitution a skos:Concept ;
+    skos:broader rfm:asr-edit-error ;
+    skos:definition "Recogniser outputs a different unit than the one spoken."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-substitution" ;
+    skos:prefLabel "ASR substitution"@en .
+
+rfm:child-speech-variability a skos:Concept ;
+    skos:broader rfm:recognition-construct ;
+    skos:definition "Age-dependent acoustic variability of children's speech that degrades recognition."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "child-speech-variability" ;
+    skos:prefLabel "Child speech variability"@en .
+
+rfm:configuration a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Versioned specification of execution parameters."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "configuration" ;
+    skos:prefLabel "Configuration"@en .
+
+rfm:controlled-vocabulary a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Governed set of concepts with defined labels and relationships."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "controlled-vocabulary" ;
+    skos:prefLabel "Controlled vocabulary"@en .
+
+rfm:correct-reading a skos:Concept ;
+    skos:broader rfm:reading-event ;
+    skos:definition "Production of the target word as expected, without deviation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "correct-reading" ;
+    skos:prefLabel "Correct reading"@en ;
+    skos:scopeNote "Whether near-correct realisations count as correct is decided by the scoring policy."@en .
+
+rfm:data-rights a skos:Concept ;
+    skos:broader rfm:constraint ;
+    skos:definition "Permissions and restrictions governing data use."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "data-rights" ;
+    skos:prefLabel "Data rights"@en .
+
+rfm:developmental-dyslexia a skos:Concept ;
+    skos:altLabel "Dyslexia"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Specific and persistent difficulty in accurate or fluent word reading."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "developmental-dyslexia" ;
+    skos:prefLabel "Developmental dyslexia"@en ;
+    skos:scopeNote "Used to describe populations studied in sources; not a diagnostic category assigned by this project."@en .
+
+rfm:developmental-phase a skos:Concept ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Discrete stage of word-reading development with characteristic error patterns."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "developmental-phase" ;
+    skos:prefLabel "Developmental phase"@en ;
+    skos:scopeNote "A discrete alternative to a continuous child latent state."@en .
+
+rfm:effect-size a skos:Concept ;
+    skos:broader rfm:metric ;
+    skos:definition "Magnitude of a difference or association under a specified measure."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "effect-size" ;
+    skos:prefLabel "Effect size"@en .
+
+rfm:examiner-error a skos:Concept ;
+    skos:altLabel "Scorer mismarking"@en ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Discrepancy between a scorer's marking and the reference label, including administration errors."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "examiner-error" ;
+    skos:prefLabel "Examiner error"@en .
+
+rfm:execution-lineage a skos:Concept ;
+    skos:broader rfm:provenance ;
+    skos:definition "Trace of code, settings, environment and execution."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "execution-lineage" ;
+    skos:prefLabel "Execution lineage"@en .
+
+rfm:exploratory-evidence a skos:Concept ;
+    skos:broader rfm:evidence ;
+    skos:definition "Observation from analysis not fixed in advance."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "exploratory-evidence" ;
+    skos:prefLabel "Exploratory evidence"@en .
+
+rfm:false-start a skos:Concept ;
+    skos:altLabel "Partial word"@en ;
+    skos:broader rfm:disfluency ;
+    skos:definition "Partial production of a word that is abandoned and followed by a new attempt."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "false-start" ;
+    skos:prefLabel "False start"@en .
+
+rfm:fluency-norm a skos:Concept ;
+    skos:altLabel "Calibration target"@en ;
+    skos:broader rfm:artifact ;
+    skos:definition "Population reference distribution of a fluency measure by grade or age."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "fluency-norm" ;
+    skos:prefLabel "Fluency norm"@en ;
+    skos:scopeNote "Specific to a population, test, passage set and scoring protocol."@en .
+
+rfm:fluency-rating-scale a skos:Concept ;
+    skos:altLabel "Multidimensional fluency scale"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Rubric for rating fluency dimensions such as phrasing, smoothness and pace."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "fluency-rating-scale" ;
+    skos:prefLabel "Fluency rating scale"@en .
+
+rfm:goodness-of-pronunciation a skos:Concept ;
+    skos:altLabel "GOP"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Posterior-based score of how well spoken phones match a target pronunciation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "goodness-of-pronunciation" ;
+    skos:prefLabel "Goodness of pronunciation"@en .
+
+rfm:grapheme-phoneme-knowledge a skos:Concept ;
+    skos:altLabel "GPC knowledge"@en ;
+    skos:broader rfm:decoding-skill ;
+    skos:definition "Set and reliability of known grapheme-phoneme correspondences."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "grapheme-phoneme-knowledge" ;
+    skos:prefLabel "Grapheme-phoneme knowledge"@en .
+
+rfm:held-out-evaluation a skos:Concept ;
+    skos:broader rfm:validation ;
+    skos:definition "Evaluation on inputs reserved from selection or tuning."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "held-out-evaluation" ;
+    skos:prefLabel "Held-out evaluation"@en .
+
+rfm:hierarchical-rater-model a skos:Concept ;
+    skos:altLabel "HRM"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Model with latent true scores at one level and rater behaviour at another."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "hierarchical-rater-model" ;
+    skos:prefLabel "Hierarchical rater model"@en .
+
+rfm:input-lineage a skos:Concept ;
+    skos:broader rfm:provenance ;
+    skos:definition "Trace of source inputs, versions and selection."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "input-lineage" ;
+    skos:prefLabel "Input lineage"@en .
+
+rfm:insertion-miscue a skos:Concept ;
+    skos:broader rfm:miscue ;
+    skos:definition "Production of a word that is not in the reference text."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "insertion-miscue" ;
+    skos:prefLabel "Insertion miscue"@en .
+
+rfm:intra-word-pause a skos:Concept ;
+    skos:broader rfm:pause ;
+    skos:definition "Pause inside the production of a single word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "intra-word-pause" ;
+    skos:prefLabel "Intra-word pause"@en .
+
+rfm:latent-reading-accuracy a skos:Concept ;
+    skos:altLabel "Accuracy parameter"@en ;
+    skos:broader rfm:child-latent-state ;
+    skos:definition "Person parameter governing the probability of reading words correctly."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "latent-reading-accuracy" ;
+    skos:prefLabel "Latent reading accuracy"@en .
+
+rfm:lexical-database a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Resource giving word-level statistics such as frequency by grade."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "lexical-database" ;
+    skos:prefLabel "Lexical database"@en .
+
+rfm:lexical-quality a skos:Concept ;
+    skos:broader rfm:orthographic-knowledge ;
+    skos:definition "Precision and coherence of a word's orthographic, phonological and semantic representations."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "lexical-quality" ;
+    skos:prefLabel "Lexical quality"@en .
+
+rfm:lexicality a skos:Concept ;
+    skos:broader rfm:text-property ;
+    skos:definition "Whether a stimulus is a real word or a pseudoword."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "lexicality" ;
+    skos:prefLabel "Lexicality"@en .
+
+rfm:manifest a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Structured inventory of selected inputs or outputs."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "manifest" ;
+    skos:prefLabel "Manifest"@en .
+
+rfm:many-facet-rasch-model a skos:Concept ;
+    skos:altLabel "MFRM"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Rasch model with additive facets such as rater severity."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "many-facet-rasch-model" ;
+    skos:prefLabel "Many-facet Rasch model"@en .
+
+rfm:measured-evidence a skos:Concept ;
+    skos:broader rfm:evidence ;
+    skos:definition "Result observed during actual evaluation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "measured-evidence" ;
+    skos:prefLabel "Measured evidence"@en .
+
+rfm:miscue-detection a skos:Concept ;
+    skos:altLabel "Reading error detection"@en ;
+    skos:broader rfm:recognition-construct ;
+    skos:definition "Word-level decision on whether the child read the target correctly."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "miscue-detection" ;
+    skos:prefLabel "Miscue detection"@en ;
+    skos:scopeNote "Performed by humans and by automatic systems; listed here because automatic detection is its main technical use."@en .
+
+rfm:model-based-wcpm a skos:Concept ;
+    skos:broader rfm:wcpm ;
+    skos:definition "Words correct per minute estimated from a latent speed-accuracy model rather than raw counts."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "model-based-wcpm" ;
+    skos:prefLabel "Model-based WCPM"@en .
+
+rfm:multi-annotator-labels a skos:Concept ;
+    skos:broader rfm:miscue-annotation ;
+    skos:definition "Labels for the same readings from several independent annotators."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "multi-annotator-labels" ;
+    skos:prefLabel "Multi-annotator labels"@en .
+
+rfm:negative-control a skos:Concept ;
+    skos:broader rfm:control ;
+    skos:definition "Condition expected not to produce the investigated effect."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "negative-control" ;
+    skos:prefLabel "Negative control"@en .
+
+rfm:non-response a skos:Concept ;
+    skos:broader rfm:miscue ;
+    skos:definition "No attempt at the target word within the allowed time."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "non-response" ;
+    skos:prefLabel "Non-response"@en ;
+    skos:scopeNote "Under some protocols the examiner supplies the word after a hesitation timeout."@en .
+
+rfm:omission-miscue a skos:Concept ;
+    skos:altLabel "Skipped word"@en ;
+    skos:broader rfm:miscue ;
+    skos:definition "Target word not produced."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "omission-miscue" ;
+    skos:prefLabel "Omission miscue"@en .
+
+rfm:orthographic-consistency a skos:Concept ;
+    skos:altLabel "Orthographic depth"@en,
+        "Orthographic transparency"@en ;
+    skos:broader rfm:text-property ;
+    skos:definition "Degree to which spelling-sound mappings are predictable in a writing system or word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "orthographic-consistency" ;
+    skos:prefLabel "Orthographic consistency"@en ;
+    skos:scopeNote "Recorded as a property of studied languages and items; the project does not fix a target language (ADR-0001)."@en .
+
+rfm:phone-error-rate a skos:Concept ;
+    skos:altLabel "PER"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Word error rate computed over phone units."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "phone-error-rate" ;
+    skos:prefLabel "Phone error rate"@en .
+
+rfm:phone-recognition a skos:Concept ;
+    skos:broader rfm:recognition-construct ;
+    skos:definition "Recognition of phone sequences rather than words."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "phone-recognition" ;
+    skos:prefLabel "Phone recognition"@en .
+
+rfm:protocol-freeze a skos:Concept ;
+    skos:broader rfm:decision ;
+    skos:definition "Recorded point after which evaluation rules are fixed."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "protocol-freeze" ;
+    skos:prefLabel "Protocol freeze"@en .
+
+rfm:rasch-poisson-model a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Multiplicative Poisson model for error counts or reading speed with person and text parameters."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "rasch-poisson-model" ;
+    skos:prefLabel "Rasch Poisson model"@en .
+
+rfm:rater-consistency a skos:Concept ;
+    skos:altLabel "Intra-rater reliability"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Stability of a rater's decisions across repeated or similar cases."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "rater-consistency" ;
+    skos:prefLabel "Rater consistency"@en .
+
+rfm:rater-discriminability a skos:Concept ;
+    skos:altLabel "Rater sensitivity"@en,
+        "d-prime"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Ability of a rater to distinguish deviant from correct realisations."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "rater-discriminability" ;
+    skos:prefLabel "Rater discriminability"@en .
+
+rfm:read-speech-corpus a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Collection of recorded oral readings with transcriptions or labels."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "read-speech-corpus" ;
+    skos:prefLabel "Read speech corpus"@en .
+
+rfm:reading-accuracy-rate a skos:Concept ;
+    skos:broader rfm:metric ;
+    skos:definition "Proportion of target words read correctly."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reading-accuracy-rate" ;
+    skos:prefLabel "Reading accuracy rate"@en .
+
+rfm:reading-prosody a skos:Concept ;
+    skos:altLabel "Expressiveness"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Phrasing, pausing, stress and intonation in oral reading."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reading-prosody" ;
+    skos:prefLabel "Reading prosody"@en .
+
+rfm:repetition a skos:Concept ;
+    skos:broader rfm:disfluency ;
+    skos:definition "Re-reading of a word or sequence already produced."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "repetition" ;
+    skos:prefLabel "Repetition"@en .
+
+rfm:report a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Documented synthesis linked to evidence."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "report" ;
+    skos:prefLabel "Report"@en .
+
+rfm:reported-evidence a skos:Concept ;
+    skos:broader rfm:evidence ;
+    skos:definition "Claim attributed to an external source."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reported-evidence" ;
+    skos:prefLabel "Reported evidence"@en .
+
+rfm:requirement a skos:Concept ;
+    skos:broader rfm:objective ;
+    skos:definition "Testable statement of required behavior or constraint."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "requirement" ;
+    skos:prefLabel "Requirement"@en .
+
+rfm:resource-budget a skos:Concept ;
+    skos:broader rfm:constraint ;
+    skos:definition "Bound on time, compute, storage or money."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "resource-budget" ;
+    skos:prefLabel "Resource budget"@en .
+
+rfm:simulated-evidence a skos:Concept ;
+    skos:broader rfm:evidence ;
+    skos:definition "Result from a constructed or synthetic source."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "simulated-evidence" ;
+    skos:prefLabel "Simulated evidence"@en .
+
+rfm:smoke-test a skos:Concept ;
+    skos:broader rfm:validation ;
+    skos:definition "Small end-to-end or basic functionality check."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "smoke-test" ;
+    skos:prefLabel "Smoke test"@en ;
+    skos:scopeNote "A smoke test is not a full acceptance evaluation."@en .
+
+rfm:speed-accuracy-model a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Hierarchical model with correlated latent speed and accuracy and item-level time and difficulty parameters."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "speed-accuracy-model" ;
+    skos:prefLabel "Speed-accuracy model"@en .
+
+rfm:standard-error-of-measurement a skos:Concept ;
+    skos:altLabel "SEM"@en ;
+    skos:broader rfm:uncertainty ;
+    skos:definition "Standard deviation of observed scores around a person's true score."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "standard-error-of-measurement" ;
+    skos:prefLabel "Standard error of measurement"@en .
+
+rfm:stochastic-edit-transducer a skos:Concept ;
+    skos:altLabel "Learned string edit distance"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Probabilistic model of insertions, deletions and substitutions mapping one sequence to another."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "stochastic-edit-transducer" ;
+    skos:prefLabel "Stochastic edit transducer"@en .
+
+rfm:substitution-miscue a skos:Concept ;
+    skos:altLabel "Word substitution"@en ;
+    skos:broader rfm:miscue ;
+    skos:definition "Production of a different word or pseudoword in place of the target word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "substitution-miscue" ;
+    skos:prefLabel "Substitution miscue"@en .
+
+rfm:transcription-coverage a skos:Concept ;
+    skos:altLabel "Coverage"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Share of annotated passage words (the passage words in the reading span, internal omissions included) that have a non-empty candidate token, correct or not."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "transcription-coverage" ;
+    skos:prefLabel "Transcription coverage"@en ;
+    skos:related rfm:reading-span .
+
+rfm:transposition-miscue a skos:Concept ;
+    skos:broader rfm:miscue ;
+    skos:definition "Reading adjacent target words in reversed order."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "transposition-miscue" ;
+    skos:prefLabel "Transposition miscue"@en .
+
+rfm:true-acceptance a skos:Concept ;
+    skos:altLabel "TA"@en ;
+    skos:broader rfm:acceptance-confusion-matrix ;
+    skos:definition "Word read correctly according to MT and matched by the automatic transcription (TA)."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "true-acceptance" ;
+    skos:prefLabel "True acceptance"@en .
+
+rfm:true-rejection a skos:Concept ;
+    skos:altLabel "TR"@en ;
+    skos:broader rfm:acceptance-confusion-matrix ;
+    skos:definition "Word read incorrectly according to MT and not matched by the automatic transcription, or an insertion shared by MT and AT (TR)."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "true-rejection" ;
+    skos:prefLabel "True rejection"@en ;
+    skos:scopeNote "An RP word missing from MT and from AT receives no confusion-matrix label."@en .
+
+rfm:utterance a skos:Concept ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Record of what the child actually produced for a reference text, including word realisations, reading events and timings."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "utterance" ;
+    skos:prefLabel "Utterance"@en ;
+    skos:scopeNote "In simulation the utterance is a structured event-and-timing record, not audio, unless audio synthesis is added."@en .
+
+rfm:word-length a skos:Concept ;
+    skos:broader rfm:text-property ;
+    skos:definition "Number of letters, graphemes or syllables of a word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "word-length" ;
+    skos:prefLabel "Word length"@en ;
+    skos:scopeNote "Length effects on reading time index reliance on sublexical decoding."@en .
+
+rfm:analytical-evidence a skos:Concept ;
+    skos:broader rfm:evidence ;
+    skos:definition "Derivation under explicitly stated assumptions."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "analytical-evidence" ;
+    skos:prefLabel "Analytical evidence"@en ;
+    skos:related rfm:hypothesis .
+
+rfm:asr-error-simulation a skos:Concept ;
+    skos:broader rfm:generative-simulation ;
+    skos:definition "Generating plausible recognition outputs from reference sequences without running a recogniser."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-error-simulation" ;
+    skos:prefLabel "ASR error simulation"@en ;
+    skos:related rfm:asr-model .
+
+rfm:asr-hypothesis a skos:Concept ;
+    skos:altLabel "Automatic transcription (AT)"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Word or phone sequence output by a speech recogniser for an utterance."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-hypothesis" ;
+    skos:prefLabel "ASR hypothesis"@en ;
+    skos:related rfm:three-sequence-alignment .
+
+rfm:asr-insertion a skos:Concept ;
+    skos:broader rfm:asr-edit-error ;
+    skos:definition "Recogniser outputs a unit that was not spoken."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:asr-hallucination ;
+    skos:notation "asr-insertion" ;
+    skos:prefLabel "ASR insertion"@en .
+
+rfm:asr-model a skos:Concept ;
+    skos:altLabel "ASR error model"@en,
+        "Recognition channel"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Probabilistic model generating automatic transcripts or word decisions from an utterance."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "asr-model" ;
+    skos:prefLabel "ASR channel model"@en ;
+    skos:related rfm:asr-error-simulation .
+
+rfm:automaticity a skos:Concept ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Word recognition that proceeds quickly and with little attentional effort."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "automaticity" ;
+    skos:prefLabel "Automaticity"@en ;
+    skos:related rfm:latent-reading-speed .
+
+rfm:bag-of-words-match a skos:Concept ;
+    skos:altLabel "BoW"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Alignment-free count of passage words found in the automatic transcription, each AT token used at most once."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "bag-of-words-match" ;
+    skos:prefLabel "Bag-of-words match"@en ;
+    skos:related rfm:count-error .
+
+rfm:baseline a skos:Concept ;
+    skos:altLabel "Reference method"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Reference method against which another is compared."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "baseline" ;
+    skos:prefLabel "Baseline"@en ;
+    skos:related rfm:paired-control .
+
+rfm:computational-reading-model a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Implemented cognitive model of reading aloud or of reading acquisition."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "computational-reading-model" ;
+    skos:prefLabel "Computational reading model"@en ;
+    skos:related rfm:reader-model .
+
+rfm:decision a skos:Concept ;
+    skos:definition "Documented choice between alternatives."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:protocol-freeze ;
+    skos:notation "decision" ;
+    skos:prefLabel "Decision"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:fluency-measurement a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Procedures and statistics used to quantify oral reading fluency."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:timed-reading-probe ;
+    skos:notation "fluency-measurement" ;
+    skos:prefLabel "Fluency measurement"@en .
+
+rfm:form-effect a skos:Concept ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Variation in measured fluency across nominally equivalent passages."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "form-effect" ;
+    skos:prefLabel "Passage form effect"@en ;
+    skos:related rfm:text-difficulty .
+
+rfm:generative-alignment a skos:Concept ;
+    skos:altLabel "Generative alignment"@en,
+        "Oracle alignment"@en ;
+    skos:broader rfm:three-sequence-alignment ;
+    skos:definition "Three-sequence alignment that places each token where the simulation produced it; the alignment on which the project metrics are computed."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "generative-alignment" ;
+    skos:prefLabel "True alignment"@en ;
+    skos:related rfm:true-event-label ;
+    skos:scopeNote "Available only in simulation. Real recordings need an alignment search, which is deferred (ADR-0005)."@en .
+
+rfm:hesitation a skos:Concept ;
+    skos:broader rfm:disfluency,
+        rfm:pause ;
+    skos:definition "Disfluent silent or filled pause before or within a word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "hesitation" ;
+    skos:prefLabel "Hesitation"@en .
+
+rfm:hypothesis a skos:Concept ;
+    skos:broader rfm:objective ;
+    skos:definition "Proposed explanation or prediction that can be assessed."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "hypothesis" ;
+    skos:prefLabel "Hypothesis"@en ;
+    skos:related rfm:analytical-evidence .
+
+rfm:inter-annotator-agreement a skos:Concept ;
+    skos:altLabel "Inter-rater reliability"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Degree of agreement between independent raters on the same readings."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "inter-annotator-agreement" ;
+    skos:prefLabel "Inter-annotator agreement"@en ;
+    skos:related rfm:shared-error-agreement .
+
+rfm:language-variety-variant a skos:Concept ;
+    skos:altLabel "Accent variant"@en,
+        "Dialect variant"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Pronunciation that differs from a standard form because of the reader's dialect or accent rather than a reading error."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "language-variety-variant" ;
+    skos:prefLabel "Language-variety variant"@en ;
+    skos:related rfm:mispronunciation .
+
+rfm:last-word-error a skos:Concept ;
+    skos:altLabel "AE last"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Distance in passage positions between the last word attempted according to the reference transcription and the last passage word matched by the candidate transcription."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "last-word-error" ;
+    skos:prefLabel "Last-word error"@en ;
+    skos:related rfm:timed-reading-probe ;
+    skos:scopeNote "The last word reached by the candidate is the last passage word with a candidate token; candidate insertions never count (ADR-0008)."@en .
+
+rfm:latent-class-annotation-model a skos:Concept ;
+    skos:altLabel "Dawid-Skene model"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Model estimating true labels and per-annotator confusion matrices without a gold standard."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "latent-class-annotation-model" ;
+    skos:prefLabel "Latent class annotation model"@en ;
+    skos:related rfm:reference-label .
+
+rfm:latent-reading-speed a skos:Concept ;
+    skos:altLabel "Speed parameter"@en ;
+    skos:broader rfm:child-latent-state ;
+    skos:definition "Person parameter governing reading time, distinct from accuracy."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "latent-reading-speed" ;
+    skos:prefLabel "Latent reading speed"@en ;
+    skos:related rfm:automaticity .
+
+rfm:lexical-route a skos:Concept ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Reading a word by retrieving a stored pronunciation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "lexical-route" ;
+    skos:prefLabel "Lexical route"@en ;
+    skos:related rfm:sublexical-route .
+
+rfm:live-scoring a skos:Concept ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Scoring during the reading session without replay."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "live-scoring" ;
+    skos:prefLabel "Live scoring"@en ;
+    skos:related rfm:offline-scoring .
+
+rfm:miscue-annotation a skos:Concept ;
+    skos:broader rfm:artifact ;
+    skos:definition "Word-level labels of reading events aligned to a reference text."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:multi-annotator-labels ;
+    skos:notation "miscue-annotation" ;
+    skos:prefLabel "Miscue annotation"@en .
+
+rfm:mispronunciation a skos:Concept ;
+    skos:broader rfm:miscue ;
+    skos:definition "Realisation of the target word with phonetic deviations."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "mispronunciation" ;
+    skos:prefLabel "Mispronunciation"@en ;
+    skos:related rfm:language-variety-variant ;
+    skos:scopeNote "Its boundary with substitution and with language-variety pronunciation is policy-dependent."@en .
+
+rfm:offline-scoring a skos:Concept ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Scoring from recordings with the possibility of replay."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "offline-scoring" ;
+    skos:prefLabel "Offline scoring"@en ;
+    skos:related rfm:live-scoring .
+
+rfm:paired-control a skos:Concept ;
+    skos:broader rfm:control ;
+    skos:definition "Comparison using matched or identical underlying units."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "paired-control" ;
+    skos:prefLabel "Paired control"@en ;
+    skos:related rfm:baseline .
+
+rfm:prompt-conditioned-decoding a skos:Concept ;
+    skos:altLabel "Text-prompted ASR"@en ;
+    skos:broader rfm:recognition-construct ;
+    skos:definition "Recognition constrained by, or prompted with, the reference text."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "prompt-conditioned-decoding" ;
+    skos:prefLabel "Prompt-conditioned decoding"@en ;
+    skos:related rfm:target-text-bias .
+
+rfm:rater-severity a skos:Concept ;
+    skos:altLabel "Rater criterion"@en,
+        "Rater leniency"@en,
+        "Strictness"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Tendency of a rater to label ambiguous realisations as errors."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "rater-severity" ;
+    skos:prefLabel "Rater severity"@en ;
+    skos:related rfm:manual-correction,
+        rfm:scoring-policy ;
+    skos:scopeNote "Corresponds to the decision criterion in signal detection models and to severity in facet models."@en .
+
+rfm:reading-fluency a skos:Concept ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Reading with accuracy, automaticity and appropriate prosody."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reading-fluency" ;
+    skos:prefLabel "Reading fluency"@en ;
+    skos:related rfm:wcpm ;
+    skos:scopeNote "A construct; words correct per minute is one measure of it, not its definition."@en .
+
+rfm:reference-text a skos:Concept ;
+    skos:altLabel "Passage"@en,
+        "Reading passage (RP)"@en,
+        "Target text"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Text a child is asked to read aloud, with its word sequence and linguistic properties."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reference-text" ;
+    skos:prefLabel "Reference text"@en ;
+    skos:related rfm:manual-transcription .
+
+rfm:self-correction a skos:Concept ;
+    skos:altLabel "Repair"@en ;
+    skos:broader rfm:reading-event ;
+    skos:definition "Repair of a miscue by the child, producing the target after an incorrect attempt."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "self-correction" ;
+    skos:prefLabel "Self-correction"@en ;
+    skos:related rfm:scoring-policy .
+
+rfm:self-teaching a skos:Concept ;
+    skos:altLabel "Self-teaching mechanism"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Acquisition of word-specific orthographic knowledge through successful decoding."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "self-teaching" ;
+    skos:prefLabel "Self-teaching"@en ;
+    skos:related rfm:orthographic-knowledge .
+
+rfm:signal-detection-rater-model a skos:Concept ;
+    skos:altLabel "SDT rater model"@en ;
+    skos:broader rfm:method ;
+    skos:definition "Rater model separating discriminability from the decision criterion."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "signal-detection-rater-model" ;
+    skos:prefLabel "Signal detection rater model"@en ;
+    skos:related rfm:annotator-model .
+
+rfm:sounding-out a skos:Concept ;
+    skos:altLabel "Syllabic reading"@en,
+        "Syllable-by-syllable reading"@en ;
+    skos:broader rfm:disfluency ;
+    skos:definition "Audible sequential decoding of a word's sublexical units."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "sounding-out" ;
+    skos:prefLabel "Sounding out"@en ;
+    skos:related rfm:sublexical-route .
+
+rfm:text-difficulty a skos:Concept ;
+    skos:altLabel "Passage difficulty"@en ;
+    skos:broader rfm:text-property ;
+    skos:definition "Passage-level parameter affecting accuracy, speed and prosody."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "text-difficulty" ;
+    skos:prefLabel "Text difficulty"@en ;
+    skos:related rfm:form-effect .
+
+rfm:timed-probe-censoring a skos:Concept ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Truncation of a reading by the time limit of a timed probe, affecting counts and the scoring of the last word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "timed-probe-censoring" ;
+    skos:prefLabel "Timed-probe censoring"@en ;
+    skos:related rfm:timed-reading-probe .
+
+rfm:token-ambiguity a skos:Concept ;
+    skos:altLabel "Annotation item difficulty"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Degree to which a realisation is hard for any rater to classify as correct or incorrect."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "token-ambiguity" ;
+    skos:prefLabel "Token ambiguity"@en ;
+    skos:related rfm:expectation-bias .
+
+rfm:uncertainty a skos:Concept ;
+    skos:broader rfm:metric ;
+    skos:definition "Quantification of variability or precision of an estimate."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:standard-error-of-measurement ;
+    skos:notation "uncertainty" ;
+    skos:prefLabel "Uncertainty estimate"@en .
+
+rfm:word-annotation a skos:Concept ;
+    skos:altLabel "C/I annotation"@en ;
+    skos:broader rfm:human-label ;
+    skos:definition "Correct/incorrect mark at each reading-passage word in a comparison (z_k): the side's own decision when it has one (the manual correction for the human), otherwise C if the token equals the passage word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "word-annotation" ;
+    skos:prefLabel "Word annotation"@en ;
+    skos:related rfm:manual-correction,
+        rfm:manual-transcription,
+        rfm:reading-span ;
+    skos:scopeNote "Specification v2 (ADR-0010): assigned to every passage word within the reading span; an internal omission is I."@en .
+
+rfm:reading-span a skos:Concept ;
+    skos:altLabel "Human reading span"@en ;
+    skos:broader rfm:human-label ;
+    skos:definition "Alignment columns from the first to the last column with both a passage word and a reference-transcription token. Unread prefixes and suffixes are outside it; internal omissions are inside."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reading-span" ;
+    skos:prefLabel "Reading span"@en ;
+    skos:related rfm:transcription-coverage,
+        rfm:word-annotation ;
+    skos:scopeNote "Metric labels (annotation, CM, CA/OA/IA/SA, CD/DE) and coverage are computed only within it (ADR-0010)."@en .
+
+rfm:word-familiarity a skos:Concept ;
+    skos:broader rfm:orthographic-knowledge ;
+    skos:definition "Child-specific strength of the orthographic representation of a given word."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "word-familiarity" ;
+    skos:prefLabel "Word familiarity"@en ;
+    skos:related rfm:word-frequency ;
+    skos:scopeNote "A child-by-word property; distinct from corpus word frequency."@en .
+
+rfm:word-frequency a skos:Concept ;
+    skos:broader rfm:text-property ;
+    skos:definition "Frequency of a word in a reference corpus, possibly specific to a grade level."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "word-frequency" ;
+    skos:prefLabel "Word frequency"@en ;
+    skos:related rfm:word-familiarity .
+
+rfm:annotator-model a skos:Concept ;
+    skos:altLabel "Human annotator model"@en,
+        "Rater model"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Probabilistic model generating human labels from an utterance under a scoring policy and rater parameters."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "annotator-model" ;
+    skos:prefLabel "Annotator model"@en ;
+    skos:related rfm:manual-transcription,
+        rfm:signal-detection-rater-model .
+
+rfm:automatic-transcription-error a skos:Concept ;
+    skos:altLabel "CA/OA/IA/SA"@en,
+        "E_A"@en ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Column-wise difference between candidate and reference transcription: omission (OA), insertion (IA) or substitution (SA); agreement is CA."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "automatic-transcription-error" ;
+    skos:prefLabel "Automatic transcription error"@en ;
+    skos:related rfm:asr-edit-error,
+        rfm:word-error-rate ;
+    skos:scopeNote "Counted on the true alignment; against the spoken tokens it equals the number of ASR channel edits."@en .
+
+rfm:balanced-error-rate a skos:Concept ;
+    skos:altLabel "BER"@en ;
+    skos:broader rfm:detection-performance ;
+    skos:definition "Arithmetic mean of the false acceptance and false rejection rates; undefined if either is."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "balanced-error-rate" ;
+    skos:prefLabel "Balanced error rate"@en ;
+    skos:related rfm:false-acceptance-rate,
+        rfm:false-rejection-rate .
+
+rfm:child-latent-state a skos:Concept ;
+    skos:altLabel "Reader parameters"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Vector of person-level parameters of the reader model."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:latent-reading-accuracy,
+        rfm:latent-reading-speed ;
+    skos:notation "child-latent-state" ;
+    skos:prefLabel "Child latent state"@en ;
+    skos:scopeNote "Components are modelling dimensions and need not be independent cognitive abilities."@en .
+
+rfm:constraint a skos:Concept ;
+    skos:definition "Limit or restriction on allowable work."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:data-rights,
+        rfm:resource-budget ;
+    skos:notation "constraint" ;
+    skos:prefLabel "Constraint"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:control a skos:Concept ;
+    skos:definition "Design element used to distinguish competing explanations."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:negative-control,
+        rfm:paired-control ;
+    skos:notation "control" ;
+    skos:prefLabel "Experimental control"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:count-error a skos:Concept ;
+    skos:altLabel "AE CM"@en,
+        "AE pipeline"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Absolute difference between the number of correct words predicted from the candidate transcription and the number in the reference transcription."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "count-error" ;
+    skos:prefLabel "Correct-word count error"@en ;
+    skos:related rfm:bag-of-words-match,
+        rfm:wcpm ;
+    skos:scopeNote "AE_CM = |FA - FR|; equals AE_pipeline when the prediction is the number of AT/RP matches. FA and FR can cancel."@en .
+
+rfm:decoding-skill a skos:Concept ;
+    skos:altLabel "Phonological recoding"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Ability to convert graphemes to phonemes and assemble a pronunciation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:grapheme-phoneme-knowledge ;
+    skos:notation "decoding-skill" ;
+    skos:prefLabel "Decoding skill"@en ;
+    skos:related rfm:sublexical-route .
+
+rfm:detection-error a skos:Concept ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Wrong word-level correct or incorrect decision by a human or automatic scorer."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:false-acceptance,
+        rfm:false-rejection ;
+    skos:notation "detection-error" ;
+    skos:prefLabel "Detection error"@en .
+
+rfm:false-acceptance-rate a skos:Concept ;
+    skos:altLabel "FAR"@en ;
+    skos:broader rfm:detection-performance ;
+    skos:definition "FA / (FA + TR); undefined when the denominator is zero."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "false-acceptance-rate" ;
+    skos:prefLabel "False acceptance rate"@en ;
+    skos:related rfm:balanced-error-rate,
+        rfm:false-acceptance .
+
+rfm:false-rejection a skos:Concept ;
+    skos:altLabel "False alarm"@en ;
+    skos:broader rfm:detection-error ;
+    skos:definition "Correct reading labelled as a miscue."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "false-rejection" ;
+    skos:prefLabel "False rejection"@en ;
+    skos:related rfm:acceptance-confusion-matrix,
+        rfm:false-rejection-rate ;
+    skos:scopeNote "Defined by the acceptance confusion matrix (TH-007): the reference matches the passage word while the candidate does not. State the comparison (asr_vs_human, asr_vs_truth or human_vs_truth)."@en .
+
+rfm:false-rejection-rate a skos:Concept ;
+    skos:altLabel "FRR"@en ;
+    skos:broader rfm:detection-performance ;
+    skos:definition "FR / (FR + TA); undefined when the denominator is zero."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "false-rejection-rate" ;
+    skos:prefLabel "False rejection rate"@en ;
+    skos:related rfm:balanced-error-rate,
+        rfm:false-rejection .
+
+rfm:generative-simulation a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Sampling synthetic data from an explicit probabilistic model to study how measures and estimators behave."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:asr-error-simulation ;
+    skos:notation "generative-simulation" ;
+    skos:prefLabel "Generative simulation"@en ;
+    skos:related rfm:reader-model .
+
+rfm:human-label a skos:Concept ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Word- or passage-level judgement produced by a human scorer."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:manual-correction,
+        rfm:manual-transcription,
+        rfm:reading-span,
+        rfm:word-annotation ;
+    skos:notation "human-label" ;
+    skos:prefLabel "Human label"@en .
+
+rfm:objective a skos:Concept ;
+    skos:definition "Intended outcome or question to resolve."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:hypothesis,
+        rfm:requirement ;
+    skos:notation "objective" ;
+    skos:prefLabel "Objective"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:pause a skos:Concept ;
+    skos:broader rfm:reading-event ;
+    skos:definition "Interval of silence between or within words."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:hesitation,
+        rfm:intra-word-pause ;
+    skos:notation "pause" ;
+    skos:prefLabel "Pause"@en ;
+    skos:scopeNote "Pauses at syntactic boundaries can be fluent; disfluent pauses are hesitations."@en .
+
+rfm:provenance a skos:Concept ;
+    skos:definition "Information tracing origin and production of an artifact or result."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:execution-lineage,
+        rfm:input-lineage ;
+    skos:notation "provenance" ;
+    skos:prefLabel "Provenance"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:reader-model a skos:Concept ;
+    skos:altLabel "Child reading model"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Probabilistic model generating an utterance from a reference text and a child latent state."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reader-model" ;
+    skos:prefLabel "Reader model"@en ;
+    skos:related rfm:computational-reading-model,
+        rfm:generative-simulation .
+
+rfm:reference-label a skos:Concept ;
+    skos:altLabel "Gold standard label"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Best available label for real recordings, built from one or more annotators or a behavioural criterion."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "reference-label" ;
+    skos:prefLabel "Reference label"@en ;
+    skos:related rfm:latent-class-annotation-model,
+        rfm:true-event-label ;
+    skos:scopeNote "Not error-free; it can be estimated with a latent class annotation model."@en .
+
+rfm:sequence-alignment a skos:Concept ;
+    skos:broader rfm:method ;
+    skos:definition "Minimum-edit alignment of a hypothesis to a reference, used to count edit operations."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:three-sequence-alignment ;
+    skos:notation "sequence-alignment" ;
+    skos:prefLabel "Sequence alignment"@en ;
+    skos:related rfm:word-error-rate .
+
+rfm:shared-error-agreement a skos:Concept ;
+    skos:altLabel "CD/DE"@en ;
+    skos:broader rfm:detection-performance ;
+    skos:definition "Within the reading span, at every column where the reference transcription differs from the passage, whether the candidate reproduces the reference token (correct diagnosis, CD) or not (detection error, DE)."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "shared-error-agreement" ;
+    skos:prefLabel "Shared error agreement"@en ;
+    skos:scopeNote "Specification v2 (ADR-0010) replaced the v1 rule (true-rejection columns only)."@en ;
+    skos:related rfm:correlated-label-error,
+        rfm:inter-annotator-agreement .
+
+rfm:timed-reading-probe a skos:Concept ;
+    skos:altLabel "CBM-R probe"@en,
+        "Curriculum-based measurement of reading"@en ;
+    skos:broader rfm:fluency-measurement ;
+    skos:definition "Assessment in which a child reads a passage aloud for a fixed time, typically one minute."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "timed-reading-probe" ;
+    skos:prefLabel "Timed reading probe"@en ;
+    skos:related rfm:last-word-error,
+        rfm:timed-probe-censoring .
+
+rfm:true-event-label a skos:Concept ;
+    skos:altLabel "Simulated ground truth"@en ;
+    skos:broader rfm:simulation-component ;
+    skos:definition "Label derived directly from a simulated utterance, against which human and ASR labels are compared."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "true-event-label" ;
+    skos:prefLabel "True event label"@en ;
+    skos:related rfm:generative-alignment,
+        rfm:reference-label ;
+    skos:scopeNote "Available only in simulation; real data have reference labels, which are themselves annotator outputs."@en .
+
+rfm:correlated-label-error a skos:Concept ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Statistical dependence between human and automatic labelling errors given the utterance."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "correlated-label-error" ;
+    skos:prefLabel "Correlated label error"@en ;
+    skos:related rfm:expectation-bias,
+        rfm:shared-error-agreement,
+        rfm:target-text-bias ;
+    skos:scopeNote "Hypothesised to arise from shared expectation of the target word; whether and how much it occurs is open."@en .
+
+rfm:expectation-bias a skos:Concept ;
+    skos:altLabel "Perceptual restoration"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Tendency of a listener who knows the target to hear the expected word in an ambiguous realisation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "expectation-bias" ;
+    skos:prefLabel "Expectation bias"@en ;
+    skos:related rfm:correlated-label-error,
+        rfm:target-text-bias,
+        rfm:token-ambiguity .
+
+rfm:false-acceptance a skos:Concept ;
+    skos:altLabel "False accept"@en,
+        "Missed miscue"@en ;
+    skos:broader rfm:detection-error ;
+    skos:definition "Miscue labelled as correct."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "false-acceptance" ;
+    skos:prefLabel "False acceptance"@en ;
+    skos:related rfm:acceptance-confusion-matrix,
+        rfm:false-acceptance-rate,
+        rfm:target-text-bias ;
+    skos:scopeNote "Defined by the acceptance confusion matrix (TH-007): the candidate transcription matches the passage word while the reference does not. State the comparison (asr_vs_human, asr_vs_truth or human_vs_truth)."@en .
+
+rfm:orthographic-knowledge a skos:Concept ;
+    skos:altLabel "Orthographic lexicon"@en,
+        "Sight-word knowledge"@en ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Word-specific stored spelling-sound representations that enable direct word recognition."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:lexical-quality,
+        rfm:word-familiarity ;
+    skos:notation "orthographic-knowledge" ;
+    skos:prefLabel "Orthographic knowledge"@en ;
+    skos:related rfm:self-teaching .
+
+rfm:scoring-policy a skos:Concept ;
+    skos:altLabel "Scoring protocol"@en,
+        "Scoring rules"@en ;
+    skos:broader rfm:scoring-construct ;
+    skos:definition "Protocol rules defining which reading events count as errors."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "scoring-policy" ;
+    skos:prefLabel "Scoring policy"@en ;
+    skos:related rfm:manual-correction,
+        rfm:rater-severity,
+        rfm:self-correction,
+        rfm:wcpm ;
+    skos:scopeNote "Separate from rater severity: raters applying the same policy can differ in strictness."@en .
+
+rfm:sublexical-route a skos:Concept ;
+    skos:broader rfm:reader-construct ;
+    skos:definition "Reading a word by assembling a pronunciation from sublexical units."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "sublexical-route" ;
+    skos:prefLabel "Sublexical route"@en ;
+    skos:related rfm:decoding-skill,
+        rfm:lexical-route,
+        rfm:sounding-out .
+
+rfm:three-sequence-alignment a skos:Concept ;
+    skos:altLabel "RP-MT-AT alignment"@en,
+        "Triple alignment"@en ;
+    skos:broader rfm:sequence-alignment ;
+    skos:definition "Column alignment of reading passage, manual transcription and automatic transcription, with gaps, from which per-column labels are derived."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:generative-alignment ;
+    skos:notation "three-sequence-alignment" ;
+    skos:prefLabel "Three-sequence alignment"@en ;
+    skos:related rfm:asr-hypothesis,
+        rfm:manual-transcription .
+
+rfm:validation a skos:Concept ;
+    skos:definition "Procedure assessing compliance with a defined criterion."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:acceptance-test,
+        rfm:held-out-evaluation,
+        rfm:smoke-test ;
+    skos:notation "validation" ;
+    skos:prefLabel "Validation"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:word-error-rate a skos:Concept ;
+    skos:altLabel "WER"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Sum of substitutions, deletions and insertions divided by reference length."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "word-error-rate" ;
+    skos:prefLabel "Word error rate"@en ;
+    skos:related rfm:automatic-transcription-error,
+        rfm:detection-performance,
+        rfm:sequence-alignment ;
+    skos:scopeNote "Measures transcription fidelity, not miscue detection quality."@en .
+
+rfm:acceptance-confusion-matrix a skos:Concept ;
+    skos:altLabel "CM"@en ;
+    skos:broader rfm:detection-performance ;
+    skos:definition "Counts of true acceptance, true rejection, false acceptance and false rejection of a candidate transcription against a reference transcription, relative to the reading passage."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:true-acceptance,
+        rfm:true-rejection ;
+    skos:notation "acceptance-confusion-matrix" ;
+    skos:prefLabel "Acceptance confusion matrix"@en ;
+    skos:related rfm:false-acceptance,
+        rfm:false-rejection .
+
+rfm:asr-edit-error a skos:Concept ;
+    skos:broader rfm:measurement-error ;
+    skos:definition "Discrepancy between recogniser output and what was said, expressed as substitution, deletion or insertion."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:asr-deletion,
+        rfm:asr-insertion,
+        rfm:asr-substitution ;
+    skos:notation "asr-edit-error" ;
+    skos:prefLabel "ASR edit error"@en ;
+    skos:related rfm:automatic-transcription-error ;
+    skos:scopeNote "Relative to the utterance, not to the reference text; distinct from reading miscues."@en .
+
+rfm:disfluency a skos:Concept ;
+    skos:broader rfm:reading-event ;
+    skos:definition "Interruption of the smooth flow of reading that may not change the words produced."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:false-start,
+        rfm:hesitation,
+        rfm:repetition,
+        rfm:sounding-out ;
+    skos:notation "disfluency" ;
+    skos:prefLabel "Disfluency"@en ;
+    skos:scopeNote "Not necessarily an error under the scoring policy."@en .
+
+rfm:manual-correction a skos:Concept ;
+    skos:altLabel "MC"@en ;
+    skos:broader rfm:human-label ;
+    skos:definition "Human label for each reading-passage word (MC): correct (C) or incorrect (I) for a word attempt, decided from the manual transcription, the passage and what was heard; not spoken (NS) for a word the reader did not say. The rater's scoring policy acts here."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "manual-correction" ;
+    skos:prefLabel "Manual correction"@en ;
+    skos:related rfm:manual-transcription,
+        rfm:rater-severity,
+        rfm:scoring-policy,
+        rfm:word-annotation ;
+    skos:scopeNote "NS words are not attempts: severity and lapse never apply to them, and the metrics treat them as not correct. In simulation the annotator model's severity and lapse act only on this layer (ADR-0007)."@en .
+
+rfm:manual-transcription a skos:Concept ;
+    skos:altLabel "MT"@en ;
+    skos:broader rfm:human-label ;
+    skos:definition "Human transcription of what the reader said (MT): the tokens heard, without a correct/incorrect decision."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "manual-transcription" ;
+    skos:prefLabel "Manual transcription"@en ;
+    skos:related rfm:annotator-model,
+        rfm:manual-correction,
+        rfm:reference-text,
+        rfm:three-sequence-alignment,
+        rfm:word-annotation ;
+    skos:scopeNote "In simulation it is verbatim: exactly the spoken tokens, including false-start fragments and mispronunciations. Transcription errors are a possible future extension (ADR-0007)."@en .
+
+rfm:target-text-bias a skos:Concept ;
+    skos:altLabel "Language-model bias"@en,
+        "Prompt bias"@en ;
+    skos:broader rfm:recognition-construct ;
+    skos:definition "Pull of a recogniser toward the expected text, which can turn real miscues into accepted target words."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:notation "target-text-bias" ;
+    skos:prefLabel "Target-text bias"@en ;
+    skos:related rfm:correlated-label-error,
+        rfm:expectation-bias,
+        rfm:false-acceptance,
+        rfm:prompt-conditioned-decoding .
+
+rfm:wcpm a skos:Concept ;
+    skos:altLabel "ORF score"@en,
+        "Oral reading fluency score"@en,
+        "WCPM"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Number of words read correctly in a timed reading, scaled to one minute."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:model-based-wcpm ;
+    skos:notation "wcpm" ;
+    skos:prefLabel "Words correct per minute"@en ;
+    skos:related rfm:count-error,
+        rfm:reading-fluency,
+        rfm:scoring-policy ;
+    skos:scopeNote "Depends on scoring policy and passage."@en .
+
+rfm:evidence a skos:Concept ;
+    skos:definition "Kind of support for a claim."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:analytical-evidence,
+        rfm:exploratory-evidence,
+        rfm:measured-evidence,
+        rfm:reported-evidence,
+        rfm:simulated-evidence ;
+    skos:notation "evidence" ;
+    skos:prefLabel "Evidence type"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:reading-event a skos:Concept ;
+    skos:definition "Observable unit of what a child does at a position in the reference text."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:correct-reading,
+        rfm:disfluency,
+        rfm:miscue,
+        rfm:pause,
+        rfm:self-correction ;
+    skos:notation "reading-event" ;
+    skos:prefLabel "Reading event"@en ;
+    skos:scopeNote "Several events can occur on one word; a sequence of events per word may be needed rather than one category."@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:recognition-construct a skos:Concept ;
+    skos:definition "Property or process of automatic speech recognition applied to oral reading."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:child-speech-variability,
+        rfm:miscue-detection,
+        rfm:phone-recognition,
+        rfm:prompt-conditioned-decoding,
+        rfm:target-text-bias ;
+    skos:notation "recognition-construct" ;
+    skos:prefLabel "Recognition construct"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:text-property a skos:Concept ;
+    skos:definition "Characteristic of a reference text or word that affects reading or scoring."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:lexicality,
+        rfm:orthographic-consistency,
+        rfm:text-difficulty,
+        rfm:word-frequency,
+        rfm:word-length ;
+    skos:notation "text-property" ;
+    skos:prefLabel "Text property"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:detection-performance a skos:Concept ;
+    skos:altLabel "Miscue detection F1"@en ;
+    skos:broader rfm:metric ;
+    skos:definition "Hit rate, false-alarm rate, precision, recall or F1 of word-level miscue decisions."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:acceptance-confusion-matrix,
+        rfm:balanced-error-rate,
+        rfm:false-acceptance-rate,
+        rfm:false-rejection-rate,
+        rfm:shared-error-agreement ;
+    skos:notation "detection-performance" ;
+    skos:prefLabel "Detection performance"@en ;
+    skos:related rfm:word-error-rate .
+
+rfm:miscue a skos:Concept ;
+    skos:altLabel "Oral reading miscue"@en,
+        "Reading error"@en ;
+    skos:broader rfm:reading-event ;
+    skos:definition "Deviation of the produced reading from the reference text."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:insertion-miscue,
+        rfm:mispronunciation,
+        rfm:non-response,
+        rfm:omission-miscue,
+        rfm:substitution-miscue,
+        rfm:transposition-miscue ;
+    skos:notation "miscue" ;
+    skos:prefLabel "Miscue"@en ;
+    skos:scopeNote "A reading-side event relative to the text; distinct from examiner error and ASR edit error."@en .
+
+rfm:measurement-error a skos:Concept ;
+    skos:definition "Difference between an observed fluency measure or label and the quantity it targets."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:asr-edit-error,
+        rfm:automatic-transcription-error,
+        rfm:correlated-label-error,
+        rfm:detection-error,
+        rfm:examiner-error,
+        rfm:form-effect,
+        rfm:timed-probe-censoring ;
+    skos:notation "measurement-error" ;
+    skos:prefLabel "Measurement error"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:artifact a skos:Concept ;
+    skos:definition "Persisted output or input used in project work."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:configuration,
+        rfm:controlled-vocabulary,
+        rfm:fluency-norm,
+        rfm:lexical-database,
+        rfm:manifest,
+        rfm:miscue-annotation,
+        rfm:read-speech-corpus,
+        rfm:report ;
+    skos:notation "artifact" ;
+    skos:prefLabel "Artifact"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:scoring-construct a skos:Concept ;
+    skos:definition "Property or process of human scoring of oral reading."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:expectation-bias,
+        rfm:language-variety-variant,
+        rfm:live-scoring,
+        rfm:offline-scoring,
+        rfm:rater-consistency,
+        rfm:rater-discriminability,
+        rfm:rater-severity,
+        rfm:scoring-policy,
+        rfm:token-ambiguity ;
+    skos:notation "scoring-construct" ;
+    skos:prefLabel "Scoring construct"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:simulation-component a skos:Concept ;
+    skos:definition "Part of the generative chain linking a reference text to human and automatic labels."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:annotator-model,
+        rfm:asr-hypothesis,
+        rfm:asr-model,
+        rfm:human-label,
+        rfm:reader-model,
+        rfm:reference-label,
+        rfm:reference-text,
+        rfm:true-event-label,
+        rfm:utterance ;
+    skos:notation "simulation-component" ;
+    skos:prefLabel "Simulation component"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:reader-construct a skos:Concept ;
+    skos:definition "Latent skill, process or state of a child that shapes oral reading."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:automaticity,
+        rfm:child-latent-state,
+        rfm:decoding-skill,
+        rfm:developmental-dyslexia,
+        rfm:developmental-phase,
+        rfm:lexical-route,
+        rfm:orthographic-knowledge,
+        rfm:reading-fluency,
+        rfm:reading-prosody,
+        rfm:self-teaching,
+        rfm:sublexical-route ;
+    skos:notation "reader-construct" ;
+    skos:prefLabel "Reader construct"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:metric a skos:Concept ;
+    skos:definition "Operationally defined quantity used for evaluation."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:count-error,
+        rfm:detection-performance,
+        rfm:effect-size,
+        rfm:fluency-rating-scale,
+        rfm:goodness-of-pronunciation,
+        rfm:inter-annotator-agreement,
+        rfm:last-word-error,
+        rfm:phone-error-rate,
+        rfm:reading-accuracy-rate,
+        rfm:transcription-coverage,
+        rfm:uncertainty,
+        rfm:wcpm,
+        rfm:word-error-rate ;
+    skos:notation "metric" ;
+    skos:prefLabel "Metric"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+rfm:method a skos:Concept ;
+    skos:definition "Procedure used to investigate or implement."@en ;
+    skos:inScheme <urn:reading-fluency-model:scheme:vocabulary> ;
+    skos:narrower rfm:ablation,
+        rfm:bag-of-words-match,
+        rfm:baseline,
+        rfm:computational-reading-model,
+        rfm:fluency-measurement,
+        rfm:generative-simulation,
+        rfm:hierarchical-rater-model,
+        rfm:latent-class-annotation-model,
+        rfm:many-facet-rasch-model,
+        rfm:rasch-poisson-model,
+        rfm:sequence-alignment,
+        rfm:signal-detection-rater-model,
+        rfm:speed-accuracy-model,
+        rfm:stochastic-edit-transducer ;
+    skos:notation "method" ;
+    skos:prefLabel "Method"@en ;
+    skos:topConceptOf <urn:reading-fluency-model:scheme:vocabulary> .
+
+<urn:reading-fluency-model:scheme:vocabulary> a skos:ConceptScheme ;
+    dct:description "Shared language for simulating oral reading (reader model), human scoring (annotator model) and automatic recognition (ASR channel model), plus generic project facets. Language-neutral by design (ADR-0001)."@en ;
+    dct:title "Reading fluency modelling vocabulary"@en ;
+    owl:versionInfo "0.5.0" ;
+    skos:hasTopConcept rfm:artifact,
+        rfm:constraint,
+        rfm:control,
+        rfm:decision,
+        rfm:evidence,
+        rfm:measurement-error,
+        rfm:method,
+        rfm:metric,
+        rfm:objective,
+        rfm:provenance,
+        rfm:reader-construct,
+        rfm:reading-event,
+        rfm:recognition-construct,
+        rfm:scoring-construct,
+        rfm:simulation-component,
+        rfm:text-property,
+        rfm:validation .
