@@ -161,14 +161,14 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid var(--line); padding: .55rem .75rem; text-align: left; vertical-align: top; }
 th { background: var(--tint); }
 tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
-pre, .math-block {
+pre, .math.block {
   background: var(--background);
   border: 1px solid var(--line);
   border-radius: .3rem;
   overflow: auto;
   padding: .7rem .9rem;
 }
-.math-block math { min-width: max-content; }
+.math.block math { min-width: max-content; }
 math { font-size: 1.05em; }
 
 .filters {
