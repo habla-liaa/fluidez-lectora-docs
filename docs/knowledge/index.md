@@ -1,22 +1,15 @@
 # Knowledge base
 
-Use the controlled vocabulary to interpret model terms and the evidence ledger to see how each source was recorded and reviewed.
+Look up the vocabulary of oral reading assessment and find out what the project’s evidence records support.
 
-## Reference material
+## Terms and definitions
 
-- [Controlled vocabulary](glossary.md) defines concepts and their broader and alternative labels.
-- [Literature and evidence ledger](literature.md) records search methods, source verification, full-text status, and review levels.
+[Reading assessment glossary](glossary.md) covers reading behaviours, human scoring, recognition, and alignment. Start here for terms such as *miscue*, *manual correction*, *reading span*, and *target-text bias*.
 
-## Source files
+## Sequence alignment
 
-| File | Contents |
-| --- | --- |
-| [Vocabulary (Turtle)](vocabulary.ttl) | SKOS taxonomy and concept identifiers |
-| [Source registry (YAML)](sources.yaml) | Curated literature candidates, model tags, and claimed roles |
-| [Verification records (JSON)](sources_status.json) | Bibliographic matches and open-access information |
-| [Paper manifest (TSV)](papers_manifest.tsv) | Full-text provenance, access routes, and checksums |
-| [References (BibTeX)](references.bib) | Bibliographic export |
+The Trama teaching project compares pairs of word sequences. Its examples show how edit costs, local or global matching, and the cost of consecutive gaps can change the alignment between a passage and a transcript. [Alignment terminology](glossary.md#sequence-alignment-methods) · [Alignment methods bibliography](bibliography.html?topic=alignment)
 
-## Input reviews
+## Interpreting the evidence
 
-The source registry draws on the [Claude review](reviews/claude.md) and [ChatGPT review](reviews/chatgpt.md). Both are AI-assisted discovery drafts. The evidence ledger records their disagreements and the current review level of each source.
+[Evidence guide](evidence.md) explains what bibliographic verification, full-text availability, and model checks tell us. It also describes the evidence needed to evaluate this model with readings from children.

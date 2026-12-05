@@ -28,5 +28,9 @@ function updateResults() {
 filters.addEventListener("submit", (event) => event.preventDefault());
 search.addEventListener("input", updateResults);
 topic.addEventListener("change", updateResults);
+const requestedTopic = new URLSearchParams(location.search).get("topic");
+if (Array.from(topic.options).some((option) => option.value === requestedTopic)) {
+  topic.value = requestedTopic;
+}
 filters.hidden = false;
 updateResults();

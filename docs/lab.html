@@ -1,0 +1,73 @@
+<section id="lab" aria-label="Reading fluency lab">
+  <div class="panel">
+    <h2>Reading passage and transcripts</h2>
+    <div class="toolbar"><label for="preset">Examples</label><select id="preset"></select></div>
+    <p id="exampleNote" class="source"></p>
+    <div class="three">
+      <div class="field"><label for="rp">Reading passage (RP)</label><textarea id="rp" spellcheck="false"></textarea></div>
+      <div class="field"><label for="mt">Manual transcription (MT)</label><textarea id="mt" spellcheck="false"></textarea></div>
+      <div class="field"><label for="at">Automatic transcription (AT)</label><textarea id="at" spellcheck="false"></textarea></div>
+    </div>
+    <div class="toolbar">
+      <label class="row"><input type="checkbox" id="ignoreAccent">Ignore diacritics</label>
+      <button id="copyManual">Copy RP to MT</button>
+      <button id="copyAuto">Copy MT to AT</button>
+    </div>
+    <details class="details" id="settings">
+      <summary>Alignment and pipeline settings</summary>
+      <div class="two">
+        <fieldset>
+          <legend>Alignment costs</legend>
+          <div class="row">
+            <div><label for="subCost">Substitution</label><input type="number" id="subCost" class="numinput" min="0" max="10" step="0.1"></div>
+            <div><label for="delCost">Omission</label><input type="number" id="delCost" class="numinput" min="0.1" max="10" step="0.1"></div>
+            <div><label for="insCost">Insertion</label><input type="number" id="insCost" class="numinput" min="0.1" max="10" step="0.1"></div>
+          </div>
+        </fieldset>
+        <div>
+          <label for="method">Pipeline count method</label>
+          <select id="method"><option value="align">Alignment</option><option value="bow">Bag of words</option></select>
+          <div class="row">
+            <div><label for="pipeCount">Correct words</label><input type="number" id="pipeCount" class="numinput" min="0" placeholder="Auto"></div>
+            <div><label for="lastPipe">Last word position</label><input type="number" id="lastPipe" class="numinput" min="0" placeholder="Auto"></div>
+          </div>
+          <p class="muted">Leave the values blank to calculate them from the automatic transcript.</p>
+        </div>
+      </div>
+    </details>
+    <details class="details" id="manualDetails">
+      <summary>Edit the alignment</summary>
+      <p class="muted">Separate columns with | and use a hyphen for each gap. Keep the same number of columns in each row and preserve the word order of the three sequences.</p>
+      <div class="manual-grid">
+        <label for="rpAligned">RP</label><textarea id="rpAligned" spellcheck="false"></textarea>
+        <label for="mtAligned">MT</label><textarea id="mtAligned" spellcheck="false"></textarea>
+        <label for="atAligned">AT</label><textarea id="atAligned" spellcheck="false"></textarea>
+      </div>
+      <div class="toolbar">
+        <button class="primary" id="applyManual">Apply alignment</button>
+        <button id="autoAlign">Realign automatically</button>
+        <button id="copyAlignment">Reload current rows</button>
+      </div>
+      <div id="manualError" class="error" role="status"></div>
+    </details>
+  </div>
+  <div class="panel">
+    <h2>Word alignment</h2>
+    <p class="muted" id="alignNote"></p>
+    <div class="legend" aria-label="Word decision labels">
+      <span class="tag ta" title="True acceptance">TA</span><span class="tag tr" title="True rejection">TR</span>
+      <span class="tag fa" title="False acceptance">FA</span><span class="tag fr" title="False rejection">FR</span>
+      <span class="muted">C = correct · I = incorrect · E = token error · — = gap or unannotated</span>
+    </div>
+    <div id="alignment" class="hscroll" tabindex="0" role="region" aria-label="Word alignment table"></div>
+    <div id="countMetrics" class="metric-count"></div>
+  </div>
+  <div class="panel">
+    <h2>Confusion matrix and metrics</h2>
+    <div id="matrix" class="tablewrap matrix" tabindex="0" role="region" aria-label="Confusion matrix"></div>
+    <div id="metrics" class="metrics"></div>
+    <p id="cmStats" class="muted"></p>
+    <p id="audioStats" class="muted"></p>
+  </div>
+</section>
+<p class="lab-note">The lab runs in your browser and saves edits on this device when browser storage is available.</p>

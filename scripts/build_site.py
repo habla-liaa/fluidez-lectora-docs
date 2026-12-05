@@ -6,7 +6,7 @@ import json
 import re
 from html import escape
 from pathlib import Path
-from shutil import copy2, copytree
+from shutil import copy2, copytree, rmtree
 from urllib.parse import quote, urlsplit
 
 import yaml
@@ -22,11 +22,19 @@ KNOWLEDGE = DOCS / "knowledge"
 OUTPUT = ROOT / "_site"
 
 NAVIGATION = {
-    "index.html": "Home",
-    "metrics_page.html": "Metrics Lab",
-    "theory.html": "Mathematical Model",
-    "bibliography.html": "Bibliography",
-    "knowledge.html": "Knowledge",
+    "Start here": {
+        "index.html": "Site summary",
+        "project.html": "Project summary",
+    },
+    "Methods": {
+        "theory.html": "Mathematical model",
+        "metrics.html": "Metrics",
+        "metrics_page.html": "Interactive lab",
+    },
+    "Reference": {
+        "bibliography.html": "Bibliography index",
+        "knowledge.html": "Knowledge base",
+    },
 }
 
 TOPICS = {
@@ -35,16 +43,32 @@ TOPICS = {
     "asr": "Speech recognition",
     "measurement": "Measurement",
     "corpus": "Corpora",
-    "standards": "Vocabulary standards",
+    "alignment": "Alignment methods",
+}
+
+THEORY_ANCHORS = {
+    "from-passage-to-observations": ("th-000-overview", "th-001-reference-text"),
+    "how-the-reader-produces-words": ("th-002-reader-model",),
+    "how-a-human-rater-scores-reading": ("th-003-human-annotator-manual-transcription-and-manual-correction",),
+    "how-speech-recognition-changes-the-transcript": ("th-004-asr-channel-model",),
+    "what-the-comparisons-measure": ("th-005-measures", "th-007-project-metrics-and-the-true-alignment"),
+    "what-the-model-can-tell-us": ("th-006-invariants-tested", "calibration-status"),
 }
 
 
-def write_page(filename, title, body, *, active=None, scripts=""):
+def write_page(filename, title, body, *, active=None, stylesheet=None, script=None):
     active = active or filename
     nav = []
-    for path, label in NAVIGATION.items():
-        current = ' aria-current="page"' if path == active else ""
-        nav.append(f'<a href="{path}"{current}>{label}</a>')
+    for group, links in NAVIGATION.items():
+        items = []
+        for path, label in links.items():
+            state = ' class="nav-active"' if path == active else ""
+            current = ' aria-current="page"' if path == filename else ""
+            items.append(f'<li><a href="{path}"{state}{current}>{label}</a></li>')
+        nav.append(f'<div class="nav-group"><p>{group}</p><ul>{"".join(items)}</ul></div>')
+
+    extra_css = f'<link rel="stylesheet" href="assets/{stylesheet}">' if stylesheet else ""
+    script_tag = f'<script src="assets/{script}" defer></script>' if script else ""
 
     (OUTPUT / filename).write_text(
         f"""<!doctype html>
@@ -54,19 +78,20 @@ def write_page(filename, title, body, *, active=None, scripts=""):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} | Reading Fluency</title>
   <link rel="stylesheet" href="assets/site.css">
-  {scripts}
+  {extra_css}
+  {script_tag}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <div class="shell">
-      <a class="brand" href="index.html">LIAA · Reading Fluency</a>
+  <div class="site-layout">
+    <aside class="site-rail">
+      <a class="brand" href="index.html"><span>LIAA</span> Reading Fluency</a>
       <nav aria-label="Main navigation">{"".join(nav)}</nav>
-    </div>
-  </header>
-  <main class="shell" id="content">
-    {body}
-  </main>
+    </aside>
+    <main class="site-main" id="content" tabindex="-1">
+      {body}
+    </main>
+  </div>
 </body>
 </html>
 """,
@@ -88,10 +113,11 @@ MARKDOWN.renderer.rules["table_open"] = (
 MARKDOWN.renderer.rules["table_close"] = lambda *_: "</table></div>\n"
 
 
-def write_markdown(path, page, title, *, links=None, contents=False, download=None):
+def write_markdown(path, page, title, *, active=None, links=None, contents=False, anchors=None):
     source = path.read_text(encoding="utf-8")
     tokens = MARKDOWN.parse(source)
     links = links or {}
+    anchors = anchors or {}
     sections = []
     for index, token in enumerate(tokens):
         if contents and token.type == "heading_open" and token.tag == "h2":
@@ -105,20 +131,22 @@ def write_markdown(path, page, title, *, links=None, contents=False, download=No
                 child.attrSet("href", links[child.attrGet("href")])
 
     body = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
-    introduction = []
-    if download:
-        introduction.append(f'<p><a href="{escape(download)}" download>Download the Markdown source</a></p>')
+    for anchor, aliases in anchors.items():
+        markers = "".join(f'<span class="anchor-alias" id="{alias}"></span>' for alias in aliases)
+        body = body.replace(f'<h2 id="{anchor}">', f'{markers}<h2 id="{anchor}">', 1)
+
     if sections:
-        introduction.append(
-            f'<nav class="contents" aria-label="On this page"><ul>{"".join(sections)}</ul></nav>'
+        contents_html = (
+            '<nav class="contents" aria-label="On this page"><p>On this page</p>'
+            f'<ul>{"".join(sections)}</ul></nav>'
         )
-    body = body.replace("</h1>", "</h1>" + "".join(introduction), 1)
+        body = body.replace("</p>", "</p>" + contents_html, 1)
 
     write_page(
         page,
         title,
         f'<article class="prose">{body}</article>',
-        active="theory.html" if page == "theory.html" else "knowledge.html",
+        active=active,
     )
 
 
@@ -134,14 +162,14 @@ def citation(key, entry, source, status, paper):
     title = escape(Text.from_latex(fields["title"]).render_as("plaintext"))
     people = entry.persons.get("author") or entry.persons.get("editor", [])
     authors = "; ".join(Text.from_latex(str(person)).render_as("plaintext") for person in people)
-    venue_fields = ("journal", "booktitle", "institution", "publisher", "school", "howpublished")
+    venue_fields = ("journal", "booktitle", "institution", "organization", "publisher", "school", "howpublished")
     venue = next((fields[field] for field in venue_fields if field in fields), "")
     details = escape(" · ".join(filter(None, (authors, fields.get("year"), venue))))
     doi = fields.get("doi")
     primary = f"https://doi.org/{quote(doi, safe='/')}" if doi else web_url(fields.get("url"))
     access = status.get("access") or {}
     full_text = web_url(paper.get("url")) or web_url(access.get("oa_url"))
-    topics = source.get("models", ["standards"])
+    topics = source["models"]
     topic_labels = [TOPICS[topic] for topic in topics]
     if source.get("core"):
         topic_labels.append("Core source")
@@ -172,70 +200,66 @@ def write_bibliography():
         papers = {row["key"]: row for row in csv.DictReader(stream, delimiter="\t")}
 
     citations = [
-        citation(key, entry, sources.get(key, {}), statuses.get(key, {}), papers.get(key, {}))
-        for key, entry in entries.items()
+        citation(key, entry, sources[key], statuses.get(key, {}), papers.get(key, {}))
+        for key, entry in sorted(entries.items(), key=lambda item: item[0].casefold())
     ]
     options = "".join(f'<option value="{key}">{label}</option>' for key, label in TOPICS.items())
     write_page(
         "bibliography.html",
-        "Bibliography",
-        f"""<h1>Bibliography</h1>
-<p>Browse citations for the reading fluency model. The <a href="literature.html">evidence ledger</a> records each source’s review level and full-text status.</p>
+        "Bibliography index",
+        f"""<h1>Bibliography index</h1>
+<p class="lead">Search the project’s reading science, educational assessment, and speech recognition sources, including methods for aligning transcripts.</p>
+<p>Entries are ordered by citation key. The <a href="literature.html">evidence guide</a> explains what the source records establish and what still needs review.</p>
 <p><a href="knowledge/references.bib" download>Download BibTeX</a></p>
 <form class="filters" id="bibliography-filters" role="search" aria-label="Filter bibliography" hidden>
   <label for="citation-search">Search citations
     <input id="citation-search" type="search" placeholder="Title, author, or citation key">
   </label>
-  <label for="citation-topic">Model area
+  <label for="citation-topic">Research area
     <select id="citation-topic"><option value="">All areas</option>{options}</select>
   </label>
 </form>
 <p id="citation-count" role="status">{len(citations)} references</p>
 <ul class="citations" id="citations">{"".join(citations)}</ul>""",
-        scripts='<script src="assets/bibliography.js" defer></script>',
+        script="bibliography.js",
     )
 
 
 def main():
-    OUTPUT.mkdir(exist_ok=True)
-    copytree(DOCS / "assets", OUTPUT / "assets", dirs_exist_ok=True)
-    # Publish only the source records linked from the site and the input reviews.
-    (OUTPUT / "knowledge").mkdir(exist_ok=True)
-    for name in ("vocabulary.ttl", "sources.yaml", "sources_status.json", "papers_manifest.tsv", "references.bib"):
-        copy2(KNOWLEDGE / name, OUTPUT / "knowledge" / name)
-    copytree(KNOWLEDGE / "reviews", OUTPUT / "knowledge" / "reviews", dirs_exist_ok=True)
+    if OUTPUT.exists():
+        rmtree(OUTPUT)
+    copytree(DOCS / "assets", OUTPUT / "assets")
+    (OUTPUT / "knowledge").mkdir()
+    copy2(KNOWLEDGE / "references.bib", OUTPUT / "knowledge" / "references.bib")
     copy2(DOCS / "theory.md", OUTPUT / "theory.md")
 
-    lab = (DOCS / "metrics_page.html").read_text(encoding="utf-8")
-    home_link = '<nav aria-label="Documentation"><a href="index.html">Documentation home</a></nav>'
-    lab = lab.replace("<body><main>", f"<body><main>{home_link}", 1)
-    (OUTPUT / "metrics_page.html").write_text(lab, encoding="utf-8")
-    write_page("index.html", "Documentation", (DOCS / "index.html").read_text(encoding="utf-8"))
+    lab = (DOCS / "lab.html").read_text(encoding="utf-8")
+    write_page("metrics_page.html", "Interactive lab", f"""<h1>Interactive lab</h1>
+<p class="lead">Load an example or edit the passage and its two transcripts. The alignment and scores update as you work.</p>
+<p id="definitions">See <a href="metrics.html">Metrics</a> for definitions and formulas.</p>
+{lab}""", stylesheet="lab.css", script="lab.js")
+    write_page("index.html", "Site summary", (DOCS / "index.html").read_text(encoding="utf-8"))
+    write_markdown(DOCS / "project.md", "project.html", "Project summary", contents=True)
     write_markdown(
         DOCS / "theory.md",
         "theory.html",
         "Mathematical model",
         contents=True,
-        download="theory.md",
+        anchors=THEORY_ANCHORS,
     )
+    write_markdown(DOCS / "metrics.md", "metrics.html", "Metrics", contents=True)
     write_markdown(
-        KNOWLEDGE / "index.md",
-        "knowledge.html",
-        "Knowledge base",
+        KNOWLEDGE / "index.md", "knowledge.html", "Knowledge base",
         links={
             "glossary.md": "glossary.html",
-            "literature.md": "literature.html",
-            "vocabulary.ttl": "knowledge/vocabulary.ttl",
-            "sources.yaml": "knowledge/sources.yaml",
-            "sources_status.json": "knowledge/sources_status.json",
-            "papers_manifest.tsv": "knowledge/papers_manifest.tsv",
-            "references.bib": "knowledge/references.bib",
-            "reviews/claude.md": "knowledge/reviews/claude.md",
-            "reviews/chatgpt.md": "knowledge/reviews/chatgpt.md",
+            "glossary.md#sequence-alignment-methods": "glossary.html#sequence-alignment-methods",
+            "evidence.md": "literature.html",
         },
     )
-    write_markdown(KNOWLEDGE / "glossary.md", "glossary.html", "Controlled vocabulary")
-    write_markdown(KNOWLEDGE / "literature.md", "literature.html", "Evidence ledger", contents=True)
+    write_markdown(KNOWLEDGE / "glossary.md", "glossary.html", "Reading assessment glossary",
+                   active="knowledge.html", contents=True)
+    write_markdown(KNOWLEDGE / "evidence.md", "literature.html", "Evidence guide",
+                   active="knowledge.html", contents=True)
     write_bibliography()
     print(f"Built {OUTPUT}")
 
