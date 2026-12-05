@@ -9,7 +9,7 @@ A metadata check matches a citation against a registry or source record. A full-
 - **Reading science:** look for observations about decoding, repairs, and fluency under stated conditions. Capture the language, reader ages, and passage characteristics. [Reading development](bibliography.html#ziegler2014) · [Reading fluency constructs](bibliography.html#kuhn2010)
 - **Educational assessment:** record the scoring rule, timing window, and passage set before comparing agreement or WCPM across studies. [Passage effects](bibliography.html#francis2008) · [Scorer accuracy](bibliography.html#reed2019)
 - **Automatic assessment:** record the evaluation reference and whether the system had access to the passage text. Both are important when interpreting reported miscue detection rates. [Reading miscue detection](bibliography.html#gao2024) · [Prompting and reading mistake detection](bibliography.html#gao2025prompts)
-- **Alignment methods:** record the tokenization, objective, costs, and handling of ties before comparing alignments. Trama adapts several general sequence methods to word tokens. Its examples illustrate algorithm behaviour and do not provide evidence about children’s reading or assessment validity. [Edit-distance recurrence](bibliography.html#wagnerfischer1974) · [ASR scoring toolkit](bibliography.html#sctk)
+- **Alignment methods:** record the tokenization, objective, costs, and handling of ties before comparing alignments. Worked examples show how algorithms behave on word sequences. Assessment validity requires evidence from children’s reading. [Edit-distance recurrence](bibliography.html#wagnerfischer1974) · [ASR scoring toolkit](bibliography.html#sctk)
 
 ## What the simulation establishes
 

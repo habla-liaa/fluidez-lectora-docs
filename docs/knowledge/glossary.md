@@ -56,7 +56,7 @@ The terms below distinguish what the child did, what the human rater heard and s
 | Global alignment | A correspondence that accounts for both complete sequences, including their ends. |
 | Local alignment | A correspondence between two selected spans. It can recover a shared fragment and leave the surrounding words outside the alignment. |
 | Longest common subsequence (LCS) | The largest number of identical tokens that can be kept in order in both sequences. Selected tokens may be separated by gaps. |
-| Matching block | A run of contiguous tokens shared by both sequences. Trama’s teaching version of SequenceMatcher chooses a longest block first and then searches the regions on either side. |
+| Matching block | A run of contiguous tokens shared by both sequences. A greedy block matcher selects a longest block first and then searches the regions on either side. |
 | Affine gap cost | A cost that charges once to open a gap and separately for each additional token. It can distinguish a skipped phrase from several isolated omissions. |
 | Banded alignment | A search restricted to cells near the diagonal. With unit edit costs, a band of width `k` on either side of the diagonal can determine whether edit distance exceeds `k`. |
 | Traceback | Following stored decisions through the matrix to recover token matches, gaps, and other operations. |

@@ -8,7 +8,7 @@ Look up the vocabulary of oral reading assessment and find out what the project�
 
 ## Sequence alignment
 
-The Trama teaching project compares pairs of word sequences. Its examples show how edit costs, local or global matching, and the cost of consecutive gaps can change the alignment between a passage and a transcript. [Alignment terminology](glossary.md#sequence-alignment-methods) · [Alignment methods bibliography](bibliography.html?topic=alignment)
+Edit costs, local or global matching, and the cost of consecutive gaps can change how a passage aligns with a transcript. [Alignment terminology](glossary.md#sequence-alignment-methods) · [Alignment methods bibliography](bibliography.html?topic=alignment)
 
 ## Interpreting the evidence
 
