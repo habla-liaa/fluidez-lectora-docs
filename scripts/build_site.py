@@ -28,6 +28,7 @@ NAVIGATION = {
     },
     "Methods": {
         "theory.html": "Mathematical model",
+        "alignment.html": "Alignment algorithms",
         "metrics.html": "Metrics",
         "metrics_page.html": "Interactive lab",
     },
@@ -56,7 +57,7 @@ THEORY_ANCHORS = {
 }
 
 
-def write_page(filename, title, body, *, active=None, stylesheet=None, script=None):
+def write_page(filename, title, body, *, active=None, stylesheet=None, script=None, module=None):
     active = active or filename
     nav = []
     for group, links in NAVIGATION.items():
@@ -69,6 +70,7 @@ def write_page(filename, title, body, *, active=None, stylesheet=None, script=No
 
     extra_css = f'<link rel="stylesheet" href="assets/{stylesheet}">' if stylesheet else ""
     script_tag = f'<script src="assets/{script}" defer></script>' if script else ""
+    module_tag = f'<script type="module" src="assets/{module}"></script>' if module else ""
 
     (OUTPUT / filename).write_text(
         f"""<!doctype html>
@@ -78,15 +80,21 @@ def write_page(filename, title, body, *, active=None, stylesheet=None, script=No
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} | Reading Fluency</title>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/navigation.js" defer></script>
   {extra_css}
   {script_tag}
+  {module_tag}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <div class="site-layout">
     <aside class="site-rail">
-      <a class="brand" href="index.html"><span>LIAA</span> Reading Fluency</a>
-      <nav aria-label="Main navigation">{"".join(nav)}</nav>
+      <div class="rail-header">
+        <a class="brand" href="index.html"><span>LIAA</span> Reading Fluency</a>
+        <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="true"
+                aria-label="Hide navigation" hidden><span aria-hidden="true">☰</span></button>
+      </div>
+      <nav id="site-navigation" aria-label="Main navigation">{"".join(nav)}</nav>
     </aside>
     <main class="site-main" id="content" tabindex="-1">
       {body}
@@ -113,24 +121,30 @@ MARKDOWN.renderer.rules["table_open"] = (
 MARKDOWN.renderer.rules["table_close"] = lambda *_: "</table></div>\n"
 
 
-def write_markdown(path, page, title, *, active=None, links=None, contents=False, anchors=None):
+def write_markdown(
+    path, page, title, *, active=None, links=None, contents=False, anchors=None,
+    insertions=None, stylesheet=None, module=None,
+):
     source = path.read_text(encoding="utf-8")
     tokens = MARKDOWN.parse(source)
     links = links or {}
     anchors = anchors or {}
     sections = []
     for index, token in enumerate(tokens):
-        if contents and token.type == "heading_open" and token.tag == "h2":
+        if contents and token.type == "heading_open" and token.tag in {"h2", "h3"}:
             label = tokens[index + 1].content.split(" $", 1)[0]
             anchor = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
             token.attrSet("id", anchor)
-            sections.append(f'<li><a href="#{anchor}">{escape(label)}</a></li>')
+            if token.tag == "h2":
+                sections.append(f'<li><a href="#{anchor}">{escape(label)}</a></li>')
 
         for child in token.children or []:
             if child.type == "link_open" and child.attrGet("href") in links:
                 child.attrSet("href", links[child.attrGet("href")])
 
     body = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
+    for marker, markup in (insertions or {}).items():
+        body = body.replace(f"<!-- {marker} -->", markup, 1)
     for anchor, aliases in anchors.items():
         markers = "".join(f'<span class="anchor-alias" id="{alias}"></span>' for alias in aliases)
         body = body.replace(f'<h2 id="{anchor}">', f'{markers}<h2 id="{anchor}">', 1)
@@ -147,6 +161,8 @@ def write_markdown(path, page, title, *, active=None, links=None, contents=False
         title,
         f'<article class="prose">{body}</article>',
         active=active,
+        stylesheet=stylesheet,
+        module=module,
     )
 
 
@@ -246,6 +262,15 @@ def main():
         "Mathematical model",
         contents=True,
         anchors=THEORY_ANCHORS,
+    )
+    write_markdown(
+        DOCS / "alignment.md",
+        "alignment.html",
+        "Alignment algorithms",
+        contents=True,
+        insertions={"alignment-workbench": (DOCS / "alignment-lab.html").read_text(encoding="utf-8")},
+        stylesheet="alignment.css",
+        module="alignment.js",
     )
     write_markdown(DOCS / "metrics.md", "metrics.html", "Metrics", contents=True)
     write_markdown(

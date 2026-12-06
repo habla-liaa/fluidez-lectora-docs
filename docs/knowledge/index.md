@@ -8,7 +8,7 @@ Look up the vocabulary of oral reading assessment and find out what the project�
 
 ## Sequence alignment
 
-Edit costs, local or global matching, and the cost of consecutive gaps can change how a passage aligns with a transcript. [Alignment terminology](glossary.md#sequence-alignment-methods) · [Alignment methods bibliography](bibliography.html?topic=alignment)
+Edit costs, local or global matching, and the cost of consecutive gaps can change how a passage aligns with a transcript. [Alignment algorithms and interactive exercises](alignment.html) · [Alignment terminology](glossary.md#sequence-alignment-methods) · [Alignment methods bibliography](bibliography.html?topic=alignment)
 
 ## Interpreting the evidence
 

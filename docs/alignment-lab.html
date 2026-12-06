@@ -1,0 +1,69 @@
+<noscript><p>Enable JavaScript to run the alignment exercise. The formulas and examples below are also available as text.</p></noscript>
+<section class="alignment-workbench" aria-label="Alignment exercise" id="alignment-workbench" hidden>
+  <div class="alignment-setup">
+    <div class="alignment-choices">
+      <div class="alignment-field">
+        <label for="alignment-method">Algorithm</label>
+        <select id="alignment-method"></select>
+      </div>
+      <div class="alignment-field">
+        <label for="alignment-example">Load an example</label>
+        <select id="alignment-example"></select>
+      </div>
+    </div>
+    <p class="alignment-help"><span id="alignment-objective"></span> <a id="alignment-formula" href="#levenshtein">Read the formula</a>.</p>
+    <div class="alignment-choices">
+      <div class="alignment-field">
+        <label for="alignment-reference">A · Reference</label>
+        <textarea id="alignment-reference" rows="2" spellcheck="false">la luna</textarea>
+      </div>
+      <div class="alignment-field">
+        <label for="alignment-observed">B · Observed</label>
+        <textarea id="alignment-observed" rows="2" spellcheck="false">la nueva luna</textarea>
+      </div>
+    </div>
+    <p class="alignment-help">Words are separated by whitespace. Case, punctuation, and diacritics are kept. Up to 250 words per sequence.</p>
+    <fieldset id="alignment-weights">
+      <legend>Weights and settings</legend>
+      <div id="alignment-weight-inputs"></div>
+      <button id="alignment-reset" type="button">Reset weights</button>
+    </fieldset>
+    <p id="alignment-error" role="alert" hidden></p>
+  </div>
+  <div class="alignment-results">
+    <section aria-labelledby="alignment-matrix-heading">
+      <div class="alignment-heading">
+        <h3 id="alignment-matrix-heading">Matrix</h3>
+        <p id="alignment-score" role="status"></p>
+      </div>
+      <div class="alignment-matrix-controls">
+        <div id="alignment-state-control" hidden>
+          <label for="alignment-state">Matrix state</label>
+          <select id="alignment-state">
+            <option value="combined">Best score</option>
+            <option value="M">M · Pair</option>
+            <option value="X">X · Deletion</option>
+            <option value="Y">Y · Insertion</option>
+          </select>
+        </div>
+        <div id="alignment-row-control" hidden>
+          <label for="alignment-row-page">Reference rows</label>
+          <select id="alignment-row-page"></select>
+        </div>
+        <div id="alignment-column-control" hidden>
+          <label for="alignment-column-page">Observed columns</label>
+          <select id="alignment-column-page"></select>
+        </div>
+        <label class="alignment-path-toggle"><input id="alignment-path" type="checkbox" checked><span id="alignment-path-label">Highlight traceback</span></label>
+      </div>
+      <div class="table-scroll alignment-matrix" tabindex="0" role="region" aria-label="Scrollable alignment matrix"></div>
+      <p class="alignment-help" id="alignment-cell-help">Select a cell to inspect it. Use the arrow keys to move between cells.</p>
+      <p class="alignment-cell-info" id="alignment-cell-info" role="status"></p>
+    </section>
+    <section aria-labelledby="alignment-operations-heading">
+      <h3 id="alignment-operations-heading">Word correspondence</h3>
+      <p class="alignment-help" id="alignment-operations-note"></p>
+      <div class="table-scroll alignment-operations" tabindex="0" role="region" aria-label="Scrollable word correspondence"></div>
+    </section>
+  </div>
+</section>

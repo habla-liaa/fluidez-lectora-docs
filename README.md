@@ -9,6 +9,7 @@ Documentation for the LIAA oral-reading assessment project, from reading science
 | [Site summary](https://habla-liaa.github.io/fluidez-lectora-docs/) | An example and a guide to each section. |
 | [Project summary](docs/project.md) | The reading science, pedagogical science, and automatic assessment research behind the project. |
 | [Mathematical model](docs/theory.md) | A chapter on the probabilistic model of reading, human scoring, and recognition. |
+| [Alignment algorithms](docs/alignment.md) | Formulas and examples for nine methods, with an interactive matrix on the site. |
 | [Metrics](docs/metrics.md) | The alignment rules, error categories, and score formulas. |
 | [Interactive lab](https://habla-liaa.github.io/fluidez-lectora-docs/metrics_page.html) | An editable comparison of a reading passage and two transcripts. |
 | [Bibliography index](docs/knowledge/references.bib) | Reading-assessment citations and bibliographic verification notes. |
