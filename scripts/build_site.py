@@ -22,9 +22,9 @@ KNOWLEDGE = DOCS / "knowledge"
 OUTPUT = ROOT / "_site"
 
 NAVIGATION = {
-    "Start here": {
-        "index.html": "Site summary",
-        "project.html": "Project summary",
+    "Intro": {
+        "index.html": "Site",
+        "project.html": "Project",
     },
     "Methods": {
         "theory.html": "Mathematical model",
