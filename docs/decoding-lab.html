@@ -1,6 +1,6 @@
 <article class="prose decoding-lab">
   <h1>ASR decoding lab</h1>
-  <p>How much can a transcript change when the acoustic evidence stays fixed? Decode a short reading, follow its competing prefixes, and inspect the alignments behind one hypothesis.</p>
+  <p>How much can a transcript change when the acoustic evidence stays fixed? Decode a short reading one character at a time, follow its competing prefixes, and inspect the alignments behind one hypothesis.</p>
   <p><a href="decoding.html">Read the decoding chapter</a> · <a href="#final-hypotheses">Jump to the N-best list</a></p>
   <noscript>Enable JavaScript to run the decoder. The chapter includes a worked two-frame example.</noscript>
 
@@ -8,13 +8,13 @@
   <label for="example">Reading example</label>
   <select id="example"></select>
   <p id="question"></p>
-  <p>Each column is one acoustic frame. Its percentages sum to 100. Darker cells carry more probability. Blank emits no word.</p>
+  <p>Each column is one acoustic frame. Its percentages sum to 100. Darker cells carry more probability. Each acoustic label is a letter or a space (␠). A space remains in the transcript. A CTC blank emits nothing.</p>
   <div class="table-scroll" id="posteriors" tabindex="0" role="region" aria-label="Frame posterior matrix"></div>
   <p id="greedy"></p>
   <details>
     <summary>Edit frame probabilities</summary>
     <form id="matrix-form">
-      <label for="matrix-input">Enter up to 12 frames, one per line, in the order blank, la, luna, cuna. Use four whole percentages totalling 100, separated by spaces.</label>
+      <label for="matrix-input">Enter up to 12 frames, one per line, in the order blank, space, a, c, l, n, u. Use seven whole percentages totalling 100, separated by spaces.</label>
       <textarea id="matrix-input" rows="5" spellcheck="false" aria-describedby="matrix-error"></textarea>
       <button>Apply matrix</button>
       <span id="matrix-error" role="status"></span>
@@ -22,7 +22,7 @@
   </details>
   <details>
     <summary>Inspect the word bigram model</summary>
-    <p>Each row gives the chance of the next word or of ending the utterance. The decoder uses the start row for its first word and applies the end probability at the final frame.</p>
+    <p>Each row gives the chance of the next word or of ending the utterance. The decoder scores a word when a space closes it. At the final frame it scores any unfinished word and the end of the utterance. All unlisted spellings share the Other class. Empty spans between spaces earn no word bonus.</p>
     <div class="table-scroll" id="lm-table" tabindex="0" role="region" aria-label="Bigram probabilities"></div>
   </details>
 
@@ -53,12 +53,12 @@
   <p id="beam-summary"></p>
   <div class="table-scroll" id="beam-table" tabindex="0" role="region" aria-label="Retained prefixes"></div>
   <details><summary>Inspect pruned prefixes</summary><div id="pruned"></div></details>
-  <p>The two mass columns add up to the acoustic probability carried by a prefix. A blank preserves its words. Emitting the same word again extends the transcript only from the blank-ending mass.</p>
+  <p>The two mass columns add up to the acoustic probability carried by a prefix. A blank preserves the prefix. Emitting the last letter again extends the spelling only from the blank-ending mass. Follow the weighted LM column as the first space closes a word.</p>
 
   <h2>Forward trellis</h2>
   <label for="target">Inspect a final hypothesis</label>
   <select id="target"></select>
-  <p>Read from left to right. Each cell gives the probability of reaching that state at that frame. A path can stay on its row, advance one row, or skip a blank between different words. For repeated words, it must visit the intervening blank.</p>
+  <p>Read from left to right. Each cell gives the probability of reaching that state at that frame. A path can stay on its row, advance one row, or skip a blank between different characters. For two copies of the same character, it must visit the intervening blank.</p>
   <div class="table-scroll" id="trellis" tabindex="0" role="region" aria-label="CTC forward trellis"></div>
   <p id="mass-summary"></p>
 </article>

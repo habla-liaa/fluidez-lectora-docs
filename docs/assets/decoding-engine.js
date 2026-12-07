@@ -1,40 +1,71 @@
-// The lab has a word-token alphabet. Index 0 is the acoustic blank.
-// The same column in the bigram table represents the end of the utterance.
-export const labels = ["blank", "la", "luna", "cuna"];
+// Index zero is the non-emitting CTC blank. Space is an ordinary character.
+export const labels = ["blank", " ", "a", "c", "l", "n", "u"];
+export const wordClasses = ["End", "la", "luna", "cuna", "Other"];
 export const bigrams = [
-  [0.05, 0.85, 0.06, 0.04], // start
-  [0.08, 0.02, 0.78, 0.12], // after la
-  [0.90, 0.06, 0.02, 0.02], // after luna
-  [0.90, 0.06, 0.02, 0.02], // after cuna
+  [0.04, 0.85, 0.06, 0.04, 0.01], // start
+  [0.07, 0.02, 0.78, 0.12, 0.01], // la
+  [0.89, 0.06, 0.02, 0.02, 0.01], // luna
+  [0.89, 0.06, 0.02, 0.02, 0.01], // cuna
+  [0.70, 0.10, 0.05, 0.05, 0.10], // other word
 ];
+
+// A compact way to specify illustrative frames. Unlisted labels have zero mass.
+function frame(percentages) {
+  return labels.map(label => percentages[label] ?? 0);
+}
 
 export const examples = {
   ambiguity: {
-    title: "An ambiguous final word",
-    rows: [[6, 92, 1, 1], [86, 10, 2, 2], [8, 2, 42, 48], [11, 2, 39, 48], [92, 2, 3, 3]],
-    question: "Start with acoustic evidence alone, then raise the LM weight to 0.5. Which final word changes rank?",
+    title: "One letter changes the word",
+    rows: [
+      {l: 98, blank: 2}, {a: 98, blank: 2}, {" ": 99, blank: 1},
+      {l: 42, c: 56, blank: 2}, {u: 98, blank: 2}, {n: 98, blank: 2}, {a: 98, blank: 2},
+    ].map(frame),
+    question: "Frame 4 favours c over l. Raise the LM weight to 0.5 and compare la cuna with la luna.",
   },
   paths: {
-    title: "Two frames, one word",
-    rows: [[60, 40, 0, 0], [60, 40, 0, 0]],
+    title: "Two frames, one letter",
+    rows: [frame({blank: 60, a: 40}), frame({blank: 60, a: 40})],
     question: "Both frames favour blank. Compare the greedy transcript with the first hypothesis, then reduce the beam width to one.",
   },
   repetition: {
-    title: "A repeated article",
-    rows: [[3, 97, 0, 0], [91, 9, 0, 0], [22, 78, 0, 0], [3, 2, 95, 0]],
-    question: "Inspect the trellis for “la la luna”. Which frame separates the two articles? Raise the LM weight and watch the repetition change rank.",
+    title: "A double l in llana",
+    rows: [
+      {l: 100}, {blank: 75, l: 25}, {l: 100}, {a: 100}, {n: 100}, {a: 100},
+    ].map(frame),
+    question: "Inspect frame 2. Compare the trellises for llana and lana to see where a second l becomes possible.",
   },
 };
 
+// The LM reads completed words. Scoring the short prefix from scratch makes
+// this independent of how many acoustic paths merged into the prefix.
+function languageScore(text, final) {
+  const words = text.split(" ");
+  if (!final) words.pop();
+  let history = 0;
+  let lm = 0;
+  let count = 0;
+  for (const word of words) {
+    if (!word) continue;
+    const index = wordClasses.indexOf(word);
+    const next = index < 0 ? wordClasses.length - 1 : index;
+    lm += Math.log(bigrams[history][next]);
+    history = next;
+    count++;
+  }
+  if (final) lm += Math.log(bigrams[history][0]);
+  return {lm, count};
+}
+
 export function greedy(rows) {
   const path = rows.map(row => row.indexOf(Math.max(...row)));
-  const words = path.filter((token, i) => token !== 0 && token !== path[i - 1]);
-  return {path: path.map(token => labels[token]), text: words.map(token => labels[token]).join(" ")};
+  const characters = path.filter((token, i) => token !== 0 && token !== path[i - 1]);
+  return {path: path.map(token => labels[token]), text: characters.map(token => labels[token]).join("")};
 }
 
 // Add acoustic mass only. All paths into one prefix share its language score.
 export function decode(rows, {width, alpha, beta}) {
-  let beam = [{text: "", last: 0, count: 0, lm: 0, blank: 1, emitting: 0}];
+  let beam = [{text: "", last: 0, blank: 1, emitting: 0}];
   const frames = [];
   for (const [t, row] of rows.entries()) {
     const merged = new Map();
@@ -52,19 +83,17 @@ export function decode(rows, {width, alpha, beta}) {
         const extension = (repeats ? prefix.blank : total) * row[token];
         if (extension === 0) continue;
         add({
-          text: prefix.text ? prefix.text + " " + labels[token] : labels[token],
+          text: prefix.text + labels[token],
           last: token,
-          count: prefix.count + 1,
-          lm: prefix.lm + Math.log(bigrams[prefix.last][token]),
         }, "emitting", extension);
       }
     }
     const candidates = Array.from(merged.values());
     for (const prefix of candidates) {
       prefix.acoustic = Math.log(prefix.blank + prefix.emitting);
-      const endScore = t === rows.length - 1 ? Math.log(bigrams[prefix.last][0]) : 0;
-      prefix.weightedLM = alpha * (prefix.lm + endScore);
-      prefix.bonus = beta * prefix.count;
+      const {lm, count} = languageScore(prefix.text, t === rows.length - 1);
+      prefix.weightedLM = alpha * lm;
+      prefix.bonus = beta * count;
       prefix.score = prefix.acoustic + prefix.weightedLM + prefix.bonus;
     }
     candidates.sort((a, b) => b.score - a.score || a.text.localeCompare(b.text, "en"));
@@ -77,9 +106,7 @@ export function decode(rows, {width, alpha, beta}) {
 // Exact forward probability for a fixed transcript, independent of the search.
 export function trellis(rows, text) {
   const states = [0];
-  if (text) {
-    for (const word of text.split(" ")) states.push(labels.indexOf(word), 0);
-  }
+  for (const character of text) states.push(labels.indexOf(character), 0);
   const initial = states.map((_, s) => Number(s === 0));
   const columns = [initial];
   for (const row of rows) {

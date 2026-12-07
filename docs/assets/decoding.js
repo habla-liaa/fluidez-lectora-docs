@@ -1,7 +1,7 @@
-import {bigrams, decode, examples, greedy, labels, trellis} from "./decoding-engine.js";
+import {bigrams, decode, examples, greedy, labels, trellis, wordClasses} from "./decoding-engine.js";
 
 const get = id => document.getElementById(id);
-const transcript = text => text || "∅";
+const transcript = text => text.replaceAll(" ", "␠") || "∅";
 const score = value => value.toFixed(3);
 function probability(value) {
   return value > 0 && value < 0.0001 ? value.toExponential(2) : Number(value.toFixed(5)).toString();
@@ -27,7 +27,7 @@ let frames;
 function renderTarget() {
   const target = get("target").value;
   const {states, columns, total} = trellis(rows, target);
-  const stateRows = states.map((token, s) => row(`${s} · ${labels[token]}`, columns.map((column, t) => {
+  const stateRows = states.map((token, s) => row(`${s} · ${transcript(labels[token])}`, columns.map((column, t) => {
     const terminal = t === rows.length && s >= states.length - 2;
     return heatCell(column[s], probability(column[s]), terminal ? "terminal" : "");
   })));
@@ -40,13 +40,13 @@ function renderFrame() {
   const t = Number(get("frame").value);
   const frame = frames[t - 1];
   get("posteriors").innerHTML = table(["Token / frame", ...rows.map((_, i) => i + 1)],
-    labels.map((label, k) => row(label, rows.map((r, i) =>
+    labels.map((label, k) => row(transcript(label), rows.map((r, i) =>
       heatCell(r[k], Math.round(100 * r[k]) + "%", i + 1 === t ? "selected-frame" : "")))));
   const removed = frame.candidates.slice(frame.beam.length);
   get("beam-summary").textContent = `Frame ${t} produced ${frame.candidates.length} distinct prefixes after merging. The decoder kept ${frame.beam.length} and pruned ${removed.length}.`;
-  const headings = ["Prefix", "Blank mass", "Nonblank mass", "Fused score"];
+  const headings = ["Prefix", "Blank mass", "Nonblank mass", "α × LM log", "β × words", "Fused score"];
   function prefixRow(p) {
-    return row(transcript(p.text), cells([probability(p.blank), probability(p.emitting), score(p.score)]));
+    return row(transcript(p.text), cells([probability(p.blank), probability(p.emitting), score(p.weightedLM), score(p.bonus), score(p.score)]));
   }
   get("beam-table").innerHTML = table(headings, frame.beam.map(prefixRow));
   get("pruned").innerHTML = removed.length ? `<div class="table-scroll" tabindex="0" role="region" aria-label="Pruned prefixes">${table(headings, removed.map(prefixRow))}</div>` : "All candidates survived this frame.";
@@ -84,7 +84,7 @@ function setMatrix(percentages) {
   get("frame").max = rows.length;
   showValue("frame");
   const best = greedy(rows);
-  get("greedy").textContent = `Greedy path: ${best.path.join(" → ")}. Collapsed transcript: ${transcript(best.text)}.`;
+  get("greedy").textContent = `Greedy path: ${best.path.map(transcript).join(" → ")}. Collapsed transcript: ${transcript(best.text)}.`;
   get("matrix-error").textContent = "";
   get("target").replaceChildren();
   run();
@@ -107,7 +107,7 @@ get("matrix-form").addEventListener("submit", event => {
   const invalid = percentages.findIndex(r => r.length !== labels.length || r.reduce((a, b) => a + b, 0) !== 100);
   if (invalid >= 0 || lines.length > 12) {
     get("matrix-error").textContent = lines.length > 12 ? "Use at most 12 frames." :
-      `Frame ${invalid + 1} needs four whole percentages totalling 100.`;
+      `Frame ${invalid + 1} needs ${labels.length} whole percentages totalling 100.`;
     return;
   }
   get("question").textContent = "Custom matrix. Compare the greedy path with the ranked transcripts below.";
@@ -126,6 +126,6 @@ const requested = new URLSearchParams(location.search).get("example");
 if (Object.hasOwn(examples, requested)) get("example").value = requested;
 get("example").addEventListener("change", loadExample);
 get("target").addEventListener("change", renderTarget);
-get("lm-table").innerHTML = table(["History", "End", ...labels.slice(1)],
-  bigrams.map((r, i) => row(i === 0 ? "Start" : labels[i], cells(r.map(p => p.toFixed(2))))));
+get("lm-table").innerHTML = table(["History", ...wordClasses],
+  bigrams.map((r, i) => row(i === 0 ? "Start" : wordClasses[i], cells(r.map(p => p.toFixed(2))))));
 loadExample();

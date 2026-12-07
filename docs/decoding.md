@@ -6,24 +6,24 @@ A child reads a passage that begins *la luna* (“the moon”). The recording co
 
 Automatic speech recognition (ASR) assigns scores to possible transcripts of a recording. **Decoding** is the search for the transcript with the highest score. Call the recording $X$, a candidate word sequence $Y$, and its score $S(Y;X)$. A decoding objective specifies what counts as a good transcript. A search algorithm determines which candidates the recognizer can afford to consider. Even a well-chosen objective can yield a poor transcript if the search discards a promising candidate too early. [Jurafsky and Martin, *Speech and Language Processing*, ch. 16](bibliography.html#jurafskymartinasr)
 
-In **connectionist temporal classification** (CTC), an acoustic encoder turns the recording into a sequence of frames. For each frame $t$ it returns a distribution $p_t(k)$ over a vocabulary of labels and one extra symbol, the **blank**. This gives us a posterior matrix, one distribution per frame. A label might be a character or a piece of a word. In the lab each label is a whole word, so that a reader can follow a complete calculation in a few frames. Blank means that the frame emits no new label. It can occur during speech.
+In **connectionist temporal classification** (CTC), an acoustic encoder turns the recording into a sequence of frames. For each frame $t$ it returns a distribution $p_t(k)$ over a vocabulary of labels and one extra symbol, the **blank**. This gives us a posterior matrix, one distribution per frame. A label might be a character or a piece of a word. The lab uses letters and an explicit space character, displayed as ␠. The path *l, a, ␠, l, u, n, a* spells *la luna*. Blank means that the frame emits no new label. It can occur during speech.
 
 ## Why the best path can lose
 
-A **path** assigns a label or blank to every frame. CTC reads the path in two steps. First it merges consecutive identical labels, then it removes blanks. Thus the path *la, la, blank* gives one *la*, while *la, blank, la* gives two. The encoder can use the surrounding audio when computing each frame distribution. Conditioned on that audio, CTC multiplies the frame probabilities along a path. To score a transcript, it sums over every path that collapses to it. Writing $B$ for the collapse operation gives
+A **path** assigns a label or blank to every frame. CTC reads the path in two steps. First it merges consecutive identical labels, then it removes blanks. Thus the path *a, a, blank* spells *a*, while *a, blank, a* spells *aa*. The encoder can use the surrounding audio when computing each frame distribution. Conditioned on that audio, CTC multiplies the frame probabilities along a path. To score a transcript, it sums over every path that collapses to it. Writing $B$ for the collapse operation gives
 
 $$P_{\rm CTC}(Y\mid X)=\sum_{\pi:B(\pi)=Y}\prod_{t=1}^{T}p_t(\pi_t).$$
 
-Consider two frames. At each one, blank has probability 0.6 and *la* has probability 0.4. **Greedy decoding** takes the most probable label at each frame. It picks two blanks, so its transcript is empty. We can check that choice by listing every path. [Graves et al., §§2–3](bibliography.html#graves2006ctc)
+Consider two frames. At each one, blank has probability 0.6 and *a* has probability 0.4. **Greedy decoding** takes the most probable label at each frame. It picks two blanks, so its transcript is empty. We can check that choice by listing every path. [Graves et al., §§2–3](bibliography.html#graves2006ctc)
 
 | First frame | Second frame | Transcript | Path probability |
 | --- | --- | --- | --- |
 | blank | blank | ∅ | 0.36 |
-| blank | la | la | 0.24 |
-| la | blank | la | 0.24 |
-| la | la | la | 0.16 |
+| blank | a | a | 0.24 |
+| a | blank | a | 0.24 |
+| a | a | a | 0.16 |
 
-The three ways of saying *la* have a combined probability of 0.64. Each individual path loses to the two blanks, yet together they make *la* the most probable transcript. In a long recording there are exponentially many paths. A practical decoder has to collect this evidence without listing every timing of every word. [Try the two-frame example](decoding-lab.html?example=paths)
+The three paths spelling *a* have a combined probability of 0.64. Each individual path loses to the two blanks, yet together they make *a* the most probable transcript. In a long recording there are exponentially many paths. A practical decoder has to collect this evidence without listing every timing of every word. [Try the two-frame example](decoding-lab.html?example=paths)
 
 ## Searching with a beam of prefixes
 
@@ -38,11 +38,11 @@ One detail makes the merge possible. For each prefix $u$, keep two masses from t
 | Label $c$ equals the last label | Label-ending part of $u$ | $n p_t(c)$ |
 | The same label $c$, following a blank | Label-ending part of $uc$ | $b p_t(c)$ |
 
-The last two rows split one event according to the preceding frame. An uninterrupted *la* can occupy several frames. Hearing a second *la* requires a blank between the two emissions. Contributions reaching the same destination add together before pruning. In the two-frame example, the final prefix *la* has blank-ending mass 0.24 and label-ending mass $0.24+0.16=0.40$. A beam of width one would discard *la* at frame one and lose some of that evidence. Production implementations often store logarithms and use **log-sum-exp** to add path masses without numerical underflow. [Hannun, *Sequence Modeling with CTC*](bibliography.html#hannun2017ctc)
+The last two rows split one event according to the preceding frame. An uninterrupted run of *a* labels can occupy several frames. Writing a second consecutive *a* requires a blank between the two emissions. Contributions reaching the same destination add together before pruning. In the two-frame example, the final prefix *a* has blank-ending mass 0.24 and label-ending mass $0.24+0.16=0.40$. A beam of width one would discard *a* at frame one and lose some of that evidence. Production implementations often store logarithms and use **log-sum-exp** to add path masses without numerical underflow. [Hannun, *Sequence Modeling with CTC*](bibliography.html#hannun2017ctc)
 
 ## Bringing language into the search
 
-When the acoustics admit both *la luna* and *la cuna*, a language model (LM) supplies a second source of evidence. A word bigram model assigns each next word a probability given its predecessor. It can also learn how likely a word is to begin or end an utterance. Multiplying the successive probabilities gives the language score for the phrase. A word that spans several frames contributes one factor when it is completed.
+When the acoustics admit both *la luna* and *la cuna*, a language model (LM) supplies a second source of evidence. A word bigram model assigns each next word a probability given its predecessor. It can also learn how likely a word is to begin or end an utterance. Multiplying the successive probabilities gives the language score for the phrase. In a character beam, *l*, *lu*, and *lun* are successive unfinished spellings. In the lab a space closes the word and triggers one LM update. The end of the recording closes a final word even if there is no trailing space. [Hannun et al., Algorithm 1](bibliography.html#hannun2014firstpass)
 
 **Shallow fusion** combines the acoustic and language scores during decoding. For a transcript of $N$ words, the lab uses natural logarithms and the objective
 
@@ -56,11 +56,11 @@ Shallow fusion lets the LM affect which prefixes survive while the recording is 
 
 ## Reading a forward trellis
 
-Suppose beam search returns *la la luna*. We can now ask a narrower question. Exactly how much acoustic probability does CTC assign to that particular transcript? A **forward trellis** arranges the calculation by time and by position in a fixed target. Its rows for this example are *blank, la, blank, la, blank, luna, blank*. The two *la* rows stand for different occurrences of the word. At time zero all mass occupies the first blank state. [Graves et al., §4.1](bibliography.html#graves2006ctc)
+Suppose beam search returns *llana* (“flat”). We can now ask a narrower question. Exactly how much acoustic probability does CTC assign to that particular transcript? A **forward trellis** arranges the calculation by time and by position in a fixed target. Its first five rows are *blank, l, blank, l, blank*. Each *l* has its own row because it occupies a different position in the spelling. At time zero all mass occupies the first blank state. [Graves et al., §4.1](bibliography.html#graves2006ctc)
 
-To fill a cell, add the masses of its allowed predecessors in the previous column and multiply by the current frame’s probability for the row label. A path may stay in place or advance one row. It may also jump ahead two rows to a word different from the one it leaves. This last move lets *la* lead straight to *luna*. Between *la* and a second *la*, the intervening blank is obligatory. The final word and trailing blank are both valid endpoints. Their masses sum to the exact CTC probability. For the empty transcript the single blank row supplies the answer.
+To fill a cell, add the masses of its allowed predecessors in the previous column and multiply by the current frame’s probability for the row label. A path may stay in place or advance one row. It may also jump ahead two rows to a character different from the one it leaves. This move lets the second *l* lead straight to *a*. Between the two copies of *l*, the intervening blank is obligatory. In the lab, frame two assigns 0.75 to blank and 0.25 to *l*. With all other frames fixed, that single decision gives *llana* probability 0.75 and *lana* (“wool”) probability 0.25. The final character and trailing blank are both valid endpoints. Their masses sum to the exact CTC probability. For the empty transcript the single blank row supplies the answer.
 
-The two displays in the lab answer complementary questions. The beam table shows the alternatives considered at a particular frame and which ones survived. The trellis takes one final hypothesis and sums **all** its acoustic paths, including ones pruned from the search. Narrow the beam and compare the retained mass with the exact total. This gives a numerical measure of how much evidence the search lost for that hypothesis. [Inspect the repeated article](decoding-lab.html?example=repetition)
+The two displays in the lab answer complementary questions. The beam table shows the alternatives considered at a particular frame and which ones survived. The trellis takes one final hypothesis and sums **all** its acoustic paths, including ones pruned from the search. Narrow the beam and compare the retained mass with the exact total. This gives a numerical measure of how much evidence the search lost for that hypothesis. [Inspect the double letter](decoding-lab.html?example=repetition)
 
 ## Decoding oral reading with pyctcdecode
 
