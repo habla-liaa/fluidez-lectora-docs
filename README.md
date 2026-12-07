@@ -10,6 +10,7 @@ Documentation for the LIAA oral-reading assessment project, from reading science
 | [Project summary](docs/project.md) | The reading science, pedagogical science, and automatic assessment research behind the project. |
 | [Mathematical model](docs/theory.md) | A chapter on the probabilistic model of reading, human scoring, and recognition. |
 | [Metrics](docs/metrics.md) | The alignment rules, error categories, and score formulas. |
+| [N-gram language models](docs/ngrams.md) | Sequence probabilities, count estimation, backoff, and interpolation in a six-utterance example. |
 | [ASR decoding](docs/decoding.md) | How greedy decoding, prefix beam search, and shallow fusion turn frame probabilities into transcripts. |
 | [Alignment algorithms](docs/alignment.md) | Formulas and examples for nine methods, with an interactive matrix on the site. |
 | [Assessment lab](https://habla-liaa.github.io/fluidez-lectora-docs/metrics_page.html) | An editable comparison of a reading passage and two transcripts. |

@@ -6,7 +6,7 @@ A child reads a passage that begins *la luna* (“the moon”). The recording co
 
 Automatic speech recognition (ASR) assigns scores to possible transcripts of a recording. **Decoding** is the search for the transcript with the highest score. Call the recording $X$, a candidate word sequence $Y$, and its score $S(Y;X)$. A decoding objective specifies what counts as a good transcript. A search algorithm determines which candidates the recognizer can afford to consider. Even a well-chosen objective can yield a poor transcript if the search discards a promising candidate too early. [Jurafsky and Martin, *Speech and Language Processing*, ch. 16](bibliography.html#jurafskymartinasr)
 
-In **connectionist temporal classification** (CTC), an acoustic encoder turns the recording into a sequence of frames. For each frame $t$ it returns a distribution $p_t(k)$ over a vocabulary of labels and one extra symbol, the **blank**. This gives us a posterior matrix, one distribution per frame. A label might be a character or a piece of a word. The lab uses letters and an explicit space character, displayed as ␠. The path *l, a, ␠, l, u, n, a* spells *la luna*. Blank means that the frame emits no new label. It can occur during speech.
+In **connectionist temporal classification** (CTC), an acoustic encoder turns the recording into a sequence of frames. For each frame $t$ it returns a distribution $p_t(k)$ over a vocabulary of labels and one extra symbol, the **blank**. This gives us a posterior matrix, one distribution per frame. A label might be a character or a piece of a word. The lab uses letters and an explicit space character, displayed as ∅. The path *l, a, ∅, l, u, n, a* spells *la luna*. Blank means that the frame emits no new label. It can occur during speech.
 
 ## Why the best path can lose
 
@@ -18,7 +18,7 @@ Consider two frames. At each one, blank has probability 0.6 and *a* has probabil
 
 | First frame | Second frame | Transcript | Path probability |
 | --- | --- | --- | --- |
-| blank | blank | ∅ | 0.36 |
+| blank | blank | (empty) | 0.36 |
 | blank | a | a | 0.24 |
 | a | blank | a | 0.24 |
 | a | a | a | 0.16 |
@@ -42,7 +42,7 @@ The last two rows split one event according to the preceding frame. An uninterru
 
 ## Bringing language into the search
 
-When the acoustics admit both *la luna* and *la cuna*, a language model (LM) supplies a second source of evidence. A word bigram model assigns each next word a probability given its predecessor. It can also learn how likely a word is to begin or end an utterance. Multiplying the successive probabilities gives the language score for the phrase. In a character beam, *l*, *lu*, and *lun* are successive unfinished spellings. In the lab a space closes the word and triggers one LM update. The end of the recording closes a final word even if there is no trailing space. [Hannun et al., Algorithm 1](bibliography.html#hannun2014firstpass)
+When the acoustics admit both *la luna* and *la cuna*, a language model (LM) supplies a second source of evidence. The [n-gram chapter](ngrams.html) shows how to estimate these probabilities from transcripts. A word bigram model assigns each next word a probability given its predecessor. It can also learn how likely a word is to begin or end an utterance. Multiplying the successive probabilities gives the language score for the phrase. In a character beam, *l*, *lu*, and *lun* are successive unfinished spellings. In the lab a space closes the word and triggers one LM update. The end of the recording closes a final word even if there is no trailing space. [Hannun et al., Algorithm 1](bibliography.html#hannun2014firstpass)
 
 **Shallow fusion** combines the acoustic and language scores during decoding. For a transcript of $N$ words, the lab uses natural logarithms and the objective
 

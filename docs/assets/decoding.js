@@ -1,7 +1,7 @@
 import {bigrams, decode, examples, greedy, labels, trellis, wordClasses} from "./decoding-engine.js";
 
 const get = id => document.getElementById(id);
-const transcript = text => text.replaceAll(" ", "␠") || "∅";
+const transcript = text => text.replaceAll(" ", "∅") || "(empty)";
 const score = value => value.toFixed(3);
 function probability(value) {
   return value > 0 && value < 0.0001 ? value.toExponential(2) : Number(value.toFixed(5)).toString();

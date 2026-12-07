@@ -8,7 +8,7 @@
   <label for="example">Reading example</label>
   <select id="example"></select>
   <p id="question"></p>
-  <p>Each column is one acoustic frame. Its percentages sum to 100. Darker cells carry more probability. Each acoustic label is a letter or a space (␠). A space remains in the transcript. A CTC blank emits nothing.</p>
+  <p>Each column is one acoustic frame. Its percentages sum to 100. Darker cells carry more probability. Each acoustic label is a letter or a space (∅). A space remains in the transcript. A CTC blank emits nothing.</p>
   <div class="table-scroll" id="posteriors" tabindex="0" role="region" aria-label="Frame posterior matrix"></div>
   <p id="greedy"></p>
   <details>
@@ -45,7 +45,7 @@
   <h2 id="final-hypotheses">Final hypotheses</h2>
   <p id="rank-summary" role="status"></p>
   <div class="table-scroll" id="ranking" tabindex="0" role="region" aria-label="N-best hypotheses"></div>
-  <p>Read across a row to add the acoustic log score, weighted LM score, and word bonus. Higher totals rank first. Acoustic scores include paths that survived pruning. An empty transcript is shown as ∅.</p>
+  <p>Read across a row to add the acoustic log score, weighted LM score, and word bonus. Higher totals rank first. Acoustic scores include paths that survived pruning. An empty transcript is shown as (empty).</p>
 
   <h2>Inside the beam</h2>
   <label for="frame">Inspect frame <output for="frame"></output></label>

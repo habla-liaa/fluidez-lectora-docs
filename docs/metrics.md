@@ -69,4 +69,4 @@ In *The small bird sings*, MT records all four words and AT omits *bird*. The ma
 
 The omission also gives one transcription error (OA) and, using the aligned pipeline count, a count error of one. Both transcripts reach *sings*, so the last-word error is zero. [Open this example in the lab](metrics_page.html?example=omission#lab).
 
-How might a recognizer come to omit a word in the first place? The next chapter follows the acoustic evidence as the recognizer constructs a transcript. [Continue to ASR decoding](decoding.html).
+How might a recognizer come to omit a word in the first place? The next two chapters examine how a recognizer weighs expected word sequences against acoustic evidence. [Continue to n-gram language models](ngrams.html).

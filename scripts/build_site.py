@@ -29,6 +29,7 @@ NAVIGATION = {
     "Methods": {
         "theory.html": "Mathematical model",
         "metrics.html": "Metrics",
+        "ngrams.html": "N-gram language models",
         "decoding.html": "ASR decoding",
         "alignment.html": "Alignment algorithms",
     },
@@ -276,6 +277,7 @@ def main():
         stylesheet="alignment.css",
         module="alignment.js",
     )
+    write_markdown(DOCS / "ngrams.md", "ngrams.html", "N-gram language models", contents=True)
     write_markdown(DOCS / "decoding.md", "decoding.html", "ASR decoding", contents=True)
     write_page(
         "decoding-lab.html", "ASR decoding lab",
