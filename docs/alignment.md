@@ -22,7 +22,11 @@ The exercise splits on whitespace and compares tokens exactly after Unicode norm
 
 Use Levenshtein to minimize the total cost of turning the full reference into the full observed sequence. Let $d$ be the deletion cost, $u$ the insertion cost, and $s$ the cost of substituting unequal words. Define $c_{ij}=0$ if $a_i=b_j$ and $c_{ij}=s$ otherwise. The boundaries are $D_{0,0}=0$, $D_{i,0}=id$, and $D_{0,j}=ju$.
 
-$$D_{ij}=\min\bigl(D_{i-1,j-1}+c_{ij},\ D_{i-1,j}+d,\ D_{i,j-1}+u\bigr).$$
+$$D_{ij}=\min\left\{\begin{array}{l}
+D_{i-1,j-1}+c_{ij} \\
+D_{i-1,j}+d \\
+D_{i,j-1}+u
+\end{array}\right..$$
 
 Read the result at $D_{m,n}$. If a substitution costs three and deletion and insertion cost one each, the best path can replace a word with two separate operations at a cost of two. When all three costs are one, the result counts edits. Filling and keeping the full traceback takes $O(mn)$ time and space for nonempty sequences. [Levenshtein](bibliography.html#levenshtein1965) · [Wagner and Fischer](bibliography.html#wagnerfischer1974)
 
@@ -30,7 +34,12 @@ Read the result at $D_{m,n}$. If a substitution costs three and deletion and ins
 
 Optimal string alignment (OSA) adds a fourth choice to the Levenshtein recurrence. If $i,j\ge2$, $a_{i-1}=b_j$, and $a_i=b_{j-1}$, the algorithm may swap the two adjacent words for cost $t$.
 
-$$D_{ij}=\min\bigl(D_{i-1,j-1}+c_{ij},\ D_{i-1,j}+d,\ D_{i,j-1}+u,\ D_{i-2,j-2}+t\bigr).$$
+$$D_{ij}=\min\left\{\begin{array}{l}
+D_{i-1,j-1}+c_{ij} \\
+D_{i-1,j}+d \\
+D_{i,j-1}+u \\
+D_{i-2,j-2}+t
+\end{array}\right..$$
 
 The fourth term applies only when the two words cross-match. That move consumes both words in each sequence at once. For *hoy sale el sol* and *sale hoy el sol*, it explains the changed order with one edit at unit cost. OSA restricts edits involving swapped material. Its time and space are $O(mn)$. [Damerau](bibliography.html#damerau1964) · [van der Loo](bibliography.html#vanderloo2014)
 
@@ -48,7 +57,11 @@ This jump deletes any intervening reference tokens, swaps the two remaining endp
 
 Needleman–Wunsch gives the best score over **both full sequences**. Let $v_{ij}$ be the match reward if $a_i=b_j$ or the mismatch score otherwise, and let $g$ be the gap score per word. Start with $H_{0,0}=0$, $H_{i,0}=ig$, and $H_{0,j}=jg$.
 
-$$H_{ij}=\max\bigl(H_{i-1,j-1}+v_{ij},\ H_{i-1,j}+g,\ H_{i,j-1}+g\bigr).$$
+$$H_{ij}=\max\left\{\begin{array}{l}
+H_{i-1,j-1}+v_{ij} \\
+H_{i-1,j}+g \\
+H_{i,j-1}+g
+\end{array}\right..$$
 
 Read $H_{m,n}$ and trace back to the origin. Words at the beginning and end contribute to the score. That makes this method useful when both ends are part of the reading task. Time and space are $O(mn)$ for the full matrix. [Needleman and Wunsch](bibliography.html#needlemanwunsch1970)
 
@@ -56,7 +69,12 @@ Read $H_{m,n}$ and trace back to the origin. Words at the beginning and end cont
 
 Local alignment rewards a matching **span** inside each sequence. This linear-gap version uses the same $v_{ij}$ and $g$, starts with zeros on both boundaries, and allows the score to restart at zero.
 
-$$H_{ij}=\max\bigl(0,\ H_{i-1,j-1}+v_{ij},\ H_{i-1,j}+g,\ H_{i,j-1}+g\bigr).$$
+$$H_{ij}=\max\left\{\begin{array}{l}
+0 \\
+H_{i-1,j-1}+v_{ij} \\
+H_{i-1,j}+g \\
+H_{i,j-1}+g
+\end{array}\right..$$
 
 Trace back from $\max_{i,j}H_{ij}$ until the score reaches zero. The end words outside the selected spans remain outside the alignment. With the default weights, *ayer la niña lee en casa* and *bueno la niña lee rápido* share the local span *la niña lee*, scoring six. Needleman–Wunsch scores three because it accounts for both complete sequences. This matrix takes $O(mn)$ time and space. [Smith and Waterman](bibliography.html#smithwaterman1981)
 
@@ -107,8 +125,8 @@ For *el sol vuelve muy pronto* and *muy pronto el gran sol ya vuelve*, the greed
 When the question is whether at most $k$ word edits are needed, run the unit-cost Levenshtein recurrence only in the band $\lvert i-j\rvert\le k$. Assign $+\infty$ to the cells outside it.
 
 $$D_{ij}=\begin{cases}
-\min(D_{i-1,j-1}+\mathbf{1}[a_i\ne b_j],\ D_{i-1,j}+1,\ D_{i,j-1}+1) & \text{inside the band},\\
-+\infty & \text{outside the band.}
+\min\left\{\begin{array}{l}D_{i-1,j-1}+\mathbf{1}[a_i\ne b_j]\\ D_{i-1,j}+1\\ D_{i,j-1}+1\end{array}\right. & \lvert i-j\rvert\le k,\\
++\infty & \lvert i-j\rvert>k.
 \end{cases}$$
 
 Use the usual unit-cost boundary values within the band. A path with at most $k$ edits cannot leave this band, because the row and column difference counts the net effect of insertions and deletions. If $D_{m,n}\le k$, the returned distance is exact. Otherwise report **more than $k$**. With two repeated words, a budget of one fails and a budget of two recovers both insertions.

@@ -21,7 +21,11 @@ For each annotated passage word, the automatic decision is acceptance when AT ma
 
 Every annotated word has exactly one label. $TA+FR=N_C$ and $FA+TR=N_I$, so changing AT leaves both denominators fixed.
 
-$$\mathrm{FAR}=\frac{FA}{FA+TR}, \qquad \mathrm{FRR}=\frac{FR}{FR+TA}, \qquad \mathrm{BER}=\frac{\mathrm{FAR}+\mathrm{FRR}}{2}.$$
+$$\begin{array}{rl}
+\mathrm{FAR}&=\frac{FA}{FA+TR} \\
+\mathrm{FRR}&=\frac{FR}{FR+TA} \\
+\mathrm{BER}&=\frac{\mathrm{FAR}+\mathrm{FRR}}{2}.
+\end{array}$$
 
 FAR is the share of human-incorrect words accepted by the recognizer. FRR is the share of human-correct words rejected by the recognizer. BER averages the two rates. A zero denominator makes the corresponding rate undefined, and BER requires both rates.
 
@@ -46,7 +50,10 @@ Where MT differs from RP inside the span, **correct diagnosis** (CD) means AT ag
 
 The reference correct-word count is $C_{\mathrm{ref}}=TA+FR$. The pipeline supplies its count $P_{\mathrm{pipeline}}$. By default the lab can estimate that count from aligned AT/RP matches or use a bag-of-words count that uses each automatic token at most once.
 
-$$AE_{\mathrm{CM}}=\lvert FA-FR\rvert, \qquad AE_{\mathrm{pipeline}}=\lvert P_{\mathrm{pipeline}}-C_{\mathrm{ref}}\rvert.$$
+$$\begin{array}{rl}
+AE_{\mathrm{CM}}&=\lvert FA-FR\rvert \\
+AE_{\mathrm{pipeline}}&=\lvert P_{\mathrm{pipeline}}-C_{\mathrm{ref}}\rvert.
+\end{array}$$
 
 Counting every aligned AT/RP match gives $P_{\mathrm{pipeline}}=TA+FA+U$, where $U$ is the number of matches outside the human span. Then $AE_{\mathrm{pipeline}}=\lvert FA-FR+U\rvert$. False acceptances and false rejections can cancel in the count while still affecting word-level feedback.
 

@@ -10,7 +10,7 @@ Let $T=(w_1,\ldots,w_N)$ be the passage, $U$ the utterance, $H$ the human word d
 
 For fixed parameter values the model factors as
 
-$$P(U,H,A\mid T)=P(U\mid T,\theta,\pi)\,P(H\mid U,T,\sigma_p,\sigma_f,\varepsilon)\,P(A\mid U,p_S,p_D,\lambda_I,p_N).$$
+$$\begin{array}{rl}P(U,H,A\mid T)&=P(U\mid T,\theta,\pi)\\ &\quad{}\times P(H\mid U,T,\sigma_p,\sigma_f,\varepsilon)\\ &\quad{}\times P(A\mid U,p_S,p_D,\lambda_I,p_N).\end{array}$$
 
 First sample the reading. Then generate the human decisions and the automatic transcript from that reading. The last two stages are conditionally independent given the utterance and the specified passage and parameters. They can still show correlated errors across readings because both respond to the same utterance.
 
@@ -89,7 +89,7 @@ In the *bird* example, the rater hears an exact final production with one false 
 
 Let $X=\mathbf{1}[G_i>H_0]$, with $P(X=1)=P(G_i>H_0)$. Write $Q_j=P(B_i+j+X\le\tau_f)$ for the chance of meeting the fluency tolerance given $j$ false starts. There are three ways to pass the policy: an exact first attempt, an exact repair, or a tolerated mispronunciation.
 
-$$P_{\mathrm{policy}}=\alpha(1-\kappa)\big[\rho Q_0+(1-\rho)\phi Q_1+(1-\rho)(1-\phi)(1-\psi)P(k_i\le\tau_p)Q_0\big].$$
+$$\begin{array}{rl}P_{\mathrm{policy}}&=\alpha(1-\kappa)\big[\rho Q_0+(1-\rho)\phi Q_1\\ &\quad{}+(1-\rho)(1-\phi)(1-\psi)P(k_i\le\tau_p)Q_0\big].\end{array}$$
 
 A spoken word can arrive at C either by passing the policy and avoiding a lapse or by failing the policy and experiencing a lapse. Therefore
 
