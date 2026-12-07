@@ -28,9 +28,13 @@ NAVIGATION = {
     },
     "Methods": {
         "theory.html": "Mathematical model",
-        "alignment.html": "Alignment algorithms",
         "metrics.html": "Metrics",
-        "metrics_page.html": "Interactive lab",
+        "decoding.html": "ASR decoding",
+        "alignment.html": "Alignment algorithms",
+    },
+    "Labs": {
+        "metrics_page.html": "Assessment lab",
+        "decoding-lab.html": "Decoding lab",
     },
     "Reference": {
         "bibliography.html": "Bibliography index",
@@ -250,7 +254,7 @@ def main():
     copy2(DOCS / "theory.md", OUTPUT / "theory.md")
 
     lab = (DOCS / "lab.html").read_text(encoding="utf-8")
-    write_page("metrics_page.html", "Interactive lab", f"""<h1>Interactive lab</h1>
+    write_page("metrics_page.html", "Assessment lab", f"""<h1>Assessment lab</h1>
 <p class="lead">Load an example or edit the passage and its two transcripts. The alignment and scores update as you work.</p>
 <p id="definitions">See <a href="metrics.html">Metrics</a> for definitions and formulas.</p>
 {lab}""", stylesheet="lab.css", script="lab.js")
@@ -271,6 +275,12 @@ def main():
         insertions={"alignment-workbench": (DOCS / "alignment-lab.html").read_text(encoding="utf-8")},
         stylesheet="alignment.css",
         module="alignment.js",
+    )
+    write_markdown(DOCS / "decoding.md", "decoding.html", "ASR decoding", contents=True)
+    write_page(
+        "decoding-lab.html", "ASR decoding lab",
+        (DOCS / "decoding-lab.html").read_text(encoding="utf-8"),
+        stylesheet="decoding.css", module="decoding.js",
     )
     write_markdown(DOCS / "metrics.md", "metrics.html", "Metrics", contents=True)
     write_markdown(

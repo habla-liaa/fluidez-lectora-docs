@@ -61,3 +61,5 @@ When reading duration $D$ in seconds is available, **words correct per minute** 
 In *The small bird sings*, MT records all four words and AT omits *bird*. The matrix contains three true acceptances and one false rejection. FRR is $1/4=25\%$ and coverage is $3/4=75\%$. There are no human-incorrect words, so FAR and BER are undefined.
 
 The omission also gives one transcription error (OA) and, using the aligned pipeline count, a count error of one. Both transcripts reach *sings*, so the last-word error is zero. [Open this example in the lab](metrics_page.html?example=omission#lab).
+
+How might a recognizer come to omit a word in the first place? The next chapter follows the acoustic evidence as the recognizer constructs a transcript. [Continue to ASR decoding](decoding.html).

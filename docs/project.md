@@ -26,6 +26,7 @@ The project reports word decisions and transcript edits separately, along with c
 
 - Read the [mathematical model](theory.html) to see how the three stages are represented and compared.
 - Use [Metrics](metrics.html) to choose the measure that answers your question.
-- Change a transcript in the [interactive lab](metrics_page.html) and inspect the resulting labels and scores.
+- Follow competing transcripts through [ASR decoding](decoding.html) and inspect the effect of a language model in the [decoding lab](decoding-lab.html).
+- Change a transcript in the [assessment lab](metrics_page.html) and inspect the resulting labels and scores.
 
 The model’s parameter values are illustrative. Using this framework to interpret pupils’ scores requires calibration with reading data and validation for the intended assessment setting.

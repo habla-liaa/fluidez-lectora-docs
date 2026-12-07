@@ -1,0 +1,64 @@
+<article class="prose decoding-lab">
+  <h1>ASR decoding lab</h1>
+  <p>How much can a transcript change when the acoustic evidence stays fixed? Decode a short reading, follow its competing prefixes, and inspect the alignments behind one hypothesis.</p>
+  <p><a href="decoding.html">Read the decoding chapter</a> · <a href="#final-hypotheses">Jump to the N-best list</a></p>
+  <noscript>Enable JavaScript to run the decoder. The chapter includes a worked two-frame example.</noscript>
+
+  <h2>Acoustic evidence</h2>
+  <label for="example">Reading example</label>
+  <select id="example"></select>
+  <p id="question"></p>
+  <p>Each column is one acoustic frame. Its percentages sum to 100. Darker cells carry more probability. Blank emits no word.</p>
+  <div class="table-scroll" id="posteriors" tabindex="0" role="region" aria-label="Frame posterior matrix"></div>
+  <p id="greedy"></p>
+  <details>
+    <summary>Edit frame probabilities</summary>
+    <form id="matrix-form">
+      <label for="matrix-input">Enter up to 12 frames, one per line, in the order blank, la, luna, cuna. Use four whole percentages totalling 100, separated by spaces.</label>
+      <textarea id="matrix-input" rows="5" spellcheck="false" aria-describedby="matrix-error"></textarea>
+      <button>Apply matrix</button>
+      <span id="matrix-error" role="status"></span>
+    </form>
+  </details>
+  <details>
+    <summary>Inspect the word bigram model</summary>
+    <p>Each row gives the chance of the next word or of ending the utterance. The decoder uses the start row for its first word and applies the end probability at the final frame.</p>
+    <div class="table-scroll" id="lm-table" tabindex="0" role="region" aria-label="Bigram probabilities"></div>
+  </details>
+
+  <h2>Decoder settings</h2>
+  <div class="decode-controls">
+    <label for="width">Beam width <output for="width"></output>
+      <input id="width" type="range" min="1" max="24" value="8">
+      <small>Prefixes kept per frame</small></label>
+    <label for="alpha">LM weight α <output for="alpha"></output>
+      <input id="alpha" type="range" min="0" max="2" step="0.05" value="0">
+      <small>Weight on log language probability</small></label>
+    <label for="beta">Word bonus β <output for="beta"></output>
+      <input id="beta" type="range" min="-2" max="2" step="0.1" value="0">
+      <small>Log-score units per emitted word</small></label>
+    <label for="nbest">N-best display limit <output for="nbest"></output>
+      <input id="nbest" type="range" min="1" max="24" value="5">
+      <small>Final hypotheses shown</small></label>
+  </div>
+
+  <h2 id="final-hypotheses">Final hypotheses</h2>
+  <p id="rank-summary" role="status"></p>
+  <div class="table-scroll" id="ranking" tabindex="0" role="region" aria-label="N-best hypotheses"></div>
+  <p>Read across a row to add the acoustic log score, weighted LM score, and word bonus. Higher totals rank first. Acoustic scores include paths that survived pruning. An empty transcript is shown as ∅.</p>
+
+  <h2>Inside the beam</h2>
+  <label for="frame">Inspect frame <output for="frame"></output></label>
+  <input id="frame" type="range" min="1" max="5" value="2">
+  <p id="beam-summary"></p>
+  <div class="table-scroll" id="beam-table" tabindex="0" role="region" aria-label="Retained prefixes"></div>
+  <details><summary>Inspect pruned prefixes</summary><div id="pruned"></div></details>
+  <p>The two mass columns add up to the acoustic probability carried by a prefix. A blank preserves its words. Emitting the same word again extends the transcript only from the blank-ending mass.</p>
+
+  <h2>Forward trellis</h2>
+  <label for="target">Inspect a final hypothesis</label>
+  <select id="target"></select>
+  <p>Read from left to right. Each cell gives the probability of reaching that state at that frame. A path can stay on its row, advance one row, or skip a blank between different words. For repeated words, it must visit the intervening blank.</p>
+  <div class="table-scroll" id="trellis" tabindex="0" role="region" aria-label="CTC forward trellis"></div>
+  <p id="mass-summary"></p>
+</article>

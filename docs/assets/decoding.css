@@ -1,0 +1,35 @@
+.decoding-lab :is(label, summary) { font-weight: 650; }
+.decoding-lab :is(select, textarea, button) {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #8797b0;
+  border-radius: .3rem;
+  padding: .35rem .65rem;
+  max-width: 100%;
+}
+.decoding-lab select { margin: .25rem .4rem .55rem; }
+.decoding-lab details { border-top: 1px solid var(--line); padding: .65rem 0; }
+.decoding-lab summary, .decoding-lab button { cursor: pointer; }
+.decoding-lab details[open] > summary { margin-bottom: .65rem; }
+.decoding-lab textarea { display: block; width: 23rem; margin: .5rem 0; font-family: monospace; }
+#matrix-error { color: #962e37; }
+.decode-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+  border: 1px solid var(--line);
+  background: var(--background);
+  padding: 1rem;
+  border-radius: .35rem;
+}
+.decoding-lab input[type="range"] { display: block; accent-color: var(--accent); margin: .45rem 0; width: 100%; }
+#frame { max-width: 19rem; }
+.decode-controls small { display: block; color: var(--muted); font-weight: 400; }
+.decoding-lab output { color: var(--accent); font-variant-numeric: tabular-nums; }
+.decoding-lab table { font-size: .94rem; font-variant-numeric: tabular-nums; }
+.decoding-lab td, .decoding-lab th { white-space: nowrap; text-align: right; }
+.decoding-lab tr > :first-child, #ranking tr > :nth-child(2) { text-align: left; }
+#ranking tbody tr:first-child { font-weight: 700; background: var(--background); }
+.decoding-lab .selected-frame { box-shadow: inset 0 3px var(--accent); }
+.decoding-lab .terminal { outline: 2px solid var(--accent); outline-offset: -2px; }
