@@ -1,0 +1,17 @@
+.ngram-lab :is(label, summary) { font-weight: 650; }
+.ngram-lab :is(input, select, textarea, button) {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #8797b0;
+  border-radius: .3rem;
+  padding: .35rem .65rem;
+  max-width: 100%;
+}
+.ngram-lab textarea { display: block; width: min(100%, 32rem); margin-block: .4rem; }
+.ngram-lab :is(button, summary) { cursor: pointer; }
+.ngram-lab form button { background: var(--tint); }
+.ngram-lab #arpa { max-height: 21rem; font-variant-numeric: tabular-nums; }
+.ngram-lab #steps td { white-space: pre-line; font-variant-numeric: tabular-nums; }
+.ngram-lab #query-result { font-weight: 650; }
+.ngram-lab h2 { margin-top: 2rem; }

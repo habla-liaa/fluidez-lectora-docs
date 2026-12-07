@@ -14,6 +14,7 @@ Documentation for the LIAA oral-reading assessment project, from reading science
 | [ASR decoding](docs/decoding.md) | How greedy decoding, prefix beam search, and shallow fusion turn frame probabilities into transcripts. |
 | [Alignment algorithms](docs/alignment.md) | Formulas and examples for nine methods, with an interactive matrix on the site. |
 | [Assessment lab](https://habla-liaa.github.io/fluidez-lectora-docs/metrics_page.html) | An editable comparison of a reading passage and two transcripts. |
+| [N-gram lab](https://habla-liaa.github.io/fluidez-lectora-docs/ngram-lab.html) | Build a word model, inspect its ARPA entries, and trace a sentence probability. |
 | [Decoding lab](https://habla-liaa.github.io/fluidez-lectora-docs/decoding-lab.html) | An editable posterior matrix, ranked transcripts, frame-by-frame pruning, and a forward trellis. |
 | [Bibliography index](docs/knowledge/references.bib) | Reading-assessment citations and bibliographic verification notes. |
 | [Knowledge base](docs/knowledge/index.md) | A domain glossary and a guide to interpreting the evidence. |

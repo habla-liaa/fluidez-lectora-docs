@@ -1,0 +1,44 @@
+<article class="prose ngram-lab">
+  <h1>N-gram lab</h1>
+  <p>How plausible is <i>una luna</i> if the training sentences contain both words but never that pair? Build the chapter’s model, follow its predictions, then add the missing sentence and compare the results.</p>
+  <p><a href="ngrams.html">Read the n-gram chapter</a></p>
+  <noscript>Enable JavaScript to build and query a model. The chapter works through the same example by hand.</noscript>
+  <h2>Training sentences</h2>
+  <form id="training">
+    <label for="corpus">Corpus · one sentence per line</label>
+    <textarea id="corpus" rows="7" required>la luna
+la luna
+la luna
+la cuna
+una cuna
+una cuna</textarea>
+    <p>Add sentences on new lines. Repeated lines count as separate observations. The lab lowercases words, preserves accents, and treats punctuation as a word separator. Each nonempty tokenized line receives one start and one end marker.</p>
+    <label for="order">Model order</label>
+    <select id="order">
+      <option value="1">Unigram</option>
+      <option value="2" selected>Bigram</option>
+      <option value="3">Trigram</option>
+    </select>
+    <button>Build model</button>
+  </form>
+  <p id="build-status" role="status"></p>
+  <div id="model-results">
+    <h2>Model in ARPA format</h2>
+    <p>Find a word or word sequence in its order’s section. Its first number is the base-10 logarithm of its conditional probability. The optional last number is the log backoff weight to use when that sequence is the history and its next word has no entry. An omitted weight contributes zero in log space.</p>
+    <pre id="arpa" tabindex="0" aria-label="Model in ARPA format"></pre>
+    <details><summary>How the probabilities were estimated</summary>
+      <p>Unigrams use relative frequencies, including sentence endings. For longer histories the model subtracts half a count from each observed continuation and distributes the reserved probability among unseen continuations according to the shorter history. A history that has seen every possible outcome keeps its empirical frequencies. The start marker supplies context only and has the conventional log-zero placeholder −99.</p>
+    </details>
+    <h2>Sequence probability</h2>
+    <form id="query-form">
+      <label for="query">Sentence to score</label>
+      <input id="query" type="text" value="una luna">
+      <button>Score sentence</button>
+    </form>
+    <p>Read the rows in order. A match supplies a probability. Each backoff multiplies it by the history’s weight and drops the oldest word. The running product includes the end marker in its last step. A word outside the training vocabulary has probability zero.</p>
+    <p id="query-result" role="status"></p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Sequence probability steps">
+      <table><thead><tr><th>Step</th><th>History</th><th>Predict</th><th>Lookup and factors</th><th>Probability</th><th>Running product</th></tr></thead><tbody id="steps"></tbody></table>
+    </div>
+  </div>
+</article>

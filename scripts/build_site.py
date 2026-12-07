@@ -35,6 +35,7 @@ NAVIGATION = {
     },
     "Labs": {
         "metrics_page.html": "Assessment lab",
+        "ngram-lab.html": "N-gram lab",
         "decoding-lab.html": "Decoding lab",
     },
     "Reference": {
@@ -276,6 +277,10 @@ def main():
         insertions={"alignment-workbench": (DOCS / "alignment-lab.html").read_text(encoding="utf-8")},
         stylesheet="alignment.css",
         module="alignment.js",
+    )
+    write_page(
+        "ngram-lab.html", "N-gram lab", (DOCS / "ngram-lab.html").read_text(encoding="utf-8"),
+        stylesheet="ngram-lab.css", module="ngram-lab.js",
     )
     write_markdown(DOCS / "ngrams.md", "ngrams.html", "N-gram language models", contents=True)
     write_markdown(DOCS / "decoding.md", "decoding.html", "ASR decoding", contents=True)

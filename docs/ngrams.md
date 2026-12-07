@@ -48,6 +48,8 @@ Apply the same rule at every position, including the observed transitions. The c
 | End after *luna* | Three of three endings, discounted | $5/6$ |
 | **Complete utterance** | $(1/4)(1/20)(5/6)$ | **$1/96$** |
 
+Try adding one occurrence of *una luna* to the six training sentences. Follow the three predictions again and see which ARPA entries the decoder now uses. [Open the n-gram lab](ngram-lab.html)
+
 If the history itself never occurred, there are no observed continuations to discount. The model can use the entire lower-order distribution. The example uses a closed vocabulary. To handle new spellings in a word model, a common choice is to map rare training words to an unknown-word token so the model learns some probability for that outcome.
 
 ## Interpolating estimates
